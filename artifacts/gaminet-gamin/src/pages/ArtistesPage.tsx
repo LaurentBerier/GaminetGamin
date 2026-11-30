@@ -1,6 +1,7 @@
 import { useLang } from "@/contexts/LangContext";
 import { Link } from "wouter";
 import produits from "@/data/produits.json";
+import profilsArtistes from "@/data/artistes.json";
 import soumissions from "@/data/soumissions-vedettes.json";
 import { useState, useRef } from "react";
 import { ArrowRight, Upload, CheckCircle2, ChevronDown, ChevronUp, Palette, Camera, Shirt, Heart } from "lucide-react";
@@ -10,8 +11,9 @@ import { ArtworkAccent } from "../../../gaminet-gamin-vote/app/components/Artwor
 type ArtistEntry = {
   id: string;
   nom: string;
-  age: number;
-  bio: { fr: string; en: string; es: string };
+  age?: number;
+  bio?: { fr: string; en: string; es: string };
+  photo?: string;
   products: Product[];
 };
 
@@ -44,10 +46,12 @@ export default function ArtistesPage() {
   const pa = t.p_tits_artistes;
   const shopRoute = lang === "fr" ? "/fr/boutique" : lang === "en" ? "/en/shop" : "/es/tienda";
 
-  const artistMap = new Map<string, ArtistEntry>();
+  const artistMap = new Map<string, ArtistEntry>(
+    profilsArtistes.map((artiste) => [artiste.id, { ...artiste, products: [] }]),
+  );
   for (const p of produits as Product[]) {
     const a = p.artiste;
-    if (!a.age) continue;
+    if (!a.age && !artistMap.has(a.id)) continue;
     if (!artistMap.has(a.id)) {
       artistMap.set(a.id, { id: a.id, nom: a.nom, age: a.age, bio: a.bio, products: [] });
     }
@@ -154,35 +158,57 @@ export default function ArtistesPage() {
           {artistes.map((artiste, i) => (
             <div
               key={artiste.id}
-              className="bg-white border border-stone-100 rounded-3xl p-8 hover:border-stone-200 hover:shadow-lg transition-all duration-300"
+              className="bg-white border border-stone-100 rounded-3xl overflow-hidden hover:border-stone-200 hover:shadow-lg transition-all duration-300"
               data-testid={`artiste-card-${artiste.id}`}
             >
-              <div className="flex items-start gap-4 mb-5">
-                <div className={`w-16 h-16 rounded-2xl flex items-center justify-center font-black text-3xl ${AVATAR_COLORS[i % AVATAR_COLORS.length]}`}>
-                  {artiste.nom[0]}
-                </div>
-                <div>
-                  <h2
-                    className="text-2xl font-black text-stone-900"
-                    style={{ fontFamily: "'Nunito', sans-serif" }}
-                    data-testid={`artiste-name-${artiste.id}`}
-                  >
-                    {artiste.nom}
-                  </h2>
-                  <p className="text-stone-500 text-sm">{artiste.age} {t.artistes.age}</p>
-                </div>
-              </div>
-              <p className="text-stone-600 text-sm leading-relaxed mb-6" data-testid={`artiste-bio-${artiste.id}`}>
-                {translateField(artiste.bio)}
-              </p>
-              <div className="flex gap-2 flex-wrap">
-                {artiste.products.map((p) => (
-                  <Link key={p.id} href={`${shopRoute}/${p.id}`}>
-                    <div className="w-12 h-12 rounded-xl overflow-hidden border border-stone-100 hover:border-stone-300 transition-colors cursor-pointer" title={translateField(p.nom as any)}>
-                      <img src={p.image} alt={translateField(p.nom as any)} className="w-full h-full object-cover" />
+              {artiste.photo && (
+                <img
+                  src={artiste.photo}
+                  alt={artiste.nom}
+                  width={640}
+                  height={640}
+                  loading="lazy"
+                  decoding="async"
+                  className="aspect-square w-full object-cover object-top"
+                  data-testid={`artiste-photo-${artiste.id}`}
+                />
+              )}
+              <div className="p-8">
+                <div className="flex items-start gap-4 mb-5">
+                  {!artiste.photo && (
+                    <div className={`w-16 h-16 rounded-2xl flex items-center justify-center font-black text-3xl ${AVATAR_COLORS[i % AVATAR_COLORS.length]}`}>
+                      {artiste.nom[0]}
                     </div>
-                  </Link>
-                ))}
+                  )}
+                  <div>
+                    <h2
+                      className="text-2xl font-black text-stone-900"
+                      style={{ fontFamily: "'Nunito', sans-serif" }}
+                      data-testid={`artiste-name-${artiste.id}`}
+                    >
+                      {artiste.nom}
+                    </h2>
+                    {artiste.age !== undefined && (
+                      <p className="text-stone-500 text-sm">{artiste.age} {t.artistes.age}</p>
+                    )}
+                  </div>
+                </div>
+                {artiste.bio && (
+                  <p className="text-stone-600 text-sm leading-relaxed mb-6" data-testid={`artiste-bio-${artiste.id}`}>
+                    {translateField(artiste.bio)}
+                  </p>
+                )}
+                {artiste.products.length > 0 && (
+                  <div className="flex gap-2 flex-wrap">
+                    {artiste.products.map((p) => (
+                      <Link key={p.id} href={`${shopRoute}/${p.id}`}>
+                        <div className="w-12 h-12 rounded-xl overflow-hidden border border-stone-100 hover:border-stone-300 transition-colors cursor-pointer" title={translateField(p.nom as any)}>
+                          <img src={p.image} alt={translateField(p.nom as any)} className="w-full h-full object-cover" />
+                        </div>
+                      </Link>
+                    ))}
+                  </div>
+                )}
               </div>
             </div>
           ))}

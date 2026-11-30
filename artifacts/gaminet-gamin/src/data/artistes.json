@@ -1,0 +1,12 @@
+[
+  {
+    "id": "megane",
+    "nom": "Mégane",
+    "photo": "/artistes/megane.png"
+  },
+  {
+    "id": "clovis",
+    "nom": "Clovis",
+    "photo": "/artistes/clovis.png"
+  }
+]
