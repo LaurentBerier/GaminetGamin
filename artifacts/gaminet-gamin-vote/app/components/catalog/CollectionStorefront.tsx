@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { MouseEvent } from 'react';
-import { garmentNames, garmentOrder, groupProducts, productId, productUrl, relatedProducts } from './grouping';
+import { categoryOrder, garmentCategory, garmentNames, groupProducts, productId, productUrl, relatedProducts } from './grouping';
 import type { CatalogItem, ProductGroup } from './grouping';
 import { ProductImage } from './ProductImage';
 import { SiteHeader } from '../SiteHeader';
@@ -51,7 +51,7 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
   const readRoute = useCallback(() => {
     const params = new URLSearchParams(window.location.search);
     setRoute({ product: params.get('product') ?? '', color: params.get('color') ?? '', legacyItem: params.get('item') ?? '' });
-    setCategory(params.get('type') ?? 'all');
+    setCategory(garmentCategory(params.get('type') ?? 'all'));
     setCollection(params.get('collection') ?? 'all');
     setTheme(params.get('theme') ?? 'all');
     setQuery(params.get('q') ?? '');
@@ -132,14 +132,17 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
     ?? product?.variants.find((entry) => entry.id === route.legacyItem)
     ?? product?.variants[0];
   const recommendations = useMemo(() => product ? relatedProducts(product, products) : null, [product, products]);
-  const categoryIds = garmentOrder.filter((id) => products.some((entry) => entry.garmentId === id));
+  const categoryIds = categoryOrder.filter((id) => products.some((entry) => garmentCategory(entry.garmentId) === id));
   const filtered = useMemo(() => {
     const text = query.trim().toLocaleLowerCase('fr');
-    return products.filter((entry) => {
-      if (category !== 'all' && entry.garmentId !== category) return false;
-      if (collection !== 'all' && !entry.variants.some((item) => item.specialCollectionId === collection || item.sectionId === collection)) return false;
-      if (theme !== 'all' && !entry.variants.some((item) => item.themeId === theme)) return false;
-      return !text || entry.variants.some((item) => (item.title + ' ' + item.garment.label.fr + ' ' + item.color.label.fr).toLocaleLowerCase('fr').includes(text));
+    const chestCollection = collection === 'cote-coeur';
+    return products.flatMap((entry) => {
+      if (category !== 'all' && garmentCategory(entry.garmentId) !== category) return [];
+      const variants = entry.variants.filter((item) =>
+        (collection === 'all' || (chestCollection ? item.render?.placement === 'left-chest' : item.specialCollectionId === collection || item.sectionId === collection))
+        && (theme === 'all' || item.themeId === theme)
+        && (!text || [item.title, item.garment.label.fr, item.color.label.fr].join(' ').toLocaleLowerCase('fr').includes(text)));
+      return variants.length ? [{ ...entry, variants }] : [];
     });
   }, [products, category, collection, theme, query]);
   const designCount = new Set(products.map((entry) => entry.designId)).size;
@@ -161,6 +164,19 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
       else url.searchParams.delete(key);
     }
     return url;
+  }
+  function garmentCategoryHref(garmentId: string) {
+    const url = browseUrl();
+    for (const key of ['collection', 'theme', 'q']) url.searchParams.delete(key);
+    url.searchParams.set('type', garmentCategory(garmentId));
+    return url.pathname + url.search;
+  }
+  function openGarmentCategory(event: MouseEvent<HTMLAnchorElement>) {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    window.history.pushState({}, '', event.currentTarget.href);
+    readRoute();
+    window.scrollTo({ top: 0, behavior: 'instant' });
   }
   function openProduct(entry: ProductGroup, color = entry.variants[0]) {
     if (!product) browsePosition.current = window.scrollY;
@@ -196,7 +212,7 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
     const url = new URL(window.location.href);
     if (value && value !== 'all') url.searchParams.set(key, value); else url.searchParams.delete(key);
     window.history.replaceState({}, '', url);
-    if (key === 'type') setCategory(value);
+    if (key === 'type') setCategory(garmentCategory(value));
     if (key === 'collection') setCollection(value);
     if (key === 'theme') setTheme(value);
     if (key === 'q') setQuery(value);
@@ -289,7 +305,11 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
     {product && variant ? <>
       <section className="mx-auto max-w-7xl px-4 pb-14 pt-6 sm:px-6 sm:pt-10">
         <nav className="mb-7 flex flex-wrap items-center gap-3 text-sm font-semibold text-stone-500" aria-label="Fil d’Ariane">
-          <button type="button" onClick={() => showCollection()} className="underline underline-offset-4">Retour à la collection</button><span>/</span><span>{variant.garment.label.fr}</span><span>/</span><span className="text-stone-800">{product.title}</span>
+          <button type="button" onClick={() => showCollection()} className="underline underline-offset-4">Retour à la collection</button>
+          <span aria-hidden="true">/</span>
+          <a href={garmentCategoryHref(product.garmentId)} onClick={openGarmentCategory} className="underline underline-offset-4 hover:text-stone-800">{garmentNames[garmentCategory(product.garmentId)] ?? variant.garment.label.fr}</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page" className="text-stone-800">{product.title}</span>
         </nav>
         <div className="grid items-start gap-8 lg:grid-cols-[1.15fr_1fr] lg:gap-14">
           <ProductImage key={variant.id} src={variant.image} alt={product.title + ' — ' + variant.garment.label.fr + ' ' + variant.color.label.fr} />
@@ -308,6 +328,8 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
                 </label>)}
               </div>
             </fieldset>
+            {variant.render?.placement === 'left-chest' && <p className="mt-4 text-sm font-semibold text-stone-600">Petit motif côté cœur</p>}
+            {variant.render?.placement === 'center-chest' && <p className="mt-4 text-sm font-semibold text-stone-600">Motif centré sur la poitrine</p>}
             <button type="button" onClick={() => vote(variant.id)} disabled={!ready} aria-pressed={selected.includes(variant.id)} className={'mt-7 flex w-full items-center justify-center gap-3 rounded-full px-5 py-4 text-base font-black transition disabled:opacity-40 ' + (selected.includes(variant.id) ? 'bg-[#ff718a] text-[#201c19]' : 'bg-[#201c19] text-white hover:bg-[#44374f]')}>
               <svg width="24" height="24" viewBox="0 0 24 24" fill={selected.includes(variant.id) ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z" /></svg>
               Voter
@@ -347,14 +369,14 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
           </div>
           <div className="grid gap-3 border-t border-stone-100 pt-4 sm:grid-cols-3">
             <label className="block text-sm font-semibold text-stone-500">Rechercher<input type="search" value={query} onChange={(event) => updateFilter('q', event.target.value)} placeholder="Un dessin, une couleur…" className="mt-1 w-full rounded-xl border border-stone-200 bg-[#faf9f6] px-3 py-3 text-base text-[#201c19]" /></label>
-            <label className="block text-sm font-semibold text-stone-500">Collection<select value={collection} onChange={(event) => updateFilter('collection', event.target.value)} className="mt-1 w-full rounded-xl border border-stone-200 bg-[#faf9f6] px-3 py-3 text-base text-[#201c19]"><option value="all">Toutes les collections</option>{catalog.specialCollections?.map((entry) => <option key={entry.id} value={entry.id}>{entry.label.fr}</option>)}</select></label>
+            <label className="block text-sm font-semibold text-stone-500">Collection<select value={collection} onChange={(event) => updateFilter('collection', event.target.value)} className="mt-1 w-full rounded-xl border border-stone-200 bg-[#faf9f6] px-3 py-3 text-base text-[#201c19]"><option value="all">Toutes les collections</option><option value="cote-coeur">Petits motifs côté cœur</option>{catalog.specialCollections?.map((entry) => <option key={entry.id} value={entry.id}>{entry.label.fr}</option>)}</select></label>
             <label className="block text-sm font-semibold text-stone-500">Univers<select value={theme} onChange={(event) => updateFilter('theme', event.target.value)} className="mt-1 w-full rounded-xl border border-stone-200 bg-[#faf9f6] px-3 py-3 text-base text-[#201c19]"><option value="all">Tous les univers</option>{catalog.themes?.map((entry) => <option key={entry.id} value={entry.id}>{entry.label.fr}</option>)}</select></label>
           </div>
           <div className="mt-4 flex items-center justify-between text-sm text-stone-500"><span>{filtered.length} modèles</span><button type="button" onClick={() => { updateFilter('type', 'all'); updateFilter('collection', 'all'); updateFilter('theme', 'all'); updateFilter('q', ''); }} className="font-bold underline underline-offset-4">Tout réinitialiser</button></div>
         </div>
         <div className="space-y-14">
           {categoryIds.map((id) => {
-            const entries = filtered.filter((entry) => entry.garmentId === id);
+            const entries = filtered.filter((entry) => garmentCategory(entry.garmentId) === id);
             if (!entries.length) return null;
             return <section key={id} aria-labelledby={'category-' + id}><div className="mb-5 flex items-baseline justify-between gap-4"><h2 id={'category-' + id} className="text-3xl font-black">{garmentNames[id]}</h2><p className="text-sm font-semibold text-stone-500">{entries.length} modèles</p></div><div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">{entries.map(card)}</div></section>;
           })}

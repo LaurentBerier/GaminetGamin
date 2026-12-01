@@ -6,6 +6,7 @@ export type CatalogItem = {
   active: boolean;
   image: string;
   artworkImage?: string;
+  render?: { placement?: string; printBoxPx?: string; centerPx?: string };
   themeId?: string;
   specialCollectionId?: string | null;
   garment: { id: string; label: { fr: string; en: string }; price: number };
@@ -26,6 +27,13 @@ export const garmentNames: Record<string, string> = {
   hoodie: 'Hoodies', cap: 'Casquettes', 'bucket-hat': 'Chapeaux',
   beanie: 'Tuques', tote: 'Sacs en toile', mug: 'Tasses',
 };
+
+/** Browsing categories can combine garment types without changing product or voting IDs. */
+export function garmentCategory(garmentId: string) {
+  return garmentId === 'crewneck' ? 'longsleeve' : garmentId;
+}
+
+export const categoryOrder = [...new Set(garmentOrder.map(garmentCategory))];
 
 function slug(value: string) {
   return value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');

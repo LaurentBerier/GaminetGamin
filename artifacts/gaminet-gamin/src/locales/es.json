@@ -65,7 +65,9 @@
   "artistes": {
     "titre": "Los pequeños monstruos detrás de los diseños",
     "sous_titre": "Estos niños no saben dibujar — y eso es exactamente por lo que los amamos.",
-    "age": "años"
+    "age": "años",
+    "dessin_collection": "dibujo en la colección",
+    "dessins_collection": "dibujos en la colección"
   },
   "contact": {
     "titre": "Contáctanos",

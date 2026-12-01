@@ -2,11 +2,31 @@
   {
     "id": "megane",
     "nom": "Mégane",
-    "photo": "/artistes/megane.png"
+    "age": 9,
+    "bio": {
+      "fr": "Mégane aime dessiner des petits personnages, des animaux adorables et des aliments kawaii. Plus c'est cute, plus ça lui plaît!",
+      "en": "Mégane loves drawing little characters, adorable animals and kawaii food. The cuter, the better!",
+      "es": "A Mégane le encanta dibujar pequeños personajes, animales adorables y comida kawaii. ¡Cuanto más tierno, mejor!"
+    },
+    "photo": "/artistes/megane.png",
+    "photoCadrage": { "zoom": 2.2, "origine": "42% 32%" },
+    "designIds": [
+      "BreuvageGentilGlace", "IMG_0103", "V3_CornetMulti",
+      "V3_CinamonRoll", "V3_Lapinou", "V3_OeufSouriant",
+      "V3_Broco_Bili", "V3_pomi", "IMG_6739"
+    ]
   },
   {
     "id": "clovis",
     "nom": "Clovis",
-    "photo": "/artistes/clovis.png"
+    "age": 10,
+    "bio": {
+      "fr": "Clovis aime dessiner des monstres, des superhéros et des Flatuleurs mentaux. Pour lui, quand ça pue, c'est drôle!",
+      "en": "Clovis loves drawing monsters, superheroes and his Mental Farters. To him, if it stinks, it's funny!",
+      "es": "A Clovis le encanta dibujar monstruos, superhéroes y sus Pedorros Mentales. Para él, ¡si apesta, da risa!"
+    },
+    "photo": "/artistes/clovis.png",
+    "photoCadrage": { "zoom": 1.65, "origine": "30% 32%" },
+    "designIds": ["IMG_6166", "IMG_6164", "V3_Montru"]
   }
 ]

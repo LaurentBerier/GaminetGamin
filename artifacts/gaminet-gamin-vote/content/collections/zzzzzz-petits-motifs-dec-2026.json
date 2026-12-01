@@ -1,0 +1,317 @@
+{
+  "mode": "item-variants",
+  "items": [
+    {
+      "id": "heart-v3-lapinou-tshirt-navy",
+      "designId": "V3_Lapinou",
+      "title": "Lapinou",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "image": "/catalog/heart-v3-lapinou-tshirt-navy-91138bd87b.jpg",
+      "artworkImage": "/designs/v3-lapinou-49df9c56b9.webp",
+      "active": true,
+      "source": {
+        "collection": "petits-motifs-dec-2026",
+        "file": "heart-v3-lapinou-tshirt-navy.png",
+        "artworkFile": "Lapinou-v3.png",
+        "checksum": "91138bd87bd00d6b",
+        "artworkChecksum": "49df9c56b9fc7a17",
+        "method": "built-in-imagegen"
+      },
+      "render": {
+        "placement": "left-chest"
+      }
+    },
+    {
+      "id": "heart-v3-lapinou-tshirt-sage",
+      "designId": "V3_Lapinou",
+      "title": "Lapinou",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sage",
+        "hex": "#77906f",
+        "label": {
+          "fr": "Sauge",
+          "en": "Sage"
+        }
+      },
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "image": "/catalog/heart-v3-lapinou-tshirt-sage-bd95c0a065.jpg",
+      "artworkImage": "/designs/v3-lapinou-49df9c56b9.webp",
+      "active": true,
+      "source": {
+        "collection": "petits-motifs-dec-2026",
+        "file": "heart-v3-lapinou-tshirt-sage.png",
+        "artworkFile": "Lapinou-v3.png",
+        "checksum": "bd95c0a0651654eb",
+        "artworkChecksum": "49df9c56b9fc7a17",
+        "method": "built-in-imagegen"
+      },
+      "render": {
+        "placement": "left-chest"
+      }
+    },
+    {
+      "id": "heart-v3-montru-crewneck-cobalt-blue",
+      "designId": "V3_Montru",
+      "title": "Montru",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck sweatshirt"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "cobalt-blue",
+        "hex": "#1d45c7",
+        "label": {
+          "fr": "Bleu cobalt",
+          "en": "Cobalt blue"
+        }
+      },
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "image": "/catalog/heart-v3-montru-crewneck-cobalt-blue-dd8337b2e0.jpg",
+      "artworkImage": "/designs/v3-montru-bdc5116dfc.webp",
+      "active": true,
+      "source": {
+        "collection": "petits-motifs-dec-2026",
+        "file": "heart-v3-montru-crewneck-cobalt-blue.png",
+        "artworkFile": "Montru-v3.png",
+        "checksum": "dd8337b2e074c496",
+        "artworkChecksum": "bdc5116dfc0ec8e7",
+        "method": "built-in-imagegen"
+      },
+      "render": {
+        "placement": "left-chest"
+      }
+    },
+    {
+      "id": "heart-v3-montru-crewneck-grey",
+      "designId": "V3_Montru",
+      "title": "Montru",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck sweatshirt"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "grey",
+        "hex": "#b7b7b4",
+        "label": {
+          "fr": "Gris chiné",
+          "en": "Heather grey"
+        }
+      },
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "image": "/catalog/heart-v3-montru-crewneck-grey-23b93f7a36.jpg",
+      "artworkImage": "/designs/v3-montru-bdc5116dfc.webp",
+      "active": true,
+      "source": {
+        "collection": "petits-motifs-dec-2026",
+        "file": "heart-v3-montru-crewneck-grey.png",
+        "artworkFile": "Montru-v3.png",
+        "checksum": "23b93f7a36684a95",
+        "artworkChecksum": "bdc5116dfc0ec8e7",
+        "method": "built-in-imagegen"
+      },
+      "render": {
+        "placement": "left-chest"
+      }
+    },
+    {
+      "id": "heart-v3-broco-bili-longsleeve-navy",
+      "designId": "V3_Broco_Bili",
+      "title": "Broco-Bili",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "image": "/catalog/heart-v3-broco-bili-longsleeve-navy-b7b7a4c53a.jpg",
+      "artworkImage": "/designs/v3-broco-bili-b30d08641d.webp",
+      "active": true,
+      "source": {
+        "collection": "petits-motifs-dec-2026",
+        "file": "heart-v3-broco-bili-longsleeve-navy.png",
+        "artworkFile": "Broco_Bili-v3.png",
+        "checksum": "b7b7a4c53aa4d88f",
+        "artworkChecksum": "b30d08641d72d345",
+        "method": "built-in-imagegen"
+      },
+      "render": {
+        "placement": "left-chest"
+      }
+    },
+    {
+      "id": "heart-v3-broco-bili-longsleeve-sunflower-yellow",
+      "designId": "V3_Broco_Bili",
+      "title": "Broco-Bili",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "sunflower-yellow",
+        "hex": "#ffc928",
+        "label": {
+          "fr": "Jaune tournesol",
+          "en": "Sunflower yellow"
+        }
+      },
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "image": "/catalog/heart-v3-broco-bili-longsleeve-sunflower-yellow-0fb6f150c5.jpg",
+      "artworkImage": "/designs/v3-broco-bili-b30d08641d.webp",
+      "active": true,
+      "source": {
+        "collection": "petits-motifs-dec-2026",
+        "file": "heart-v3-broco-bili-longsleeve-sunflower-yellow.png",
+        "artworkFile": "Broco_Bili-v3.png",
+        "checksum": "0fb6f150c53ddab9",
+        "artworkChecksum": "b30d08641d72d345",
+        "method": "built-in-imagegen"
+      },
+      "render": {
+        "placement": "left-chest"
+      }
+    },
+    {
+      "id": "heart-v3-pomi-hoodie-black",
+      "designId": "V3_pomi",
+      "title": "Pomi Pom",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "black",
+        "hex": "#20201f",
+        "label": {
+          "fr": "Noir",
+          "en": "Black"
+        }
+      },
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "image": "/catalog/heart-v3-pomi-hoodie-black-4db8bf06ce.jpg",
+      "artworkImage": "/designs/v3-pomi-36a5dba979.webp",
+      "active": true,
+      "source": {
+        "collection": "petits-motifs-dec-2026",
+        "file": "heart-v3-pomi-hoodie-black.png",
+        "artworkFile": "pomi-v3.png",
+        "checksum": "4db8bf06ce25db6b",
+        "artworkChecksum": "36a5dba97933f163",
+        "method": "built-in-imagegen"
+      },
+      "render": {
+        "placement": "left-chest"
+      }
+    },
+    {
+      "id": "heart-v3-pomi-hoodie-bright-teal",
+      "designId": "V3_pomi",
+      "title": "Pomi Pom",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "bright-teal",
+        "hex": "#11aaa1",
+        "label": {
+          "fr": "Turquoise vif",
+          "en": "Bright teal"
+        }
+      },
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "image": "/catalog/heart-v3-pomi-hoodie-bright-teal-b4f94225d3.jpg",
+      "artworkImage": "/designs/v3-pomi-36a5dba979.webp",
+      "active": true,
+      "source": {
+        "collection": "petits-motifs-dec-2026",
+        "file": "heart-v3-pomi-hoodie-bright-teal.png",
+        "artworkFile": "pomi-v3.png",
+        "checksum": "b4f94225d3c618cc",
+        "artworkChecksum": "36a5dba97933f163",
+        "method": "built-in-imagegen"
+      },
+      "render": {
+        "placement": "left-chest"
+      }
+    }
+  ]
+}

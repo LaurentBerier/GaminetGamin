@@ -65,7 +65,9 @@
   "artistes": {
     "titre": "The little monsters behind the designs",
     "sous_titre": "These kids can't draw — and that's exactly why we love them.",
-    "age": "years old"
+    "age": "years old",
+    "dessin_collection": "design in the collection",
+    "dessins_collection": "designs in the collection"
   },
   "contact": {
     "titre": "Get in touch",

@@ -6,16 +6,16 @@ import soumissions from "@/data/soumissions-vedettes.json";
 import { useState, useRef } from "react";
 import { ArrowRight, Upload, CheckCircle2, ChevronDown, ChevronUp, Palette, Camera, Shirt, Heart } from "lucide-react";
 import type { Product } from "@/types/product";
+import { buildArtistEntries, getArtistPreviews } from "@/lib/artists";
 import { ArtworkAccent } from "../../../gaminet-gamin-vote/app/components/ArtworkAccent";
+import catalog from "../../../gaminet-gamin-vote/content/catalog.json";
+import { productUrl } from "../../../gaminet-gamin-vote/app/components/catalog/grouping";
 
-type ArtistEntry = {
-  id: string;
-  nom: string;
-  age?: number;
-  bio?: { fr: string; en: string; es: string };
-  photo?: string;
-  products: Product[];
-};
+const artistes = buildArtistEntries(profilsArtistes, produits as Product[], catalog.items).map((artiste) => ({
+  ...artiste,
+  previews: getArtistPreviews(artiste.collection),
+  designCount: new Set(artiste.collection.map((product) => product.designId)).size,
+}));
 
 const GALLERY_COLORS = [
   "from-purple-100 to-pink-100",
@@ -45,19 +45,6 @@ export default function ArtistesPage() {
   const { lang, t, translateField } = useLang();
   const pa = t.p_tits_artistes;
   const shopRoute = lang === "fr" ? "/fr/boutique" : lang === "en" ? "/en/shop" : "/es/tienda";
-
-  const artistMap = new Map<string, ArtistEntry>(
-    profilsArtistes.map((artiste) => [artiste.id, { ...artiste, products: [] }]),
-  );
-  for (const p of produits as Product[]) {
-    const a = p.artiste;
-    if (!a.age && !artistMap.has(a.id)) continue;
-    if (!artistMap.has(a.id)) {
-      artistMap.set(a.id, { id: a.id, nom: a.nom, age: a.age, bio: a.bio, products: [] });
-    }
-    artistMap.get(a.id)!.products.push(p);
-  }
-  const artistes = Array.from(artistMap.values());
 
   const [form, setForm] = useState({
     prenom: "", age: "", ville: "", courriel: "",
@@ -161,25 +148,26 @@ export default function ArtistesPage() {
               className="bg-white border border-stone-100 rounded-3xl overflow-hidden hover:border-stone-200 hover:shadow-lg transition-all duration-300"
               data-testid={`artiste-card-${artiste.id}`}
             >
-              {artiste.photo && (
-                <img
-                  src={artiste.photo}
-                  alt={artiste.nom}
-                  width={640}
-                  height={640}
-                  loading="lazy"
-                  decoding="async"
-                  className="aspect-square w-full object-cover object-top"
-                  data-testid={`artiste-photo-${artiste.id}`}
-                />
-              )}
               <div className="p-8">
                 <div className="flex items-start gap-4 mb-5">
-                  {!artiste.photo && (
-                    <div className={`w-16 h-16 rounded-2xl flex items-center justify-center font-black text-3xl ${AVATAR_COLORS[i % AVATAR_COLORS.length]}`}>
-                      {artiste.nom[0]}
-                    </div>
-                  )}
+                  <div className={`w-16 h-16 shrink-0 overflow-hidden rounded-2xl flex items-center justify-center font-black text-3xl ${AVATAR_COLORS[i % AVATAR_COLORS.length]}`}>
+                    {artiste.photo ? (
+                      <img
+                        src={artiste.photo}
+                        alt={artiste.nom}
+                        width={64}
+                        height={64}
+                        loading="lazy"
+                        decoding="async"
+                        className="w-full h-full object-cover object-top"
+                        style={artiste.photoCadrage ? {
+                          transform: `scale(${artiste.photoCadrage.zoom})`,
+                          transformOrigin: artiste.photoCadrage.origine,
+                        } : undefined}
+                        data-testid={`artiste-photo-${artiste.id}`}
+                      />
+                    ) : artiste.nom[0]}
+                  </div>
                   <div>
                     <h2
                       className="text-2xl font-black text-stone-900"
@@ -198,8 +186,8 @@ export default function ArtistesPage() {
                     {translateField(artiste.bio)}
                   </p>
                 )}
-                {artiste.products.length > 0 && (
-                  <div className="flex gap-2 flex-wrap">
+                {(artiste.products.length > 0 || artiste.collection.length > 0) && (
+                  <div className="flex gap-2 flex-wrap" data-testid={`artiste-creations-${artiste.id}`}>
                     {artiste.products.map((p) => (
                       <Link key={p.id} href={`${shopRoute}/${p.id}`}>
                         <div className="w-12 h-12 rounded-xl overflow-hidden border border-stone-100 hover:border-stone-300 transition-colors cursor-pointer" title={translateField(p.nom as any)}>
@@ -207,7 +195,28 @@ export default function ArtistesPage() {
                         </div>
                       </Link>
                     ))}
+                    {artiste.previews.map((product) => {
+                      const variant = product.variants[0];
+                      const title = `${product.title} — ${variant.garment.label[lang === "en" ? "en" : "fr"]}`;
+                      return (
+                        <Link
+                          key={product.id}
+                          href={productUrl(shopRoute, product)}
+                          title={title}
+                          aria-label={title}
+                          className="w-12 h-12 rounded-xl overflow-hidden border border-stone-100 hover:border-stone-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gg-green transition-colors"
+                          data-testid={`artiste-creation-${artiste.id}-${product.id}`}
+                        >
+                          <img src={variant.image} alt={title} loading="lazy" className="w-full h-full object-cover" />
+                        </Link>
+                      );
+                    })}
                   </div>
+                )}
+                {artiste.designCount > 0 && (
+                  <p className="mt-3 text-xs text-stone-500" data-testid={`artiste-collection-count-${artiste.id}`}>
+                    {artiste.designCount} {artiste.designCount === 1 ? t.artistes.dessin_collection : t.artistes.dessins_collection}
+                  </p>
                 )}
               </div>
             </div>

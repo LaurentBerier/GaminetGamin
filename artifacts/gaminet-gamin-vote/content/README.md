@@ -73,6 +73,24 @@ It preserves each campaign and asserts at least two colours per product.
 The portable `collections/zz-color-choices.json` extension is applied after V3
 when rebuilding either catalog. Do not replace ballot IDs or campaign settings.
 
+### Additional small left-chest mockups — December 2026
+
+Eight ImageGen mockups add four garment options, each in two colours: Lapinou
+T-shirts (navy/sage), Montru crewnecks (cobalt/heather grey), Broco-Bili long-sleeve
+shirts (navy/sunflower yellow), and Pomi Pom hoodies (black/bright teal).
+All use `render.placement: left-chest`, so they appear in the existing
+“Petits motifs côté cœur” filter. Drawing IDs, artist associations and older
+products remain unchanged. Crewnecks and long-sleeve shirts share the public
+“Manches longues” browsing category.
+
+The reviewed PNGs, exact prompts, input references and SHA-256 checksums are in
+`Designs/PetitsMotifs_Dec2026_output/asset-plan.json` and its `mockups/` folder.
+Run `node scripts/sync_heart_mockups.mjs /absolute/path/to/PetitsMotifs_Dec2026_output`
+to export the reviewed images as optimized JPEGs to both local public folders.
+The saved `collections/zzzzzz-petits-motifs-dec-2026.json` extension is reapplied
+by future catalog syncs. Generation uses the built-in image tool; this script
+only exports already reviewed assets and retains the full PNG originals.
+
 ## Preference results
 
 Each saved product choice identifies an illustration (`designId`), colour
