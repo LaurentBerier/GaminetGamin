@@ -1,0 +1,436 @@
+{
+  "mode": "item-variants",
+  "items": [
+    {
+      "id": "v3-guybrule-hoodie-black",
+      "designId": "V3_GuyBrule",
+      "title": "Guy Brûle",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "black",
+        "hex": "#20201f",
+        "label": {
+          "fr": "Noir",
+          "en": "Black"
+        }
+      },
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "image": "/catalog/v3-guybrule-hoodie-black-8e8acaac0f.webp",
+      "artworkImage": "/designs/v3-guybrule-guimauve-ddd2b63984.webp",
+      "active": true,
+      "source": {
+        "collection": "studio-nov-2026",
+        "file": "v3-guybrule-hoodie-black-8e8acaac0f.webp",
+        "artworkFile": "GuyBrule-guimauve-v3-bras-alignes.png",
+        "checksum": "8e8acaac0f6b4abf",
+        "artworkChecksum": "209aca0d63caf935"
+      },
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "310x295",
+        "centerPx": "627x505"
+      }
+    },
+    {
+      "id": "colorchoices-v3-guybrule-hoodie-bright-teal",
+      "designId": "V3_GuyBrule",
+      "title": "Guy Brûle",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "bright-teal",
+        "hex": "#11aaa1",
+        "label": {
+          "fr": "Turquoise vif",
+          "en": "Bright teal"
+        }
+      },
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "image": "/catalog/colorchoices-v3-guybrule-hoodie-bright-teal-436cc4b9ef.webp",
+      "artworkImage": "/designs/v3-guybrule-guimauve-ddd2b63984.webp",
+      "active": true,
+      "source": {
+        "collection": "studio-nov-2026",
+        "file": "colorchoices-v3-guybrule-hoodie-bright-teal-436cc4b9ef.webp",
+        "artworkFile": "GuyBrule-guimauve-v3-bras-alignes.png",
+        "checksum": "436cc4b9efc45ab1",
+        "artworkChecksum": "209aca0d63caf935"
+      },
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "310x295",
+        "centerPx": "627x505"
+      }
+    },
+    {
+      "designId": "IMG_6166",
+      "title": "Le Flatuleur Mental",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6166-tshirt-black",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "black",
+        "hex": "#20201f",
+        "label": {
+          "fr": "Noir",
+          "en": "Black"
+        }
+      },
+      "image": "/catalog/studio-img-6166-tshirt-black-bc41dd49e3.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "294x336",
+        "centerPx": "444x406"
+      },
+      "source": {
+        "collection": "studio-nov-2026",
+        "file": "studio-img-6166-tshirt-black-bc41dd49e3.webp",
+        "artworkFile": "IMG_6166-colored.png",
+        "checksum": "bc41dd49e3001612",
+        "artworkChecksum": "4584c870c2397209"
+      }
+    },
+    {
+      "designId": "IMG_6166",
+      "title": "Le Flatuleur Mental",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6166-tshirt-white",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "white",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Blanc",
+          "en": "White"
+        }
+      },
+      "image": "/catalog/studio-img-6166-tshirt-white-d1a3e4cc76.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "294x336",
+        "centerPx": "444x406"
+      },
+      "source": {
+        "collection": "studio-nov-2026",
+        "file": "studio-img-6166-tshirt-white-d1a3e4cc76.webp",
+        "artworkFile": "IMG_6166-colored.png",
+        "checksum": "d1a3e4cc767dea54",
+        "artworkChecksum": "4584c870c2397209"
+      }
+    },
+    {
+      "designId": "IMG_6166",
+      "title": "Le Flatuleur Mental",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6166-tshirt-electric-violet",
+      "sectionId": "vivid",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "electric-violet",
+        "hex": "#7740d6",
+        "label": {
+          "fr": "Violet électrique",
+          "en": "Electric violet"
+        }
+      },
+      "image": "/catalog/studio-img-6166-tshirt-electric-violet-6b503d14cc.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "415x475",
+        "centerPx": "627x574"
+      },
+      "source": {
+        "collection": "studio-nov-2026",
+        "file": "studio-img-6166-tshirt-electric-violet-6b503d14cc.webp",
+        "artworkFile": "IMG_6166-colored.png",
+        "checksum": "6b503d14cc212668",
+        "artworkChecksum": "4584c870c2397209"
+      }
+    },
+    {
+      "designId": "IMG_6555",
+      "title": "Le Crabe Timide",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6555-tshirt-white",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "white",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Blanc",
+          "en": "White"
+        }
+      },
+      "image": "/catalog/studio-img-6555-tshirt-white-ccb4f5d7cb.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "104x86",
+        "centerPx": "547x277"
+      },
+      "source": {
+        "collection": "studio-nov-2026",
+        "file": "studio-img-6555-tshirt-white-ccb4f5d7cb.webp",
+        "artworkFile": "IMG_6555-colored.png",
+        "checksum": "ccb4f5d7cbd052e8",
+        "artworkChecksum": "6061652bd85e996b"
+      }
+    },
+    {
+      "designId": "IMG_6555",
+      "title": "Le Crabe Timide",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6555-tshirt-black",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "black",
+        "hex": "#20201f",
+        "label": {
+          "fr": "Noir",
+          "en": "Black"
+        }
+      },
+      "image": "/catalog/studio-img-6555-tshirt-black-417881ebb0.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "104x86",
+        "centerPx": "547x277"
+      },
+      "source": {
+        "collection": "studio-nov-2026",
+        "file": "studio-img-6555-tshirt-black-417881ebb0.webp",
+        "artworkFile": "IMG_6555-colored.png",
+        "checksum": "417881ebb040258f",
+        "artworkChecksum": "6061652bd85e996b"
+      }
+    },
+    {
+      "designId": "IMG_6555",
+      "title": "Le Crabe Timide",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6555-tshirt-navy",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "image": "/catalog/studio-img-6555-tshirt-navy-f89f149d61.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "147x122",
+        "centerPx": "774x391"
+      },
+      "source": {
+        "collection": "studio-nov-2026",
+        "file": "studio-img-6555-tshirt-navy-f89f149d61.webp",
+        "artworkFile": "IMG_6555-colored.png",
+        "checksum": "f89f149d6156745e",
+        "artworkChecksum": "6061652bd85e996b"
+      }
+    },
+    {
+      "designId": "IMG_6556",
+      "title": "Le Crabe qui Salue",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6556-tshirt-electric-violet",
+      "sectionId": "vivid",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "electric-violet",
+        "hex": "#7740d6",
+        "label": {
+          "fr": "Violet électrique",
+          "en": "Electric violet"
+        }
+      },
+      "image": "/catalog/studio-img-6556-tshirt-electric-violet-6788931c30.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "350x320",
+        "centerPx": "627x516"
+      },
+      "source": {
+        "collection": "studio-nov-2026",
+        "file": "studio-img-6556-tshirt-electric-violet-6788931c30.webp",
+        "artworkFile": "IMG_6556-colored.png",
+        "checksum": "6788931c30e4875a",
+        "artworkChecksum": "ba3dee2b643cdf9a"
+      }
+    },
+    {
+      "designId": "IMG_6556",
+      "title": "Le Crabe qui Salue",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6556-tshirt-black",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "black",
+        "hex": "#20201f",
+        "label": {
+          "fr": "Noir",
+          "en": "Black"
+        }
+      },
+      "image": "/catalog/studio-img-6556-tshirt-black-2c2f419395.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "248x226",
+        "centerPx": "444x365"
+      },
+      "source": {
+        "collection": "studio-nov-2026",
+        "file": "studio-img-6556-tshirt-black-2c2f419395.webp",
+        "artworkFile": "IMG_6556-colored.png",
+        "checksum": "2c2f419395933a73",
+        "artworkChecksum": "ba3dee2b643cdf9a"
+      }
+    },
+    {
+      "designId": "IMG_6556",
+      "title": "Le Crabe qui Salue",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6556-tshirt-white",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "white",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Blanc",
+          "en": "White"
+        }
+      },
+      "image": "/catalog/studio-img-6556-tshirt-white-dc827d402b.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "248x226",
+        "centerPx": "444x365"
+      },
+      "source": {
+        "collection": "studio-nov-2026",
+        "file": "studio-img-6556-tshirt-white-dc827d402b.webp",
+        "artworkFile": "IMG_6556-colored.png",
+        "checksum": "dc827d402be1363e",
+        "artworkChecksum": "ba3dee2b643cdf9a"
+      }
+    }
+  ]
+}

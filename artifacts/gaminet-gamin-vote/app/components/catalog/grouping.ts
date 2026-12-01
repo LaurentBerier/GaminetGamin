@@ -2,6 +2,7 @@ export type CatalogItem = {
   id: string;
   designId: string;
   title: string;
+  previousTitle?: string;
   sectionId: string;
   active: boolean;
   image: string;

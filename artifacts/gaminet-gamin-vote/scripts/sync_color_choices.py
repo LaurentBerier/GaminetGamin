@@ -9,7 +9,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from PIL import Image
-from collection_extensions import merge_extension
+from collection_extensions import apply_extensions, merge_extension
 
 SITE = Path(__file__).resolve().parents[1]
 
@@ -132,14 +132,16 @@ def main():
             "themes": main_catalog.get("themes", []),
             "specialCollections": main_catalog.get("specialCollections", []),
         }
-        catalog = merge_extension(catalog, extension)
+        collection_dir = site / "content/collections"
+        extension_file = collection_dir / "zz-color-choices.json"
+        catalog = apply_extensions(merge_extension(catalog, extension), collection_dir, after=extension_file.name)
         grouped = defaultdict(set)
         for item in catalog["items"]:
             if item["active"]:
                 grouped[(item["designId"], item["garment"]["id"])].add(item["color"]["id"])
         assert all(len(colors) >= 2 for colors in grouped.values()), "Every product needs at least two colours"
         assert len({item["id"] for item in catalog["items"]}) == len(catalog["items"])
-        (site / "content/collections/zz-color-choices.json").write_text(json.dumps(extension, ensure_ascii=False, indent=2) + "\n")
+        extension_file.write_text(json.dumps(extension, ensure_ascii=False, indent=2) + "\n")
         (site / "content/catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
         print(str(site) + ": " + str(len(catalog["items"])) + " variants, " + str(len(grouped)) + " product pages; all have 2+ colours")
 

@@ -27,6 +27,7 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
   const [route, setRoute] = useState<Route>(emptyRoute);
   const [category, setCategory] = useState('all');
   const [collection, setCollection] = useState('all');
+  const [shade, setShade] = useState('all');
   const [theme, setTheme] = useState('all');
   const [query, setQuery] = useState('');
   const [selected, setSelected] = useState<string[]>([]);
@@ -53,6 +54,7 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
     setRoute({ product: params.get('product') ?? '', color: params.get('color') ?? '', legacyItem: params.get('item') ?? '' });
     setCategory(garmentCategory(params.get('type') ?? 'all'));
     setCollection(params.get('collection') ?? 'all');
+    setShade(params.get('couleur') ?? 'all');
     setTheme(params.get('theme') ?? 'all');
     setQuery(params.get('q') ?? '');
     setShopPath(window.location.pathname);
@@ -133,20 +135,24 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
     ?? product?.variants[0];
   const recommendations = useMemo(() => product ? relatedProducts(product, products) : null, [product, products]);
   const categoryIds = categoryOrder.filter((id) => products.some((entry) => garmentCategory(entry.garmentId) === id));
+  const colors = useMemo(() => {
+    const byId = new Map(catalog.items.filter((item) => item.active).map((item) => [item.color.id, item.color]));
+    return [...byId.values()].sort((a, b) => a.label.fr.localeCompare(b.label.fr, 'fr'));
+  }, [catalog.items]);
   const filtered = useMemo(() => {
     const text = query.trim().toLocaleLowerCase('fr');
     const chestCollection = collection === 'cote-coeur';
     return products.flatMap((entry) => {
       if (category !== 'all' && garmentCategory(entry.garmentId) !== category) return [];
       const variants = entry.variants.filter((item) =>
-        (collection === 'all' || (chestCollection ? item.render?.placement === 'left-chest' : item.specialCollectionId === collection || item.sectionId === collection))
+        (shade === 'all' || item.color.id === shade)
+        && (collection === 'all' || (chestCollection ? item.render?.placement === 'left-chest' : item.specialCollectionId === collection || item.sectionId === collection))
         && (theme === 'all' || item.themeId === theme)
-        && (!text || [item.title, item.garment.label.fr, item.color.label.fr].join(' ').toLocaleLowerCase('fr').includes(text)));
+        && (!text || [item.title, item.previousTitle, item.garment.label.fr, item.color.label.fr].join(' ').toLocaleLowerCase('fr').includes(text)));
       return variants.length ? [{ ...entry, variants }] : [];
     });
-  }, [products, category, collection, theme, query]);
+  }, [products, category, collection, shade, theme, query]);
   const designCount = new Set(products.map((entry) => entry.designId)).size;
-  const newDesignCount = new Set(products.filter((entry) => entry.designId.startsWith('V3_')).map((entry) => entry.designId)).size;
   const status = !ready ? 'Chargement des favoris…' : saveState === 'saving' ? 'Enregistrement…' : saveState === 'saved' ? 'Chaque favori est enregistré et compté, même si vous vous arrêtez ici.' : saveState === 'error' ? 'Connexion interrompue — réessayez votre vote' : 'Vos coups de cœur comptent.';
   const maxSelections = catalog.campaign.maxSelections;
   const mainOrigin = standalone ? 'https://gaminetgamin.com' : '';
@@ -159,7 +165,7 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
   function browseUrl() {
     const url = new URL(window.location.href);
     for (const key of ['product', 'color', 'item']) url.searchParams.delete(key);
-    for (const [key, value] of [['type', category], ['collection', collection], ['theme', theme], ['q', query]]) {
+    for (const [key, value] of [['type', category], ['collection', collection], ['couleur', shade], ['theme', theme], ['q', query]]) {
       if (value && value !== 'all') url.searchParams.set(key, value);
       else url.searchParams.delete(key);
     }
@@ -167,7 +173,7 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
   }
   function garmentCategoryHref(garmentId: string) {
     const url = browseUrl();
-    for (const key of ['collection', 'theme', 'q']) url.searchParams.delete(key);
+    for (const key of ['collection', 'couleur', 'theme', 'q']) url.searchParams.delete(key);
     url.searchParams.set('type', garmentCategory(garmentId));
     return url.pathname + url.search;
   }
@@ -201,19 +207,20 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
   function showCollection(reset = false) {
     const url = browseUrl();
     if (reset) {
-      for (const key of ['type', 'collection', 'theme', 'q']) url.searchParams.delete(key);
-      setCategory('all'); setCollection('all'); setTheme('all'); setQuery('');
+      for (const key of ['type', 'collection', 'couleur', 'theme', 'q']) url.searchParams.delete(key);
+      setCategory('all'); setCollection('all'); setShade('all'); setTheme('all'); setQuery('');
     }
     window.history.pushState({}, '', url);
     setRoute(emptyRoute);
     window.scrollTo({ top: reset ? 0 : browsePosition.current, behavior: 'instant' });
   }
-  function updateFilter(key: 'type' | 'collection' | 'theme' | 'q', value: string) {
+  function updateFilter(key: 'type' | 'collection' | 'couleur' | 'theme' | 'q', value: string) {
     const url = new URL(window.location.href);
     if (value && value !== 'all') url.searchParams.set(key, value); else url.searchParams.delete(key);
     window.history.replaceState({}, '', url);
     if (key === 'type') setCategory(garmentCategory(value));
     if (key === 'collection') setCollection(value);
+    if (key === 'couleur') setShade(value);
     if (key === 'theme') setTheme(value);
     if (key === 'q') setQuery(value);
   }
@@ -266,9 +273,10 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
   }
   function card(entry: ProductGroup) {
     const image = entry.variants[0];
+    const colorCount = entry.variants.length + (entry.variants.length === 1 ? ' couleur' : ' couleurs');
     const likes = entry.variants.filter((item) => selected.includes(item.id)).length;
     return <article key={entry.id} className="group overflow-hidden rounded-3xl border border-stone-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg" data-product-id={entry.id}>
-      <a href={productUrl(shopPath, entry)} onClick={(event) => productClick(event, entry)} className="relative block overflow-hidden" aria-label={entry.title + ' — ' + image.garment.label.fr + ', ' + entry.variants.length + ' couleurs'}>
+      <a href={productUrl(shopPath, entry)} onClick={(event) => productClick(event, entry)} className="relative block overflow-hidden" aria-label={entry.title + ' — ' + image.garment.label.fr + ', ' + colorCount}>
         <img src={image.image} alt={entry.title + ' — ' + image.garment.label.fr + ' ' + image.color.label.fr} loading="lazy" className="aspect-square w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
         {likes > 0 && <span className="absolute right-3 top-3 rounded-full bg-[#ff718a] px-3 py-2 text-sm font-bold">♥ {likes}</span>}
       </a>
@@ -276,11 +284,11 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
         <p className="text-sm font-semibold text-stone-500">{image.garment.label.fr}</p>
         <h3 className="mt-1 text-lg font-black leading-tight"><a href={productUrl(shopPath, entry)} onClick={(event) => productClick(event, entry)}>{entry.title}</a></h3>
         <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-1.5" aria-label={entry.variants.length + ' couleurs proposées'}>
+          <div className="flex flex-wrap items-center gap-1.5" aria-label={colorCount}>
             {entry.variants.map((item) => <a key={item.id} href={productUrl(shopPath, entry, item)} onClick={(event) => productClick(event, entry, item)} aria-label={entry.title + ' en ' + item.color.label.fr} title={item.color.label.fr} className="grid h-8 w-8 place-items-center rounded-full border border-stone-200 hover:border-stone-800"><span className="h-5 w-5 rounded-full border border-black/10" style={{ backgroundColor: item.color.hex }} /></a>)}
           </div>
         </div>
-        <p className="mt-3 text-sm font-semibold text-stone-500">{entry.variants.length} couleurs · Choisir mon modèle</p>
+        <p className="mt-3 text-sm font-semibold text-stone-500">{colorCount} · Choisir mon modèle</p>
       </div>
     </article>;
   }
@@ -360,19 +368,19 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
           <div><p className="text-sm font-bold uppercase tracking-[0.18em] text-[#96682f]">Des petits dessins. Beaucoup de caractère.</p><h1 className="mt-3 text-4xl font-black tracking-tight sm:text-6xl">À chacun son coup de cœur.</h1><p className="mt-5 max-w-2xl text-lg leading-relaxed text-stone-600">Choisissez un vêtement, trouvez votre dessin, puis explorez ses couleurs. Chaque cœur compte, sans minimum de choix. Répondez aux questions sur le prix seulement si vous le souhaitez.</p></div>
           <div className="flex shrink-0 items-center gap-4 text-sm text-stone-500 lg:max-w-xs lg:flex-col lg:items-start"><ArtworkAccent name="chat" eager className="w-24 -rotate-6 lg:w-32" /><div><p><strong className="text-2xl text-[#201c19]">{products.length}</strong> modèles · {designCount} dessins</p><p className="mt-2" role="status" aria-live="polite">{status}</p></div></div>
         </div>
-        {newDesignCount > 0 && <div className="mt-8 flex flex-col justify-between gap-4 rounded-3xl bg-[#e9e1fa] p-5 sm:flex-row sm:items-center sm:p-6"><div><p className="font-black">Les nouveautés V3 sont là.</p><p className="mt-1 text-base text-[#594276]">{newDesignCount} nouveaux dessins, à découvrir dans toutes leurs couleurs.</p></div><button type="button" onClick={() => { updateFilter('type', 'all'); updateFilter('collection', 'nouveautes-v3'); updateFilter('theme', 'all'); updateFilter('q', ''); }} className="shrink-0 rounded-full bg-[#201c19] px-5 py-3 text-sm font-bold text-white">Voir les nouveautés</button></div>}
       </section>
       <section className="mx-auto max-w-7xl px-4 pb-20 sm:px-6" aria-label="Catalogue par type de vêtement">
         <div className="mb-8 rounded-3xl border border-stone-200 bg-white p-4 sm:p-5">
           <div className="flex gap-2 overflow-x-auto pb-3" aria-label="Types de vêtements">
             {['all', ...categoryIds].map((id) => <button key={id} type="button" onClick={() => updateFilter('type', id)} aria-pressed={category === id} className={'shrink-0 rounded-full px-4 py-3 text-sm font-bold ' + (category === id ? 'bg-[#201c19] text-white' : 'bg-stone-100 text-stone-600 hover:bg-stone-200')}>{id === 'all' ? 'Tout' : garmentNames[id]}</button>)}
           </div>
-          <div className="grid gap-3 border-t border-stone-100 pt-4 sm:grid-cols-3">
+          <div className="grid gap-3 border-t border-stone-100 pt-4 sm:grid-cols-2 lg:grid-cols-4">
             <label className="block text-sm font-semibold text-stone-500">Rechercher<input type="search" value={query} onChange={(event) => updateFilter('q', event.target.value)} placeholder="Un dessin, une couleur…" className="mt-1 w-full rounded-xl border border-stone-200 bg-[#faf9f6] px-3 py-3 text-base text-[#201c19]" /></label>
             <label className="block text-sm font-semibold text-stone-500">Collection<select value={collection} onChange={(event) => updateFilter('collection', event.target.value)} className="mt-1 w-full rounded-xl border border-stone-200 bg-[#faf9f6] px-3 py-3 text-base text-[#201c19]"><option value="all">Toutes les collections</option><option value="cote-coeur">Petits motifs côté cœur</option>{catalog.specialCollections?.map((entry) => <option key={entry.id} value={entry.id}>{entry.label.fr}</option>)}</select></label>
+            <label className="block text-sm font-semibold text-stone-500">Couleur<select value={shade} onChange={(event) => updateFilter('couleur', event.target.value)} className="mt-1 w-full rounded-xl border border-stone-200 bg-[#faf9f6] px-3 py-3 text-base text-[#201c19]"><option value="all">Toutes les couleurs</option>{colors.map((color) => <option key={color.id} value={color.id}>{color.label.fr}</option>)}</select></label>
             <label className="block text-sm font-semibold text-stone-500">Univers<select value={theme} onChange={(event) => updateFilter('theme', event.target.value)} className="mt-1 w-full rounded-xl border border-stone-200 bg-[#faf9f6] px-3 py-3 text-base text-[#201c19]"><option value="all">Tous les univers</option>{catalog.themes?.map((entry) => <option key={entry.id} value={entry.id}>{entry.label.fr}</option>)}</select></label>
           </div>
-          <div className="mt-4 flex items-center justify-between text-sm text-stone-500"><span>{filtered.length} modèles</span><button type="button" onClick={() => { updateFilter('type', 'all'); updateFilter('collection', 'all'); updateFilter('theme', 'all'); updateFilter('q', ''); }} className="font-bold underline underline-offset-4">Tout réinitialiser</button></div>
+          <div className="mt-4 flex items-center justify-between text-sm text-stone-500"><span>{filtered.length} modèles</span><button type="button" onClick={() => { updateFilter('type', 'all'); updateFilter('collection', 'all'); updateFilter('couleur', 'all'); updateFilter('theme', 'all'); updateFilter('q', ''); }} className="font-bold underline underline-offset-4">Tout réinitialiser</button></div>
         </div>
         <div className="space-y-14">
           {categoryIds.map((id) => {

@@ -10,6 +10,11 @@ html {
   animation: artwork-hello 700ms ease-out both;
 }
 
+.artwork-accent[data-artwork="harry"] img {
+  /* The white contour is already part of the display asset. */
+  filter: none;
+}
+
 @keyframes artwork-hello {
   from { opacity: 0; transform: translateY(8px) rotate(-4deg); }
   to { opacity: 1; transform: translateY(0) rotate(0); }

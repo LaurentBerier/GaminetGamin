@@ -1,0 +1,4246 @@
+{
+  "mode": "item-variants",
+  "items": [
+    {
+      "designId": "IMG_6170",
+      "title": "Dart la Grenouille",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6170-longsleeve-navy",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6170-longsleeve-navy-57b83a404e.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "766x411"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6170-longsleeve-navy-57b83a404e.webp",
+        "artworkFile": "IMG_6170-colored.png",
+        "checksum": "57b83a404ea0efc3",
+        "artworkChecksum": "c9c0c0b31bc41b80"
+      }
+    },
+    {
+      "designId": "IMG_6504",
+      "title": "Monsieur Tartine",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6504-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6504-crewneck-navy-e5b7471ad0.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "109x114",
+        "centerPx": "537x297"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6504-crewneck-navy-e5b7471ad0.webp",
+        "artworkFile": "IMG_6504-colored.png",
+        "checksum": "e5b7471ad06f90e9",
+        "artworkChecksum": "78845fd33b5ac227"
+      }
+    },
+    {
+      "designId": "IMG_6799",
+      "title": "Le Bagel Méchant",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6799-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6799-hoodie-navy-ef988b2fb6.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "257x257",
+        "centerPx": "444x408"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6799-hoodie-navy-ef988b2fb6.webp",
+        "artworkFile": "IMG_6799-colored.png",
+        "checksum": "ef988b2fb618cf3a",
+        "artworkChecksum": "cc85f3563487561b"
+      }
+    },
+    {
+      "designId": "V2_20260823_142759",
+      "title": "Axolotl Solo Électrique",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-v2-20260823-142759-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-v2-20260823-142759-hoodie-navy-c3b2a81066.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "112x110",
+        "centerPx": "534x335"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260823-142759-hoodie-navy-c3b2a81066.webp",
+        "artworkFile": "V2_20260823_142759-colored.png",
+        "checksum": "c3b2a81066d0fb6b",
+        "artworkChecksum": "323ae21e0babc774"
+      }
+    },
+    {
+      "designId": "V2_20260823_142814",
+      "title": "Dino Tempo",
+      "themeId": "musique-et-cosmos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-v2-20260823-142814-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-v2-20260823-142814-crewneck-navy-222cfbccd3.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "109x114",
+        "centerPx": "537x297"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260823-142814-crewneck-navy-222cfbccd3.webp",
+        "artworkFile": "V2_20260823_142814-colored.png",
+        "checksum": "222cfbccd3de217b",
+        "artworkChecksum": "96c0dc0ac6373a98"
+      }
+    },
+    {
+      "designId": "IMG_6166",
+      "title": "Le Flatuleur Mental",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6166-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6166-hoodie-navy-7457dc2f96.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "257x257",
+        "centerPx": "444x408"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6166-hoodie-navy-7457dc2f96.webp",
+        "artworkFile": "IMG_6166-colored.png",
+        "checksum": "7457dc2f96546bc5",
+        "artworkChecksum": "4584c870c2397209"
+      }
+    },
+    {
+      "designId": "V2_20260805_140323",
+      "title": "Le Monstre Fourchette",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-v2-20260805-140323-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-v2-20260805-140323-crewneck-navy-8e9f060513.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "109x114",
+        "centerPx": "537x297"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260805-140323-crewneck-navy-8e9f060513.webp",
+        "artworkFile": "V2_20260805_140323-colored.png",
+        "checksum": "8e9f060513169cfa",
+        "artworkChecksum": "4b86ce3b048043ab"
+      }
+    },
+    {
+      "designId": "V2_20260805_140342",
+      "title": "Wallie",
+      "themeId": "royaume-des-pepins",
+      "specialCollectionId": "royaume-des-pepins",
+      "collectionRole": {
+        "fr": "Personnage du jeu",
+        "en": "Game character"
+      },
+      "active": true,
+      "id": "studio-v2-20260805-140342-longsleeve-navy",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-v2-20260805-140342-longsleeve-navy-0b918c1061.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "766x411"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260805-140342-longsleeve-navy-0b918c1061.webp",
+        "artworkFile": "V2_20260805_140342-colored.png",
+        "checksum": "0b918c10612e4f79",
+        "artworkChecksum": "a4375fe47354fae2"
+      }
+    },
+    {
+      "designId": "V2_20260823_142700",
+      "title": "Bang Bang et le Lapin Géant",
+      "themeId": "musique-et-cosmos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-v2-20260823-142700-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-v2-20260823-142700-crewneck-navy-968243c27b.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "275x306",
+        "centerPx": "444x395"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260823-142700-crewneck-navy-968243c27b.webp",
+        "artworkFile": "V2_20260823_142700-colored.png",
+        "checksum": "968243c27b31fc68",
+        "artworkChecksum": "1f79aaf4d478c97f"
+      }
+    },
+    {
+      "designId": "V2_20260823_142814",
+      "title": "Dino Tempo",
+      "themeId": "musique-et-cosmos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-v2-20260823-142814-longsleeve-navy",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-v2-20260823-142814-longsleeve-navy-92f8ff86b8.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "766x411"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260823-142814-longsleeve-navy-92f8ff86b8.webp",
+        "artworkFile": "V2_20260823_142814-colored.png",
+        "checksum": "92f8ff86b8b3109c",
+        "artworkChecksum": "96c0dc0ac6373a98"
+      }
+    },
+    {
+      "designId": "IMG_6444",
+      "title": "Le Rêve du Capybara",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6444-longsleeve-navy",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6444-longsleeve-navy-a4cc34c83e.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "766x411"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6444-longsleeve-navy-a4cc34c83e.webp",
+        "artworkFile": "IMG_6444-colored.png",
+        "checksum": "a4cc34c83e225926",
+        "artworkChecksum": "6fc4de01f8eb1bfe"
+      }
+    },
+    {
+      "designId": "IMG_6553",
+      "title": "Le Microboss",
+      "themeId": "royaume-des-pepins",
+      "specialCollectionId": "royaume-des-pepins",
+      "collectionRole": {
+        "fr": "Boss des microbes",
+        "en": "Microbe boss"
+      },
+      "active": true,
+      "id": "studio-img-6553-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6553-crewneck-navy-b56cea51ec.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "109x114",
+        "centerPx": "537x297"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6553-crewneck-navy-b56cea51ec.webp",
+        "artworkFile": "IMG_6553-colored.png",
+        "checksum": "b56cea51ec999298",
+        "artworkChecksum": "7656efa80a124c6a"
+      }
+    },
+    {
+      "designId": "V2_20260823_142456",
+      "title": "La Pizza Zinzin",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-v2-20260823-142456-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-v2-20260823-142456-hoodie-navy-176c3a207b.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "112x110",
+        "centerPx": "534x335"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260823-142456-hoodie-navy-176c3a207b.webp",
+        "artworkFile": "V2_20260823_142456-colored.png",
+        "checksum": "176c3a207bccfeb4",
+        "artworkChecksum": "8df051a51261b1b6"
+      }
+    },
+    {
+      "designId": "V2_20260823_142638",
+      "title": "Le Bol Cosmique",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-v2-20260823-142638-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-v2-20260823-142638-crewneck-navy-71a5be2037.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "109x114",
+        "centerPx": "537x297"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260823-142638-crewneck-navy-71a5be2037.webp",
+        "artworkFile": "V2_20260823_142638-colored.png",
+        "checksum": "71a5be2037e352f7",
+        "artworkChecksum": "8ce3466435a9cc29"
+      }
+    },
+    {
+      "designId": "IMG_6554",
+      "title": "Lapin Flamme",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6554-longsleeve-navy",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6554-longsleeve-navy-d5ad542c9f.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "766x411"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6554-longsleeve-navy-d5ad542c9f.webp",
+        "artworkFile": "IMG_6554-colored.png",
+        "checksum": "d5ad542c9fe46ba2",
+        "artworkChecksum": "8c63f6e791c4e49c"
+      }
+    },
+    {
+      "designId": "V2_20260805_140256",
+      "title": "Le Microbe Ébahi",
+      "themeId": "royaume-des-pepins",
+      "specialCollectionId": "royaume-des-pepins",
+      "collectionRole": {
+        "fr": "Microbe surpris",
+        "en": "Surprised microbe"
+      },
+      "active": true,
+      "id": "studio-v2-20260805-140256-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-v2-20260805-140256-hoodie-navy-1ab40b3474.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "112x110",
+        "centerPx": "534x335"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260805-140256-hoodie-navy-1ab40b3474.webp",
+        "artworkFile": "V2_20260805_140256-colored.png",
+        "checksum": "1ab40b34743a41ec",
+        "artworkChecksum": "dad5936cdb97091c"
+      }
+    },
+    {
+      "designId": "V2_20260823_142700",
+      "title": "Bang Bang et le Lapin Géant",
+      "themeId": "musique-et-cosmos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-v2-20260823-142700-longsleeve-navy",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-v2-20260823-142700-longsleeve-navy-ec8c6113fb.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "389x433",
+        "centerPx": "627x558"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260823-142700-longsleeve-navy-ec8c6113fb.webp",
+        "artworkFile": "V2_20260823_142700-colored.png",
+        "checksum": "ec8c6113fbcefccb",
+        "artworkChecksum": "1f79aaf4d478c97f"
+      }
+    },
+    {
+      "designId": "V2_20260823_142759",
+      "title": "Axolotl Solo Électrique",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-v2-20260823-142759-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-v2-20260823-142759-crewneck-navy-7184902e3d.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "109x114",
+        "centerPx": "537x297"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260823-142759-crewneck-navy-7184902e3d.webp",
+        "artworkFile": "V2_20260823_142759-colored.png",
+        "checksum": "7184902e3db22fc6",
+        "artworkChecksum": "323ae21e0babc774"
+      }
+    },
+    {
+      "designId": "BreuvageGentilGlace",
+      "title": "Le Frappé Joyeux",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-breuvagegentilglace-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-breuvagegentilglace-hoodie-navy-1d29baae02.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "112x110",
+        "centerPx": "534x335"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-breuvagegentilglace-hoodie-navy-1d29baae02.webp",
+        "artworkFile": "BreuvageGentilGlace-colored.png",
+        "checksum": "1d29baae02059072",
+        "artworkChecksum": "0cb8fb48ca132867"
+      }
+    },
+    {
+      "designId": "IMG_0103",
+      "title": "Nounours Bonjour",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-0103-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-0103-crewneck-navy-8ec90e273f.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "109x114",
+        "centerPx": "537x297"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-0103-crewneck-navy-8ec90e273f.webp",
+        "artworkFile": "IMG_0103-colored.png",
+        "checksum": "8ec90e273f671cc9",
+        "artworkChecksum": "c69ed5b69af902ef"
+      }
+    },
+    {
+      "designId": "IMG_6164",
+      "title": "Clovis aux Ailes Folles",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6164-longsleeve-navy",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6164-longsleeve-navy-cbaae01194.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "766x411"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6164-longsleeve-navy-cbaae01194.webp",
+        "artworkFile": "IMG_6164-colored.png",
+        "checksum": "cbaae011944fef78",
+        "artworkChecksum": "a1476db0c12bb8bf"
+      }
+    },
+    {
+      "designId": "IMG_6165",
+      "title": "La Fleur de l'Étrange",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6165-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6165-hoodie-navy-c1ab3ab0f5.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "257x257",
+        "centerPx": "444x408"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6165-hoodie-navy-c1ab3ab0f5.webp",
+        "artworkFile": "IMG_6165-colored.png",
+        "checksum": "c1ab3ab0f56c1036",
+        "artworkChecksum": "9b61cfe46d21813e"
+      }
+    },
+    {
+      "designId": "IMG_6166",
+      "title": "Le Flatuleur Mental",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6166-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6166-crewneck-navy-1cddf9e5b0.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "275x306",
+        "centerPx": "444x395"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6166-crewneck-navy-1cddf9e5b0.webp",
+        "artworkFile": "IMG_6166-colored.png",
+        "checksum": "1cddf9e5b0098b3f",
+        "artworkChecksum": "4584c870c2397209"
+      }
+    },
+    {
+      "designId": "IMG_6169",
+      "title": "Le Plongeur Farceur",
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6169-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6169-crewneck-navy-6b5c715540.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "109x114",
+        "centerPx": "537x297"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6169-crewneck-navy-6b5c715540.webp",
+        "artworkFile": "IMG_6169-colored.png",
+        "checksum": "6b5c7155404030ba",
+        "artworkChecksum": "2e2ce59aeade9ee4"
+      }
+    },
+    {
+      "designId": "IMG_6173",
+      "title": "Le Chalet",
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6173-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6173-hoodie-navy-1a249ce3d1.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "112x110",
+        "centerPx": "534x335"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6173-hoodie-navy-1a249ce3d1.webp",
+        "artworkFile": "IMG_6173-colored.png",
+        "checksum": "1a249ce3d1ee75da",
+        "artworkChecksum": "93d189e40c019e70"
+      }
+    },
+    {
+      "designId": "IMG_6175",
+      "title": "Le Gang des Bêtes",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6175-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6175-crewneck-navy-0db15bd65f.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "275x306",
+        "centerPx": "444x395"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6175-crewneck-navy-0db15bd65f.webp",
+        "artworkFile": "IMG_6175-colored.png",
+        "checksum": "0db15bd65fa68649",
+        "artworkChecksum": "1622888921c71b41"
+      }
+    },
+    {
+      "designId": "IMG_6211",
+      "title": "Zoé et le Chat-Ramen",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6211-longsleeve-navy",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6211-longsleeve-navy-a4becd7e1e.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "389x433",
+        "centerPx": "627x558"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6211-longsleeve-navy-a4becd7e1e.webp",
+        "artworkFile": "IMG_6211-colored.png",
+        "checksum": "a4becd7e1e2890b2",
+        "artworkChecksum": "cf99a88b6fc9cd83"
+      }
+    },
+    {
+      "designId": "IMG_6212",
+      "title": "Les Montagnes Copines",
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6212-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6212-hoodie-navy-66442bb949.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "112x110",
+        "centerPx": "534x335"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6212-hoodie-navy-66442bb949.webp",
+        "artworkFile": "IMG_6212-colored.png",
+        "checksum": "66442bb949280965",
+        "artworkChecksum": "661a2de9ce2022de"
+      }
+    },
+    {
+      "designId": "IMG_6218",
+      "title": "Chaise Haricot",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6218-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6218-crewneck-navy-48ad505cce.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "275x306",
+        "centerPx": "444x395"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6218-crewneck-navy-48ad505cce.webp",
+        "artworkFile": "IMG_6218-colored.png",
+        "checksum": "48ad505cce3bfbce",
+        "artworkChecksum": "3ac841245bb401fa"
+      }
+    },
+    {
+      "designId": "IMG_6282",
+      "title": "Clody-Clod",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6282-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6282-crewneck-navy-30c61952f3.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "109x114",
+        "centerPx": "537x297"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6282-crewneck-navy-30c61952f3.webp",
+        "artworkFile": "IMG_6282-colored.png",
+        "checksum": "30c61952f335a1b1",
+        "artworkChecksum": "f01921a44d82f025"
+      }
+    },
+    {
+      "designId": "IMG_6283 2",
+      "title": "La Boutique des Canards",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6283-2-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6283-2-crewneck-navy-38bb5b3cd2.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "275x306",
+        "centerPx": "444x395"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6283-2-crewneck-navy-38bb5b3cd2.webp",
+        "artworkFile": "IMG_6283 2-colored.png",
+        "checksum": "38bb5b3cd2b80609",
+        "artworkChecksum": "bcb9536aa3ef6f25"
+      }
+    },
+    {
+      "designId": "IMG_6284",
+      "title": "Gros Toudou de Mauvaise Humeur",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6284-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6284-crewneck-navy-0f762ebc1d.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "275x306",
+        "centerPx": "444x395"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6284-crewneck-navy-0f762ebc1d.webp",
+        "artworkFile": "IMG_6284-colored.png",
+        "checksum": "0f762ebc1dd876f9",
+        "artworkChecksum": "5c0db58703497a99"
+      }
+    },
+    {
+      "designId": "IMG_6285",
+      "title": "Chat-Disco",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6285-longsleeve-navy",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6285-longsleeve-navy-1ea70b2888.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "389x433",
+        "centerPx": "627x558"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6285-longsleeve-navy-1ea70b2888.webp",
+        "artworkFile": "IMG_6285-colored.png",
+        "checksum": "1ea70b2888eefb55",
+        "artworkChecksum": "e0e31b968397cf32"
+      }
+    },
+    {
+      "designId": "IMG_6299",
+      "title": "Bill Longbec",
+      "previousTitle": "L'Oiseau aux Yeux Bleus",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6299-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6299-hoodie-navy-18162d05d5.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "112x110",
+        "centerPx": "534x335"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6299-hoodie-navy-18162d05d5.webp",
+        "artworkFile": "IMG_6299-colored.png",
+        "checksum": "18162d05d5a22bf3",
+        "artworkChecksum": "83dd0433e0962c7b"
+      }
+    },
+    {
+      "designId": "IMG_6301",
+      "title": "Carlotte prend racine",
+      "previousTitle": "La Carotte Assise",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6301-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6301-crewneck-navy-93652e7e4d.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "109x114",
+        "centerPx": "537x297"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6301-crewneck-navy-93652e7e4d.webp",
+        "artworkFile": "IMG_6301-colored.png",
+        "checksum": "93652e7e4d9ae146",
+        "artworkChecksum": "222f7f42691debe1"
+      }
+    },
+    {
+      "designId": "IMG_6310",
+      "title": "FlatuFleur Patoune",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6310-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6310-crewneck-navy-efd595d22c.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "275x306",
+        "centerPx": "444x395"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6310-crewneck-navy-efd595d22c.webp",
+        "artworkFile": "IMG_6310-colored.png",
+        "checksum": "efd595d22c3f5141",
+        "artworkChecksum": "7e0f5971f53dd101"
+      }
+    },
+    {
+      "designId": "IMG_6328",
+      "title": "Le Roi Haricot",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6328-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6328-crewneck-navy-afaa21086f.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "109x114",
+        "centerPx": "537x297"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6328-crewneck-navy-afaa21086f.webp",
+        "artworkFile": "IMG_6328-colored.png",
+        "checksum": "afaa21086ff890a0",
+        "artworkChecksum": "56f8e0674ae2f4d8"
+      }
+    },
+    {
+      "designId": "IMG_6336",
+      "title": "Le Dormeur au Bonnet Bleu",
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6336-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6336-hoodie-navy-4331b54cfa.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "112x110",
+        "centerPx": "534x335"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6336-hoodie-navy-4331b54cfa.webp",
+        "artworkFile": "IMG_6336-colored.png",
+        "checksum": "4331b54cfa395821",
+        "artworkChecksum": "c434a6a7d362ca9d"
+      }
+    },
+    {
+      "designId": "IMG_6357",
+      "title": "Les Deux Copains",
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6357-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6357-crewneck-navy-47286520e1.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "109x114",
+        "centerPx": "537x297"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6357-crewneck-navy-47286520e1.webp",
+        "artworkFile": "IMG_6357-colored.png",
+        "checksum": "47286520e16b2510",
+        "artworkChecksum": "21c8f2c5855f2e71"
+      }
+    },
+    {
+      "designId": "IMG_6504",
+      "title": "Monsieur Tartine",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6504-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6504-hoodie-navy-8d56611305.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "112x110",
+        "centerPx": "534x335"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6504-hoodie-navy-8d56611305.webp",
+        "artworkFile": "IMG_6504-colored.png",
+        "checksum": "8d5661130518f946",
+        "artworkChecksum": "78845fd33b5ac227"
+      }
+    },
+    {
+      "designId": "IMG_6505",
+      "title": "Le Chef Moustache",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6505-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6505-crewneck-navy-fafeae9306.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "109x114",
+        "centerPx": "537x297"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6505-crewneck-navy-fafeae9306.webp",
+        "artworkFile": "IMG_6505-colored.png",
+        "checksum": "fafeae9306020f23",
+        "artworkChecksum": "5246df73c2fcdb87"
+      }
+    },
+    {
+      "designId": "IMG_6549",
+      "title": "Le Garçon au T-Shirt Monstre",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6549-longsleeve-navy",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6549-longsleeve-navy-104d4a944c.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "766x411"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6549-longsleeve-navy-104d4a944c.webp",
+        "artworkFile": "IMG_6549-colored.png",
+        "checksum": "104d4a944c1e5a87",
+        "artworkChecksum": "e4854e8b8499051a"
+      }
+    },
+    {
+      "designId": "IMG_6550",
+      "title": "Le Voyageur au Petit Sac",
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6550-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6550-hoodie-navy-6617189c8b.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "112x110",
+        "centerPx": "534x335"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6550-hoodie-navy-6617189c8b.webp",
+        "artworkFile": "IMG_6550-colored.png",
+        "checksum": "6617189c8b462987",
+        "artworkChecksum": "a364c85ff421eeb0"
+      }
+    },
+    {
+      "designId": "IMG_6555",
+      "title": "Gab le Crabe",
+      "previousTitle": "Le Crabe Timide",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6555-longsleeve-navy",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6555-longsleeve-navy-ef6e0e27c7.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "766x411"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6555-longsleeve-navy-ef6e0e27c7.webp",
+        "artworkFile": "IMG_6555-colored.png",
+        "checksum": "ef6e0e27c76649b9",
+        "artworkChecksum": "6061652bd85e996b"
+      }
+    },
+    {
+      "designId": "IMG_6556",
+      "title": "Lulu la Pince",
+      "previousTitle": "Le Crabe qui Salue",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6556-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6556-hoodie-navy-a86017112f.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "112x110",
+        "centerPx": "534x335"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6556-hoodie-navy-a86017112f.webp",
+        "artworkFile": "IMG_6556-colored.png",
+        "checksum": "a86017112f425c2b",
+        "artworkChecksum": "ba3dee2b643cdf9a"
+      }
+    },
+    {
+      "designId": "IMG_6739",
+      "title": "Professeur Ronron",
+      "previousTitle": "Le Chat à Lunettes",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6739-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6739-crewneck-navy-6b370a0ae4.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "109x114",
+        "centerPx": "537x297"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6739-crewneck-navy-6b370a0ae4.webp",
+        "artworkFile": "IMG_6739-colored.png",
+        "checksum": "6b370a0ae432143c",
+        "artworkChecksum": "583fd53322c01da2"
+      }
+    },
+    {
+      "designId": "IMG_6751",
+      "title": "Glaci le Cyclope",
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6751-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6751-hoodie-navy-8899efcb25.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "257x257",
+        "centerPx": "444x408"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6751-hoodie-navy-8899efcb25.webp",
+        "artworkFile": "IMG_6751-colored.png",
+        "checksum": "8899efcb257b27c0",
+        "artworkChecksum": "658f88688da68a4e"
+      }
+    },
+    {
+      "designId": "IMG_6772",
+      "title": "Le Pirate et la Commode",
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6772-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6772-crewneck-navy-dce0b57d7b.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "275x306",
+        "centerPx": "444x395"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6772-crewneck-navy-dce0b57d7b.webp",
+        "artworkFile": "IMG_6772-colored.png",
+        "checksum": "dce0b57d7b792569",
+        "artworkChecksum": "d85411f87d2029cf"
+      }
+    },
+    {
+      "designId": "IMG_6773",
+      "title": "La Pirate et la Commode",
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6773-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6773-crewneck-navy-08f823ecda.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "275x306",
+        "centerPx": "444x395"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6773-crewneck-navy-08f823ecda.webp",
+        "artworkFile": "IMG_6773-colored.png",
+        "checksum": "08f823ecdaee293c",
+        "artworkChecksum": "3a092a476e4d072b"
+      }
+    },
+    {
+      "designId": "IMG_6782",
+      "title": "Sandwich-Zilla",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6782-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6782-crewneck-navy-c92eb03c92.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "275x306",
+        "centerPx": "444x395"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6782-crewneck-navy-c92eb03c92.webp",
+        "artworkFile": "IMG_6782-colored.png",
+        "checksum": "c92eb03c92cf3e5a",
+        "artworkChecksum": "543a8e9b8982b60a"
+      }
+    },
+    {
+      "designId": "IMG_6798",
+      "title": "Choux-Garou!",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6798-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6798-hoodie-navy-e46028ce80.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "257x257",
+        "centerPx": "444x408"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6798-hoodie-navy-e46028ce80.webp",
+        "artworkFile": "IMG_6798-colored.png",
+        "checksum": "e46028ce80c8fef9",
+        "artworkChecksum": "930f8229a616534e"
+      }
+    },
+    {
+      "designId": "IMG_6799",
+      "title": "Le Bagel Méchant",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6799-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6799-crewneck-navy-ac4f8b9ab3.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "275x306",
+        "centerPx": "444x395"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6799-crewneck-navy-ac4f8b9ab3.webp",
+        "artworkFile": "IMG_6799-colored.png",
+        "checksum": "ac4f8b9ab3866bad",
+        "artworkChecksum": "cc85f3563487561b"
+      }
+    },
+    {
+      "designId": "V2_20260805_140256",
+      "title": "Le Microbe Ébahi",
+      "themeId": "royaume-des-pepins",
+      "specialCollectionId": "royaume-des-pepins",
+      "collectionRole": {
+        "fr": "Microbe surpris",
+        "en": "Surprised microbe"
+      },
+      "active": true,
+      "id": "studio-v2-20260805-140256-longsleeve-navy",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-v2-20260805-140256-longsleeve-navy-3b9df5773e.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "766x411"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260805-140256-longsleeve-navy-3b9df5773e.webp",
+        "artworkFile": "V2_20260805_140256-colored.png",
+        "checksum": "3b9df5773e72fe1a",
+        "artworkChecksum": "dad5936cdb97091c"
+      }
+    },
+    {
+      "designId": "V2_20260805_140312",
+      "title": "Le Vilain Hérissé",
+      "themeId": "royaume-des-pepins",
+      "specialCollectionId": "royaume-des-pepins",
+      "collectionRole": {
+        "fr": "Microbe ennemi",
+        "en": "Enemy microbe"
+      },
+      "active": true,
+      "id": "studio-v2-20260805-140312-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-v2-20260805-140312-hoodie-navy-13630ca536.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "112x110",
+        "centerPx": "534x335"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260805-140312-hoodie-navy-13630ca536.webp",
+        "artworkFile": "V2_20260805_140312-colored.png",
+        "checksum": "13630ca5366a11c4",
+        "artworkChecksum": "63e2ef2ec1a8349d"
+      }
+    },
+    {
+      "designId": "V2_20260823_142146",
+      "title": "Sushi Double",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-v2-20260823-142146-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-v2-20260823-142146-hoodie-navy-3f25969140.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "112x110",
+        "centerPx": "534x335"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260823-142146-hoodie-navy-3f25969140.webp",
+        "artworkFile": "V2_20260823_142146-colored.png",
+        "checksum": "3f25969140cc9a88",
+        "artworkChecksum": "5ebb4549dce42d0d"
+      }
+    },
+    {
+      "designId": "V2_20260823_142456",
+      "title": "La Pizza Zinzin",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-v2-20260823-142456-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-v2-20260823-142456-crewneck-navy-e50c8daea5.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "109x114",
+        "centerPx": "537x297"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260823-142456-crewneck-navy-e50c8daea5.webp",
+        "artworkFile": "V2_20260823_142456-colored.png",
+        "checksum": "e50c8daea55bd263",
+        "artworkChecksum": "8df051a51261b1b6"
+      }
+    },
+    {
+      "designId": "V2_20260823_142638",
+      "title": "Le Bol Cosmique",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-v2-20260823-142638-longsleeve-navy",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-v2-20260823-142638-longsleeve-navy-24732d67ce.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "766x411"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260823-142638-longsleeve-navy-24732d67ce.webp",
+        "artworkFile": "V2_20260823_142638-colored.png",
+        "checksum": "24732d67ce5b333d",
+        "artworkChecksum": "8ce3466435a9cc29"
+      }
+    },
+    {
+      "designId": "V2_20260823_142700",
+      "title": "Bang Bang et le Lapin Géant",
+      "themeId": "musique-et-cosmos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-v2-20260823-142700-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-v2-20260823-142700-hoodie-navy-cb13feac9b.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "257x257",
+        "centerPx": "444x408"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260823-142700-hoodie-navy-cb13feac9b.webp",
+        "artworkFile": "V2_20260823_142700-colored.png",
+        "checksum": "cb13feac9bb9b15d",
+        "artworkChecksum": "1f79aaf4d478c97f"
+      }
+    },
+    {
+      "designId": "V2_20260823_142733",
+      "title": "Les Copains Cosmiques",
+      "themeId": "musique-et-cosmos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-v2-20260823-142733-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-v2-20260823-142733-crewneck-navy-aebbab0c9f.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "275x306",
+        "centerPx": "444x395"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260823-142733-crewneck-navy-aebbab0c9f.webp",
+        "artworkFile": "V2_20260823_142733-colored.png",
+        "checksum": "aebbab0c9f5f9174",
+        "artworkChecksum": "ac8c2fa8663283ff"
+      }
+    },
+    {
+      "designId": "V2_20260823_142759",
+      "title": "Axolotl Solo Électrique",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-v2-20260823-142759-longsleeve-navy",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-v2-20260823-142759-longsleeve-navy-59961d0a68.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "766x411"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260823-142759-longsleeve-navy-59961d0a68.webp",
+        "artworkFile": "V2_20260823_142759-colored.png",
+        "checksum": "59961d0a689a5a9e",
+        "artworkChecksum": "323ae21e0babc774"
+      }
+    },
+    {
+      "designId": "V2_20260823_142806",
+      "title": "Bzzz au Synthé",
+      "themeId": "musique-et-cosmos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-v2-20260823-142806-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-v2-20260823-142806-hoodie-navy-3b432a44a3.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "112x110",
+        "centerPx": "534x335"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260823-142806-hoodie-navy-3b432a44a3.webp",
+        "artworkFile": "V2_20260823_142806-colored.png",
+        "checksum": "3b432a44a3b756db",
+        "artworkChecksum": "36e27713bc92680b"
+      }
+    },
+    {
+      "designId": "V2_20260805_140342",
+      "title": "Wallie",
+      "themeId": "royaume-des-pepins",
+      "specialCollectionId": "royaume-des-pepins",
+      "collectionRole": {
+        "fr": "Personnage du jeu",
+        "en": "Game character"
+      },
+      "active": true,
+      "id": "studio-v2-20260805-140342-cap-navy",
+      "garment": {
+        "id": "cap",
+        "label": {
+          "fr": "Casquette",
+          "en": "Cap"
+        },
+        "price": 34.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "caps",
+      "image": "/catalog/studio-v2-20260805-140342-cap-navy-b590c7b1c1.webp",
+      "render": {
+        "placement": "front-panel",
+        "printBoxPx": "238x191",
+        "centerPx": "408x408"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260805-140342-cap-navy-b590c7b1c1.webp",
+        "artworkFile": "V2_20260805_140342-colored.png",
+        "checksum": "b590c7b1c156d848",
+        "artworkChecksum": "a4375fe47354fae2"
+      }
+    },
+    {
+      "designId": "V2_20260823_142146",
+      "title": "Sushi Double",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-v2-20260823-142146-cap-navy",
+      "garment": {
+        "id": "cap",
+        "label": {
+          "fr": "Casquette",
+          "en": "Cap"
+        },
+        "price": 34.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "caps",
+      "image": "/catalog/studio-v2-20260823-142146-cap-navy-985fdb7c03.webp",
+      "render": {
+        "placement": "front-panel",
+        "printBoxPx": "238x191",
+        "centerPx": "408x408"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260823-142146-cap-navy-985fdb7c03.webp",
+        "artworkFile": "V2_20260823_142146-colored.png",
+        "checksum": "985fdb7c034bf951",
+        "artworkChecksum": "5ebb4549dce42d0d"
+      }
+    },
+    {
+      "designId": "V2_20260805_140334",
+      "title": "Monsieur Citron",
+      "themeId": "royaume-des-pepins",
+      "specialCollectionId": "royaume-des-pepins",
+      "collectionRole": {
+        "fr": "Gentil allié citron",
+        "en": "Friendly lemon ally"
+      },
+      "active": true,
+      "id": "studio-v2-20260805-140334-cap-navy",
+      "garment": {
+        "id": "cap",
+        "label": {
+          "fr": "Casquette",
+          "en": "Cap"
+        },
+        "price": 34.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "caps",
+      "image": "/catalog/studio-v2-20260805-140334-cap-navy-bac7b443f3.webp",
+      "render": {
+        "placement": "front-panel",
+        "printBoxPx": "238x191",
+        "centerPx": "408x408"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260805-140334-cap-navy-bac7b443f3.webp",
+        "artworkFile": "V2_20260805_140334-colored-yellow.png",
+        "checksum": "bac7b443f35cb7a2",
+        "artworkChecksum": "d8d115b139f4d33c"
+      }
+    },
+    {
+      "designId": "IMG_6554",
+      "title": "Lapin Flamme",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6554-cap-navy",
+      "garment": {
+        "id": "cap",
+        "label": {
+          "fr": "Casquette",
+          "en": "Cap"
+        },
+        "price": 34.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "caps",
+      "image": "/catalog/studio-img-6554-cap-navy-2a071216cc.webp",
+      "render": {
+        "placement": "front-panel",
+        "printBoxPx": "238x191",
+        "centerPx": "408x408"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6554-cap-navy-2a071216cc.webp",
+        "artworkFile": "IMG_6554-colored.png",
+        "checksum": "2a071216cc6429d8",
+        "artworkChecksum": "8c63f6e791c4e49c"
+      }
+    },
+    {
+      "designId": "IMG_6504",
+      "title": "Monsieur Tartine",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6504-bucket-hat-navy",
+      "garment": {
+        "id": "bucket-hat",
+        "label": {
+          "fr": "Chapeau",
+          "en": "Bucket hat"
+        },
+        "price": 39.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "bucket-hats",
+      "image": "/catalog/studio-img-6504-bucket-hat-navy-db32f55492.webp",
+      "render": {
+        "placement": "front-panel",
+        "printBoxPx": "235x182",
+        "centerPx": "446x420"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6504-bucket-hat-navy-db32f55492.webp",
+        "artworkFile": "IMG_6504-colored.png",
+        "checksum": "db32f55492609c0c",
+        "artworkChecksum": "78845fd33b5ac227"
+      }
+    },
+    {
+      "designId": "IMG_6553",
+      "title": "Le Microboss",
+      "themeId": "royaume-des-pepins",
+      "specialCollectionId": "royaume-des-pepins",
+      "collectionRole": {
+        "fr": "Boss des microbes",
+        "en": "Microbe boss"
+      },
+      "active": true,
+      "id": "studio-img-6553-bucket-hat-navy",
+      "garment": {
+        "id": "bucket-hat",
+        "label": {
+          "fr": "Chapeau",
+          "en": "Bucket hat"
+        },
+        "price": 39.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "bucket-hats",
+      "image": "/catalog/studio-img-6553-bucket-hat-navy-f42a2b9578.webp",
+      "render": {
+        "placement": "front-panel",
+        "printBoxPx": "235x182",
+        "centerPx": "446x420"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6553-bucket-hat-navy-f42a2b9578.webp",
+        "artworkFile": "IMG_6553-colored.png",
+        "checksum": "f42a2b95783985a6",
+        "artworkChecksum": "7656efa80a124c6a"
+      }
+    },
+    {
+      "designId": "IMG_6336",
+      "title": "Le Dormeur au Bonnet Bleu",
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6336-bucket-hat-navy",
+      "garment": {
+        "id": "bucket-hat",
+        "label": {
+          "fr": "Chapeau",
+          "en": "Bucket hat"
+        },
+        "price": 39.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "bucket-hats",
+      "image": "/catalog/studio-img-6336-bucket-hat-navy-acfd56c304.webp",
+      "render": {
+        "placement": "front-panel",
+        "printBoxPx": "235x182",
+        "centerPx": "446x420"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6336-bucket-hat-navy-acfd56c304.webp",
+        "artworkFile": "IMG_6336-colored.png",
+        "checksum": "acfd56c304c3ac55",
+        "artworkChecksum": "c434a6a7d362ca9d"
+      }
+    },
+    {
+      "designId": "V2_20260823_142456",
+      "title": "La Pizza Zinzin",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-v2-20260823-142456-bucket-hat-navy",
+      "garment": {
+        "id": "bucket-hat",
+        "label": {
+          "fr": "Chapeau",
+          "en": "Bucket hat"
+        },
+        "price": 39.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "bucket-hats",
+      "image": "/catalog/studio-v2-20260823-142456-bucket-hat-navy-4911b5ffc2.webp",
+      "render": {
+        "placement": "front-panel",
+        "printBoxPx": "235x182",
+        "centerPx": "446x420"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260823-142456-bucket-hat-navy-4911b5ffc2.webp",
+        "artworkFile": "V2_20260823_142456-colored.png",
+        "checksum": "4911b5ffc25121b7",
+        "artworkChecksum": "8df051a51261b1b6"
+      }
+    },
+    {
+      "designId": "V3_Bouboule",
+      "title": "Bouboule",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-bouboule-eed616f891.webp",
+      "id": "studio-v3-bouboule-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-bouboule-hoodie-navy-118e7c3036.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "112x110",
+        "centerPx": "534x335"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-bouboule-hoodie-navy-118e7c3036.webp",
+        "artworkFile": "Bouboule-v3.png",
+        "checksum": "118e7c3036d68182",
+        "artworkChecksum": "eed616f8917afffa"
+      }
+    },
+    {
+      "designId": "V3_Bouboule",
+      "title": "Bouboule",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-bouboule-eed616f891.webp",
+      "id": "studio-v3-bouboule-cap-navy",
+      "garment": {
+        "id": "cap",
+        "label": {
+          "fr": "Casquette",
+          "en": "Cap"
+        },
+        "price": 34.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-bouboule-cap-navy-0600d84120.webp",
+      "render": {
+        "placement": "front-panel",
+        "printBoxPx": "238x191",
+        "centerPx": "408x408"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-bouboule-cap-navy-0600d84120.webp",
+        "artworkFile": "Bouboule-v3.png",
+        "checksum": "0600d841200724c9",
+        "artworkChecksum": "eed616f8917afffa"
+      }
+    },
+    {
+      "designId": "V3_BouleEtChat",
+      "title": "Boule et Chat",
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-bouleetchat-1503a79d4a.webp",
+      "id": "studio-v3-bouleetchat-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-bouleetchat-crewneck-navy-bcf3d1eedd.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "275x306",
+        "centerPx": "444x395"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-bouleetchat-crewneck-navy-bcf3d1eedd.webp",
+        "artworkFile": "BouleEtChat-v3.png",
+        "checksum": "bcf3d1eeddbdbb2a",
+        "artworkChecksum": "1503a79d4a2f6d23"
+      }
+    },
+    {
+      "designId": "V3_chat",
+      "title": "Prune de Minuit",
+      "previousTitle": "Le Chat violet",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-chat-68d95e563b.webp",
+      "id": "studio-v3-chat-bucket-hat-navy",
+      "garment": {
+        "id": "bucket-hat",
+        "label": {
+          "fr": "Chapeau",
+          "en": "Bucket hat"
+        },
+        "price": 39.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-chat-bucket-hat-navy-8dcd6c47de.webp",
+      "render": {
+        "placement": "front-panel",
+        "printBoxPx": "235x182",
+        "centerPx": "446x420"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-chat-bucket-hat-navy-8dcd6c47de.webp",
+        "artworkFile": "chat-v3.png",
+        "checksum": "8dcd6c47de70acba",
+        "artworkChecksum": "68d95e563b558d47"
+      }
+    },
+    {
+      "designId": "V3_ChatPsycho",
+      "title": "Chat Psycho",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-chatpsycho-699e135abd.webp",
+      "id": "studio-v3-chatpsycho-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-chatpsycho-hoodie-navy-9bfb6e0ebd.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "112x110",
+        "centerPx": "534x335"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-chatpsycho-hoodie-navy-9bfb6e0ebd.webp",
+        "artworkFile": "ChatPsycho-v3.png",
+        "checksum": "9bfb6e0ebd2771b3",
+        "artworkChecksum": "699e135abdde621f"
+      }
+    },
+    {
+      "designId": "V3_CinamonRoll",
+      "title": "Cinamon roll",
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-cinamonroll-50dfd0f23c.webp",
+      "id": "studio-v3-cinamonroll-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-cinamonroll-crewneck-navy-ee99c593f5.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "275x306",
+        "centerPx": "444x395"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-cinamonroll-crewneck-navy-ee99c593f5.webp",
+        "artworkFile": "CinamonRoll-v3.png",
+        "checksum": "ee99c593f524f2d2",
+        "artworkChecksum": "50dfd0f23c178a80"
+      }
+    },
+    {
+      "designId": "V3_ElCornet",
+      "title": "El Cornet",
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-elcornet-4867945606.webp",
+      "id": "studio-v3-elcornet-longsleeve-navy",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-elcornet-longsleeve-navy-4420d6d959.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "766x411"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-elcornet-longsleeve-navy-4420d6d959.webp",
+        "artworkFile": "ElCornet-v3.png",
+        "checksum": "4420d6d959afdf5f",
+        "artworkChecksum": "48679456062dee05"
+      }
+    },
+    {
+      "designId": "V3_garry",
+      "title": "Garry sur ses pattes",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-garry-781dadf01f.webp",
+      "id": "studio-v3-garry-longsleeve-navy",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-garry-longsleeve-navy-8f7dda085c.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "766x411"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-garry-longsleeve-navy-8f7dda085c.webp",
+        "artworkFile": "garry-v3.png",
+        "checksum": "8f7dda085ccb01ae",
+        "artworkChecksum": "781dadf01fba6fea"
+      }
+    },
+    {
+      "designId": "V3_HarryHearth",
+      "title": "Harry et le cœur",
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-harryhearth-8d97ee348b.webp",
+      "id": "studio-v3-harryhearth-tote-navy",
+      "garment": {
+        "id": "tote",
+        "label": {
+          "fr": "Sac en toile",
+          "en": "Tote bag"
+        },
+        "price": 29.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-harryhearth-tote-navy-ca56dd08cb.webp",
+      "render": {
+        "placement": "front-panel",
+        "printBoxPx": "313x293",
+        "centerPx": "439x556"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-harryhearth-tote-navy-ca56dd08cb.webp",
+        "artworkFile": "HarryHearth-v3.png",
+        "checksum": "ca56dd08cb3b6e3a",
+        "artworkChecksum": "8d97ee348bd1bea3"
+      }
+    },
+    {
+      "designId": "V3_HotDog_Furieux",
+      "title": "Pat Moutarde",
+      "previousTitle": "Le Hot-Dog furieux",
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-hotdog-furieux-44613d46c6.webp",
+      "id": "studio-v3-hotdog-furieux-cap-navy",
+      "garment": {
+        "id": "cap",
+        "label": {
+          "fr": "Casquette",
+          "en": "Cap"
+        },
+        "price": 34.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-hotdog-furieux-cap-navy-cd30b34b51.webp",
+      "render": {
+        "placement": "front-panel",
+        "printBoxPx": "238x191",
+        "centerPx": "408x408"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-hotdog-furieux-cap-navy-cd30b34b51.webp",
+        "artworkFile": "HotDog_Furieux-v3.png",
+        "checksum": "cd30b34b51b42678",
+        "artworkChecksum": "44613d46c6a10cd8"
+      }
+    },
+    {
+      "designId": "V3_Lapinou",
+      "title": "Lapinou",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-lapinou-49df9c56b9.webp",
+      "id": "studio-v3-lapinou-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-lapinou-crewneck-navy-deff69d9af.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "109x114",
+        "centerPx": "537x297"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-lapinou-crewneck-navy-deff69d9af.webp",
+        "artworkFile": "Lapinou-v3.png",
+        "checksum": "deff69d9af19932c",
+        "artworkChecksum": "49df9c56b9fc7a17"
+      }
+    },
+    {
+      "designId": "V3_Lapinou",
+      "title": "Lapinou",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-lapinou-49df9c56b9.webp",
+      "id": "studio-v3-lapinou-tote-navy",
+      "garment": {
+        "id": "tote",
+        "label": {
+          "fr": "Sac en toile",
+          "en": "Tote bag"
+        },
+        "price": 29.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-lapinou-tote-navy-02a12b90f7.webp",
+      "render": {
+        "placement": "front-panel",
+        "printBoxPx": "313x293",
+        "centerPx": "439x556"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-lapinou-tote-navy-02a12b90f7.webp",
+        "artworkFile": "Lapinou-v3.png",
+        "checksum": "02a12b90f79fb1a5",
+        "artworkChecksum": "49df9c56b9fc7a17"
+      }
+    },
+    {
+      "designId": "V3_Montru",
+      "title": "Montru",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-montru-bdc5116dfc.webp",
+      "id": "studio-v3-montru-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-montru-hoodie-navy-b95ccd98f1.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "112x110",
+        "centerPx": "534x335"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-montru-hoodie-navy-b95ccd98f1.webp",
+        "artworkFile": "Montru-v3.png",
+        "checksum": "b95ccd98f11e4bfc",
+        "artworkChecksum": "bdc5116dfc0ec8e7"
+      }
+    },
+    {
+      "designId": "V3_OeufSouriant",
+      "title": "Coco Mollo",
+      "previousTitle": "L’Œuf souriant",
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-oeufsouriant-8e9285529b.webp",
+      "id": "studio-v3-oeufsouriant-mug-navy",
+      "garment": {
+        "id": "mug",
+        "label": {
+          "fr": "Tasse",
+          "en": "Mug"
+        },
+        "price": 24.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-oeufsouriant-mug-navy-e874818473.webp",
+      "render": {
+        "placement": "front-panel",
+        "printBoxPx": "326x290",
+        "centerPx": "398x462"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-oeufsouriant-mug-navy-e874818473.webp",
+        "artworkFile": "OeufSouriant-v3.png",
+        "checksum": "e874818473a96571",
+        "artworkChecksum": "8e9285529b839ab1"
+      }
+    },
+    {
+      "designId": "V3_poissonGarry",
+      "title": "Garry le poisson",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-poissongarry-6235c193c3.webp",
+      "id": "studio-v3-poissongarry-crewneck-navy",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-poissongarry-crewneck-navy-6f0aecca0c.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "109x114",
+        "centerPx": "537x297"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-poissongarry-crewneck-navy-6f0aecca0c.webp",
+        "artworkFile": "poissonGarry-v3.png",
+        "checksum": "6f0aecca0cf64af6",
+        "artworkChecksum": "6235c193c38bf4ec"
+      }
+    },
+    {
+      "designId": "V3_pomi",
+      "title": "Pomi Pom",
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-pomi-36a5dba979.webp",
+      "id": "studio-v3-pomi-longsleeve-navy",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-pomi-longsleeve-navy-1e76b78df3.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "766x411"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-pomi-longsleeve-navy-1e76b78df3.webp",
+        "artworkFile": "pomi-v3.png",
+        "checksum": "1e76b78df34f51a0",
+        "artworkChecksum": "36a5dba97933f163"
+      }
+    },
+    {
+      "designId": "V3_GuyBrule",
+      "title": "Guy Brûle",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-guybrule-guimauve-ddd2b63984.webp",
+      "id": "studio-v3-guybrule-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-guybrule-hoodie-navy-087f627501.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "112x110",
+        "centerPx": "534x335"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-guybrule-hoodie-navy-087f627501.webp",
+        "artworkFile": "GuyBrule-guimauve-v3-bras-alignes.png",
+        "checksum": "087f62750143a0b6",
+        "artworkChecksum": "209aca0d63caf935"
+      }
+    },
+    {
+      "designId": "IMG_6166",
+      "title": "Le Flatuleur Mental",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6166-tshirt-navy",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6166-tshirt-navy-e1953e5004.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "389x433",
+        "centerPx": "627x558"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6166-tshirt-navy-e1953e5004.webp",
+        "artworkFile": "IMG_6166-colored.png",
+        "checksum": "e1953e5004413699",
+        "artworkChecksum": "4584c870c2397209"
+      }
+    },
+    {
+      "designId": "IMG_6739",
+      "title": "Professeur Ronron",
+      "previousTitle": "Le Chat à Lunettes",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6739-tshirt-navy",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6739-tshirt-navy-903ef4a763.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "775x391"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6739-tshirt-navy-903ef4a763.webp",
+        "artworkFile": "IMG_6739-colored.png",
+        "checksum": "903ef4a7634394f4",
+        "artworkChecksum": "583fd53322c01da2"
+      }
+    },
+    {
+      "designId": "V3_GuyBrule",
+      "title": "Guy Brûle",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-guybrule-guimauve-ddd2b63984.webp",
+      "id": "studio-v3-guybrule-hoodie-electric-purple",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "electric-purple",
+        "hex": "#7034ba",
+        "label": {
+          "fr": "Pourpre électrique",
+          "en": "Electric purple"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-guybrule-hoodie-electric-purple-100d072346.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "158x155",
+        "centerPx": "755x474"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-guybrule-hoodie-electric-purple-100d072346.webp",
+        "artworkFile": "GuyBrule-guimauve-v3-bras-alignes.png",
+        "checksum": "100d072346e2640c",
+        "artworkChecksum": "209aca0d63caf935"
+      }
+    },
+    {
+      "designId": "V3_Bouboule",
+      "title": "Bouboule",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-bouboule-eed616f891.webp",
+      "id": "studio-v3-bouboule-hoodie-electric-purple",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "electric-purple",
+        "hex": "#7034ba",
+        "label": {
+          "fr": "Pourpre électrique",
+          "en": "Electric purple"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-bouboule-hoodie-electric-purple-6af50baf1d.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "158x155",
+        "centerPx": "755x474"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-bouboule-hoodie-electric-purple-6af50baf1d.webp",
+        "artworkFile": "Bouboule-v3.png",
+        "checksum": "6af50baf1d6c61ac",
+        "artworkChecksum": "eed616f8917afffa"
+      }
+    },
+    {
+      "designId": "V3_Montru",
+      "title": "Montru",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-montru-bdc5116dfc.webp",
+      "id": "studio-v3-montru-hoodie-bright-teal",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "bright-teal",
+        "hex": "#11aaa1",
+        "label": {
+          "fr": "Turquoise vif",
+          "en": "Bright teal"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-montru-hoodie-bright-teal-fdb2536f40.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "158x155",
+        "centerPx": "755x474"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-montru-hoodie-bright-teal-fdb2536f40.webp",
+        "artworkFile": "Montru-v3.png",
+        "checksum": "fdb2536f402236f2",
+        "artworkChecksum": "bdc5116dfc0ec8e7"
+      }
+    },
+    {
+      "designId": "IMG_6556",
+      "title": "Lulu la Pince",
+      "previousTitle": "Le Crabe qui Salue",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6556-hoodie-electric-purple",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "electric-purple",
+        "hex": "#7034ba",
+        "label": {
+          "fr": "Pourpre électrique",
+          "en": "Electric purple"
+        }
+      },
+      "sectionId": "vivid",
+      "image": "/catalog/studio-img-6556-hoodie-electric-purple-c1ab9aca7e.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "158x155",
+        "centerPx": "755x474"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6556-hoodie-electric-purple-c1ab9aca7e.webp",
+        "artworkFile": "IMG_6556-colored.png",
+        "checksum": "c1ab9aca7ec44607",
+        "artworkChecksum": "ba3dee2b643cdf9a"
+      }
+    },
+    {
+      "designId": "IMG_6299",
+      "title": "Bill Longbec",
+      "previousTitle": "L'Oiseau aux Yeux Bleus",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6299-hoodie-electric-purple",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "electric-purple",
+        "hex": "#7034ba",
+        "label": {
+          "fr": "Pourpre électrique",
+          "en": "Electric purple"
+        }
+      },
+      "sectionId": "vivid",
+      "image": "/catalog/studio-img-6299-hoodie-electric-purple-3a6191a11b.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "158x155",
+        "centerPx": "755x474"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6299-hoodie-electric-purple-3a6191a11b.webp",
+        "artworkFile": "IMG_6299-colored.png",
+        "checksum": "3a6191a11b56cd6d",
+        "artworkChecksum": "83dd0433e0962c7b"
+      }
+    },
+    {
+      "designId": "V2_20260823_142456",
+      "title": "La Pizza Zinzin",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-v2-20260823-142456-hoodie-bright-teal",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "bright-teal",
+        "hex": "#11aaa1",
+        "label": {
+          "fr": "Turquoise vif",
+          "en": "Bright teal"
+        }
+      },
+      "sectionId": "vivid",
+      "image": "/catalog/studio-v2-20260823-142456-hoodie-bright-teal-d23415fd6d.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "158x155",
+        "centerPx": "755x474"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260823-142456-hoodie-bright-teal-d23415fd6d.webp",
+        "artworkFile": "V2_20260823_142456-colored.png",
+        "checksum": "d23415fd6d323dbf",
+        "artworkChecksum": "8df051a51261b1b6"
+      }
+    },
+    {
+      "designId": "V3_OeufSouriant",
+      "title": "Coco Mollo",
+      "previousTitle": "L’Œuf souriant",
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-oeufsouriant-8e9285529b.webp",
+      "id": "studio-v3-oeufsouriant-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-oeufsouriant-hoodie-navy-228647a662.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "112x110",
+        "centerPx": "534x335"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-oeufsouriant-hoodie-navy-228647a662.webp",
+        "artworkFile": "OeufSouriant-v3.png",
+        "checksum": "228647a66263cdbf",
+        "artworkChecksum": "8e9285529b839ab1"
+      }
+    },
+    {
+      "designId": "V3_OeufSouriant",
+      "title": "Coco Mollo",
+      "previousTitle": "L’Œuf souriant",
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-oeufsouriant-8e9285529b.webp",
+      "id": "studio-v3-oeufsouriant-hoodie-black",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "black",
+        "hex": "#20201f",
+        "label": {
+          "fr": "Noir",
+          "en": "Black"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-oeufsouriant-hoodie-black-b3bdb4e43e.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "158x155",
+        "centerPx": "755x474"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-oeufsouriant-hoodie-black-b3bdb4e43e.webp",
+        "artworkFile": "OeufSouriant-v3.png",
+        "checksum": "b3bdb4e43e5c90ee",
+        "artworkChecksum": "8e9285529b839ab1"
+      }
+    },
+    {
+      "designId": "IMG_6555",
+      "title": "Gab le Crabe",
+      "previousTitle": "Le Crabe Timide",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6555-hoodie-navy",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "sectionId": "classics",
+      "image": "/catalog/studio-img-6555-hoodie-navy-912879ab6a.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "112x110",
+        "centerPx": "534x335"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6555-hoodie-navy-912879ab6a.webp",
+        "artworkFile": "IMG_6555-colored.png",
+        "checksum": "912879ab6aa09095",
+        "artworkChecksum": "6061652bd85e996b"
+      }
+    },
+    {
+      "designId": "IMG_6555",
+      "title": "Gab le Crabe",
+      "previousTitle": "Le Crabe Timide",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6555-hoodie-bright-teal",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "bright-teal",
+        "hex": "#11aaa1",
+        "label": {
+          "fr": "Turquoise vif",
+          "en": "Bright teal"
+        }
+      },
+      "sectionId": "vivid",
+      "image": "/catalog/studio-img-6555-hoodie-bright-teal-72dd3842ad.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "158x155",
+        "centerPx": "755x474"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6555-hoodie-bright-teal-72dd3842ad.webp",
+        "artworkFile": "IMG_6555-colored.png",
+        "checksum": "72dd3842ad48b465",
+        "artworkChecksum": "6061652bd85e996b"
+      }
+    },
+    {
+      "designId": "V3_Lapinou",
+      "title": "Lapinou",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-lapinou-49df9c56b9.webp",
+      "id": "studio-v3-lapinou-crewneck-tangerine-orange",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "tangerine-orange",
+        "hex": "#fa7218",
+        "label": {
+          "fr": "Orange tangerine",
+          "en": "Tangerine orange"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-lapinou-crewneck-tangerine-orange-cebdf99a5e.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "759x420"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-lapinou-crewneck-tangerine-orange-cebdf99a5e.webp",
+        "artworkFile": "Lapinou-v3.png",
+        "checksum": "cebdf99a5e278a72",
+        "artworkChecksum": "49df9c56b9fc7a17"
+      }
+    },
+    {
+      "designId": "IMG_6739",
+      "title": "Professeur Ronron",
+      "previousTitle": "Le Chat à Lunettes",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6739-crewneck-tangerine-orange",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "tangerine-orange",
+        "hex": "#fa7218",
+        "label": {
+          "fr": "Orange tangerine",
+          "en": "Tangerine orange"
+        }
+      },
+      "sectionId": "vivid",
+      "image": "/catalog/studio-img-6739-crewneck-tangerine-orange-c11416a722.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "759x420"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6739-crewneck-tangerine-orange-c11416a722.webp",
+        "artworkFile": "IMG_6739-colored.png",
+        "checksum": "c11416a722d86173",
+        "artworkChecksum": "583fd53322c01da2"
+      }
+    },
+    {
+      "designId": "IMG_6504",
+      "title": "Monsieur Tartine",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6504-crewneck-tangerine-orange",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "tangerine-orange",
+        "hex": "#fa7218",
+        "label": {
+          "fr": "Orange tangerine",
+          "en": "Tangerine orange"
+        }
+      },
+      "sectionId": "vivid",
+      "image": "/catalog/studio-img-6504-crewneck-tangerine-orange-2896c8c604.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "759x420"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6504-crewneck-tangerine-orange-2896c8c604.webp",
+        "artworkFile": "IMG_6504-colored.png",
+        "checksum": "2896c8c604225ce0",
+        "artworkChecksum": "78845fd33b5ac227"
+      }
+    },
+    {
+      "designId": "IMG_6328",
+      "title": "Le Roi Haricot",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6328-crewneck-tangerine-orange",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "tangerine-orange",
+        "hex": "#fa7218",
+        "label": {
+          "fr": "Orange tangerine",
+          "en": "Tangerine orange"
+        }
+      },
+      "sectionId": "vivid",
+      "image": "/catalog/studio-img-6328-crewneck-tangerine-orange-ae20a57728.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "759x420"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6328-crewneck-tangerine-orange-ae20a57728.webp",
+        "artworkFile": "IMG_6328-colored.png",
+        "checksum": "ae20a57728a1a4ab",
+        "artworkChecksum": "56f8e0674ae2f4d8"
+      }
+    },
+    {
+      "designId": "IMG_6169",
+      "title": "Le Plongeur Farceur",
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6169-crewneck-cobalt-blue",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "cobalt-blue",
+        "hex": "#1d45c7",
+        "label": {
+          "fr": "Bleu cobalt",
+          "en": "Cobalt blue"
+        }
+      },
+      "sectionId": "vivid",
+      "image": "/catalog/studio-img-6169-crewneck-cobalt-blue-6e03bee286.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "759x420"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6169-crewneck-cobalt-blue-6e03bee286.webp",
+        "artworkFile": "IMG_6169-colored.png",
+        "checksum": "6e03bee286b7e8fb",
+        "artworkChecksum": "2e2ce59aeade9ee4"
+      }
+    },
+    {
+      "designId": "IMG_6554",
+      "title": "Lapin Flamme",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6554-longsleeve-sunflower-yellow",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "sunflower-yellow",
+        "hex": "#ffc928",
+        "label": {
+          "fr": "Jaune tournesol",
+          "en": "Sunflower yellow"
+        }
+      },
+      "sectionId": "vivid",
+      "image": "/catalog/studio-img-6554-longsleeve-sunflower-yellow-3f2574a933.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "766x411"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-img-6554-longsleeve-sunflower-yellow-3f2574a933.webp",
+        "artworkFile": "IMG_6554-colored.png",
+        "checksum": "3f2574a933e8975e",
+        "artworkChecksum": "8c63f6e791c4e49c"
+      }
+    },
+    {
+      "designId": "V3_garry",
+      "title": "Garry sur ses pattes",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-garry-781dadf01f.webp",
+      "id": "studio-v3-garry-longsleeve-sunflower-yellow",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "sunflower-yellow",
+        "hex": "#ffc928",
+        "label": {
+          "fr": "Jaune tournesol",
+          "en": "Sunflower yellow"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-garry-longsleeve-sunflower-yellow-cfbb58d35d.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "766x411"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-garry-longsleeve-sunflower-yellow-cfbb58d35d.webp",
+        "artworkFile": "garry-v3.png",
+        "checksum": "cfbb58d35d0365ba",
+        "artworkChecksum": "781dadf01fba6fea"
+      }
+    },
+    {
+      "designId": "V3_ElCornet",
+      "title": "El Cornet",
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-elcornet-4867945606.webp",
+      "id": "studio-v3-elcornet-longsleeve-sunflower-yellow",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "sunflower-yellow",
+        "hex": "#ffc928",
+        "label": {
+          "fr": "Jaune tournesol",
+          "en": "Sunflower yellow"
+        }
+      },
+      "sectionId": "nouveautes-v3",
+      "image": "/catalog/studio-v3-elcornet-longsleeve-sunflower-yellow-b23b50b33a.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "766x411"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v3-elcornet-longsleeve-sunflower-yellow-b23b50b33a.webp",
+        "artworkFile": "ElCornet-v3.png",
+        "checksum": "b23b50b33aae8257",
+        "artworkChecksum": "48679456062dee05"
+      }
+    },
+    {
+      "designId": "V2_20260805_140342",
+      "title": "Wallie",
+      "themeId": "royaume-des-pepins",
+      "specialCollectionId": "royaume-des-pepins",
+      "collectionRole": {
+        "fr": "Personnage du jeu",
+        "en": "Game character"
+      },
+      "active": true,
+      "id": "studio-v2-20260805-140342-longsleeve-coral-red",
+      "garment": {
+        "id": "longsleeve",
+        "label": {
+          "fr": "Chandail manches longues",
+          "en": "Long-sleeve shirt"
+        },
+        "price": 49.99
+      },
+      "color": {
+        "id": "coral-red",
+        "hex": "#f05555",
+        "label": {
+          "fr": "Rouge corail",
+          "en": "Coral red"
+        }
+      },
+      "sectionId": "vivid",
+      "image": "/catalog/studio-v2-20260805-140342-longsleeve-coral-red-ecc4a11040.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "154x161",
+        "centerPx": "766x411"
+      },
+      "source": {
+        "collection": "studio-marine",
+        "file": "studio-v2-20260805-140342-longsleeve-coral-red-ecc4a11040.webp",
+        "artworkFile": "V2_20260805_140342-colored.png",
+        "checksum": "ecc4a1104071d88d",
+        "artworkChecksum": "a4375fe47354fae2"
+      }
+    }
+  ]
+}

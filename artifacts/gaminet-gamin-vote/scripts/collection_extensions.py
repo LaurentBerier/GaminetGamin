@@ -11,6 +11,11 @@ def merge_extension(catalog: dict, extension: dict) -> dict:
             raise ValueError("Variant extension contains duplicate vote IDs")
         catalog["items"] = [item for item in catalog["items"]
                             if item["id"] not in incoming_ids] + incoming
+        names = extension.get("characterNames", {})
+        for item in catalog["items"]:
+            if item["designId"] in names:
+                character = names[item["designId"]]
+                item.update(title=character["title"], previousTitle=character["previousTitle"])
         for field in ("themes", "specialCollections"):
             records = extension.get(field, [])
             ids = {record["id"] for record in records}
@@ -33,9 +38,10 @@ def merge_extension(catalog: dict, extension: dict) -> dict:
     return catalog
 
 
-def apply_extensions(catalog: dict, directory: Path) -> dict:
+def apply_extensions(catalog: dict, directory: Path, *, after: str = "") -> dict:
     for path in sorted(directory.glob("*.json")):
-        catalog = merge_extension(catalog, json.loads(path.read_text()))
+        if path.name > after:
+            catalog = merge_extension(catalog, json.loads(path.read_text()))
     ids = [item["id"] for item in catalog["items"]]
     if len(ids) != len(set(ids)):
         raise ValueError("Catalog item IDs are not unique")

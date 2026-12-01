@@ -1,0 +1,2139 @@
+{
+  "mode": "item-variants",
+  "characterNames": {
+    "IMG_6555": {
+      "title": "Gab le Crabe",
+      "previousTitle": "Le Crabe Timide"
+    },
+    "IMG_6556": {
+      "title": "Lulu la Pince",
+      "previousTitle": "Le Crabe qui Salue"
+    },
+    "IMG_6301": {
+      "title": "Carlotte prend racine",
+      "previousTitle": "La Carotte Assise"
+    },
+    "IMG_6235": {
+      "title": "Mirette",
+      "previousTitle": "Le Chat aux Grands Yeux"
+    },
+    "IMG_6739": {
+      "title": "Professeur Ronron",
+      "previousTitle": "Le Chat à Lunettes"
+    },
+    "IMG_6299": {
+      "title": "Bill Longbec",
+      "previousTitle": "L'Oiseau aux Yeux Bleus"
+    },
+    "V3_OeufSouriant": {
+      "title": "Coco Mollo",
+      "previousTitle": "L’Œuf souriant"
+    },
+    "V3_Escargot": {
+      "title": "Gaston Décibel",
+      "previousTitle": "L’Escargot qui crie"
+    },
+    "V3_HotDog_Furieux": {
+      "title": "Pat Moutarde",
+      "previousTitle": "Le Hot-Dog furieux"
+    },
+    "IMG_6443": {
+      "title": "Léon Néon",
+      "previousTitle": "Grenouille Grand Bras"
+    },
+    "V3_chat": {
+      "title": "Prune de Minuit",
+      "previousTitle": "Le Chat violet"
+    }
+  },
+  "items": [
+    {
+      "designId": "IMG_6555",
+      "title": "Le Crabe Timide",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6555-tshirt-sage",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sage",
+        "hex": "#77906f",
+        "label": {
+          "fr": "Sauge",
+          "en": "Sage"
+        }
+      },
+      "image": "/catalog/studio-img-6555-tshirt-sage-7388182ffb.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "74x61",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6555-tshirt-sage-7388182ffb.webp",
+        "artworkFile": "IMG_6555-colored.png",
+        "checksum": "7388182ffb0833a4",
+        "artworkChecksum": "6061652bd85e996b"
+      }
+    },
+    {
+      "designId": "IMG_6555",
+      "title": "Le Crabe Timide",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6555-tshirt-sky-blue",
+      "sectionId": "vivid",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sky-blue",
+        "hex": "#80bbd6",
+        "label": {
+          "fr": "Bleu ciel",
+          "en": "Sky blue"
+        }
+      },
+      "image": "/catalog/studio-img-6555-tshirt-sky-blue-5956b92937.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "74x61",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6555-tshirt-sky-blue-5956b92937.webp",
+        "artworkFile": "IMG_6555-colored.png",
+        "checksum": "5956b9293744dd20",
+        "artworkChecksum": "6061652bd85e996b"
+      }
+    },
+    {
+      "designId": "IMG_6555",
+      "title": "Le Crabe Timide",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6555-tshirt-sunflower-yellow",
+      "sectionId": "vivid",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sunflower-yellow",
+        "hex": "#ffc928",
+        "label": {
+          "fr": "Jaune tournesol",
+          "en": "Sunflower yellow"
+        }
+      },
+      "image": "/catalog/studio-img-6555-tshirt-sunflower-yellow-99e3ccd3c3.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "74x61",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6555-tshirt-sunflower-yellow-99e3ccd3c3.webp",
+        "artworkFile": "IMG_6555-colored.png",
+        "checksum": "99e3ccd3c34b4318",
+        "artworkChecksum": "6061652bd85e996b"
+      }
+    },
+    {
+      "designId": "IMG_6555",
+      "title": "Le Crabe Timide",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6555-tshirt-electric-violet",
+      "sectionId": "vivid",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "electric-violet",
+        "hex": "#7740d6",
+        "label": {
+          "fr": "Violet électrique",
+          "en": "Electric violet"
+        }
+      },
+      "image": "/catalog/studio-img-6555-tshirt-electric-violet-32867fdd09.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "147x122",
+        "centerPx": "774x391"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6555-tshirt-electric-violet-32867fdd09.webp",
+        "artworkFile": "IMG_6555-colored.png",
+        "checksum": "32867fdd09b218d0",
+        "artworkChecksum": "6061652bd85e996b"
+      }
+    },
+    {
+      "designId": "IMG_6556",
+      "title": "Le Crabe qui Salue",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6556-tshirt-sky-blue",
+      "sectionId": "vivid",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sky-blue",
+        "hex": "#80bbd6",
+        "label": {
+          "fr": "Bleu ciel",
+          "en": "Sky blue"
+        }
+      },
+      "image": "/catalog/studio-img-6556-tshirt-sky-blue-037907a472.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "72x66",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6556-tshirt-sky-blue-037907a472.webp",
+        "artworkFile": "IMG_6556-colored.png",
+        "checksum": "037907a472f60eeb",
+        "artworkChecksum": "ba3dee2b643cdf9a"
+      }
+    },
+    {
+      "designId": "IMG_6556",
+      "title": "Le Crabe qui Salue",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6556-tshirt-sage",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sage",
+        "hex": "#77906f",
+        "label": {
+          "fr": "Sauge",
+          "en": "Sage"
+        }
+      },
+      "image": "/catalog/studio-img-6556-tshirt-sage-991f193594.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "72x66",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6556-tshirt-sage-991f193594.webp",
+        "artworkFile": "IMG_6556-colored.png",
+        "checksum": "991f193594c4a956",
+        "artworkChecksum": "ba3dee2b643cdf9a"
+      }
+    },
+    {
+      "designId": "IMG_6556",
+      "title": "Le Crabe qui Salue",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6556-tshirt-navy",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "image": "/catalog/studio-img-6556-tshirt-navy-0046846a51.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "145x132",
+        "centerPx": "774x391"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6556-tshirt-navy-0046846a51.webp",
+        "artworkFile": "IMG_6556-colored.png",
+        "checksum": "0046846a512eb357",
+        "artworkChecksum": "ba3dee2b643cdf9a"
+      }
+    },
+    {
+      "designId": "IMG_6556",
+      "title": "Le Crabe qui Salue",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6556-tshirt-sunflower-yellow",
+      "sectionId": "vivid",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sunflower-yellow",
+        "hex": "#ffc928",
+        "label": {
+          "fr": "Jaune tournesol",
+          "en": "Sunflower yellow"
+        }
+      },
+      "image": "/catalog/studio-img-6556-tshirt-sunflower-yellow-56b74b7ed9.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "72x66",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6556-tshirt-sunflower-yellow-56b74b7ed9.webp",
+        "artworkFile": "IMG_6556-colored.png",
+        "checksum": "56b74b7ed90c653c",
+        "artworkChecksum": "ba3dee2b643cdf9a"
+      }
+    },
+    {
+      "designId": "IMG_6166",
+      "title": "Le Flatuleur Mental",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6166-tshirt-sky-blue",
+      "sectionId": "vivid",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sky-blue",
+        "hex": "#80bbd6",
+        "label": {
+          "fr": "Bleu ciel",
+          "en": "Sky blue"
+        }
+      },
+      "image": "/catalog/studio-img-6166-tshirt-sky-blue-eaa2aa5fdb.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "208x238",
+        "centerPx": "314x287"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6166-tshirt-sky-blue-eaa2aa5fdb.webp",
+        "artworkFile": "IMG_6166-colored.png",
+        "checksum": "eaa2aa5fdbe7bb38",
+        "artworkChecksum": "4584c870c2397209"
+      }
+    },
+    {
+      "designId": "IMG_6166",
+      "title": "Le Flatuleur Mental",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6166-tshirt-sunflower-yellow",
+      "sectionId": "vivid",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sunflower-yellow",
+        "hex": "#ffc928",
+        "label": {
+          "fr": "Jaune tournesol",
+          "en": "Sunflower yellow"
+        }
+      },
+      "image": "/catalog/studio-img-6166-tshirt-sunflower-yellow-a39ef21f8c.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "208x238",
+        "centerPx": "314x287"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6166-tshirt-sunflower-yellow-a39ef21f8c.webp",
+        "artworkFile": "IMG_6166-colored.png",
+        "checksum": "a39ef21f8c34085c",
+        "artworkChecksum": "4584c870c2397209"
+      }
+    },
+    {
+      "designId": "IMG_6166",
+      "title": "Le Flatuleur Mental",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6166-tshirt-coral-red",
+      "sectionId": "vivid",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "coral-red",
+        "hex": "#f05555",
+        "label": {
+          "fr": "Rouge corail",
+          "en": "Coral red"
+        }
+      },
+      "image": "/catalog/studio-img-6166-tshirt-coral-red-642e6dc33d.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "208x238",
+        "centerPx": "314x287"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6166-tshirt-coral-red-642e6dc33d.webp",
+        "artworkFile": "IMG_6166-colored.png",
+        "checksum": "642e6dc33d92aec0",
+        "artworkChecksum": "4584c870c2397209"
+      }
+    },
+    {
+      "designId": "IMG_6166",
+      "title": "Le Flatuleur Mental",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6166-tshirt-sage",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sage",
+        "hex": "#77906f",
+        "label": {
+          "fr": "Sauge",
+          "en": "Sage"
+        }
+      },
+      "image": "/catalog/studio-img-6166-tshirt-sage-6af75494b7.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "208x238",
+        "centerPx": "314x287"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6166-tshirt-sage-6af75494b7.webp",
+        "artworkFile": "IMG_6166-colored.png",
+        "checksum": "6af75494b7a7435f",
+        "artworkChecksum": "4584c870c2397209"
+      }
+    },
+    {
+      "designId": "V3_GuyBrule",
+      "title": "Guy Brûle",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-guybrule-guimauve-ddd2b63984.webp",
+      "id": "studio-v3-guybrule-tshirt-black",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "black",
+        "hex": "#20201f",
+        "label": {
+          "fr": "Noir",
+          "en": "Black"
+        }
+      },
+      "image": "/catalog/studio-v3-guybrule-tshirt-black-7470b944ea.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "95x117",
+        "centerPx": "547x277"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-v3-guybrule-tshirt-black-7470b944ea.webp",
+        "artworkFile": "GuyBrule-guimauve-v3-bras-alignes.png",
+        "checksum": "7470b944ea7ab968",
+        "artworkChecksum": "209aca0d63caf935"
+      }
+    },
+    {
+      "designId": "V3_GuyBrule",
+      "title": "Guy Brûle",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-guybrule-guimauve-ddd2b63984.webp",
+      "id": "studio-v3-guybrule-tshirt-navy",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "image": "/catalog/studio-v3-guybrule-tshirt-navy-c46209e74d.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "135x165",
+        "centerPx": "774x391"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-v3-guybrule-tshirt-navy-c46209e74d.webp",
+        "artworkFile": "GuyBrule-guimauve-v3-bras-alignes.png",
+        "checksum": "c46209e74d0d6ee4",
+        "artworkChecksum": "209aca0d63caf935"
+      }
+    },
+    {
+      "designId": "V3_GuyBrule",
+      "title": "Guy Brûle",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-guybrule-guimauve-ddd2b63984.webp",
+      "id": "studio-v3-guybrule-tshirt-sky-blue",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sky-blue",
+        "hex": "#80bbd6",
+        "label": {
+          "fr": "Bleu ciel",
+          "en": "Sky blue"
+        }
+      },
+      "image": "/catalog/studio-v3-guybrule-tshirt-sky-blue-eda172385e.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "68x82",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-v3-guybrule-tshirt-sky-blue-eda172385e.webp",
+        "artworkFile": "GuyBrule-guimauve-v3-bras-alignes.png",
+        "checksum": "eda172385e0ddd03",
+        "artworkChecksum": "209aca0d63caf935"
+      }
+    },
+    {
+      "designId": "V3_GuyBrule",
+      "title": "Guy Brûle",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-guybrule-guimauve-ddd2b63984.webp",
+      "id": "studio-v3-guybrule-tshirt-sage",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sage",
+        "hex": "#77906f",
+        "label": {
+          "fr": "Sauge",
+          "en": "Sage"
+        }
+      },
+      "image": "/catalog/studio-v3-guybrule-tshirt-sage-e13a359cda.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "68x82",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-v3-guybrule-tshirt-sage-e13a359cda.webp",
+        "artworkFile": "GuyBrule-guimauve-v3-bras-alignes.png",
+        "checksum": "e13a359cda544387",
+        "artworkChecksum": "209aca0d63caf935"
+      }
+    },
+    {
+      "designId": "V3_GuyBrule",
+      "title": "Guy Brûle",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-guybrule-guimauve-ddd2b63984.webp",
+      "id": "studio-v3-guybrule-tshirt-electric-violet",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "electric-violet",
+        "hex": "#7740d6",
+        "label": {
+          "fr": "Violet électrique",
+          "en": "Electric violet"
+        }
+      },
+      "image": "/catalog/studio-v3-guybrule-tshirt-electric-violet-b2066a29a1.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "300x360",
+        "centerPx": "627x545"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-v3-guybrule-tshirt-electric-violet-b2066a29a1.webp",
+        "artworkFile": "GuyBrule-guimauve-v3-bras-alignes.png",
+        "checksum": "b2066a29a18c0d10",
+        "artworkChecksum": "209aca0d63caf935"
+      }
+    },
+    {
+      "designId": "V3_GuyBrule",
+      "title": "Guy Brûle",
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-guybrule-guimauve-ddd2b63984.webp",
+      "id": "studio-v3-guybrule-tshirt-coral-red",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "coral-red",
+        "hex": "#f05555",
+        "label": {
+          "fr": "Rouge corail",
+          "en": "Coral red"
+        }
+      },
+      "image": "/catalog/studio-v3-guybrule-tshirt-coral-red-6dac1ed2f4.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "150x180",
+        "centerPx": "314x272"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-v3-guybrule-tshirt-coral-red-6dac1ed2f4.webp",
+        "artworkFile": "GuyBrule-guimauve-v3-bras-alignes.png",
+        "checksum": "6dac1ed2f448cbc6",
+        "artworkChecksum": "209aca0d63caf935"
+      }
+    },
+    {
+      "designId": "V3_OeufSouriant",
+      "title": "L’Œuf souriant",
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-oeufsouriant-8e9285529b.webp",
+      "id": "studio-v3-oeufsouriant-tshirt-black",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "black",
+        "hex": "#20201f",
+        "label": {
+          "fr": "Noir",
+          "en": "Black"
+        }
+      },
+      "image": "/catalog/studio-v3-oeufsouriant-tshirt-black-6737a0270b.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "110x92",
+        "centerPx": "547x277"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-v3-oeufsouriant-tshirt-black-6737a0270b.webp",
+        "artworkFile": "OeufSouriant-v3.png",
+        "checksum": "6737a0270bf33ec2",
+        "artworkChecksum": "8e9285529b839ab1"
+      }
+    },
+    {
+      "designId": "V3_OeufSouriant",
+      "title": "L’Œuf souriant",
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-oeufsouriant-8e9285529b.webp",
+      "id": "studio-v3-oeufsouriant-tshirt-white",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "white",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Blanc",
+          "en": "White"
+        }
+      },
+      "image": "/catalog/studio-v3-oeufsouriant-tshirt-white-d37dd27b16.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "110x92",
+        "centerPx": "547x277"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-v3-oeufsouriant-tshirt-white-d37dd27b16.webp",
+        "artworkFile": "OeufSouriant-v3.png",
+        "checksum": "d37dd27b163cc194",
+        "artworkChecksum": "8e9285529b839ab1"
+      }
+    },
+    {
+      "designId": "V3_OeufSouriant",
+      "title": "L’Œuf souriant",
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-oeufsouriant-8e9285529b.webp",
+      "id": "studio-v3-oeufsouriant-tshirt-sage",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sage",
+        "hex": "#77906f",
+        "label": {
+          "fr": "Sauge",
+          "en": "Sage"
+        }
+      },
+      "image": "/catalog/studio-v3-oeufsouriant-tshirt-sage-769cf952c0.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "78x65",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-v3-oeufsouriant-tshirt-sage-769cf952c0.webp",
+        "artworkFile": "OeufSouriant-v3.png",
+        "checksum": "769cf952c0205f03",
+        "artworkChecksum": "8e9285529b839ab1"
+      }
+    },
+    {
+      "designId": "V3_OeufSouriant",
+      "title": "L’Œuf souriant",
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-oeufsouriant-8e9285529b.webp",
+      "id": "studio-v3-oeufsouriant-tshirt-sky-blue",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sky-blue",
+        "hex": "#80bbd6",
+        "label": {
+          "fr": "Bleu ciel",
+          "en": "Sky blue"
+        }
+      },
+      "image": "/catalog/studio-v3-oeufsouriant-tshirt-sky-blue-e5229b4f8a.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "78x65",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-v3-oeufsouriant-tshirt-sky-blue-e5229b4f8a.webp",
+        "artworkFile": "OeufSouriant-v3.png",
+        "checksum": "e5229b4f8a7539e7",
+        "artworkChecksum": "8e9285529b839ab1"
+      }
+    },
+    {
+      "designId": "V3_Escargot",
+      "title": "L’Escargot qui crie",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-escargot-380092cbfd.webp",
+      "id": "studio-v3-escargot-tshirt-white",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "white",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Blanc",
+          "en": "White"
+        }
+      },
+      "image": "/catalog/studio-v3-escargot-tshirt-white-25e50c31a6.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "127x105",
+        "centerPx": "547x277"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-v3-escargot-tshirt-white-25e50c31a6.webp",
+        "artworkFile": "Escargot-v3.png",
+        "checksum": "25e50c31a6ed15a4",
+        "artworkChecksum": "380092cbfda8e926"
+      }
+    },
+    {
+      "designId": "V3_Escargot",
+      "title": "L’Escargot qui crie",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-escargot-380092cbfd.webp",
+      "id": "studio-v3-escargot-tshirt-sky-blue",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sky-blue",
+        "hex": "#80bbd6",
+        "label": {
+          "fr": "Bleu ciel",
+          "en": "Sky blue"
+        }
+      },
+      "image": "/catalog/studio-v3-escargot-tshirt-sky-blue-8e4cc55bdc.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "90x74",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-v3-escargot-tshirt-sky-blue-8e4cc55bdc.webp",
+        "artworkFile": "Escargot-v3.png",
+        "checksum": "8e4cc55bdca4e1f9",
+        "artworkChecksum": "380092cbfda8e926"
+      }
+    },
+    {
+      "designId": "V3_Escargot",
+      "title": "L’Escargot qui crie",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-escargot-380092cbfd.webp",
+      "id": "studio-v3-escargot-tshirt-sunflower-yellow",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sunflower-yellow",
+        "hex": "#ffc928",
+        "label": {
+          "fr": "Jaune tournesol",
+          "en": "Sunflower yellow"
+        }
+      },
+      "image": "/catalog/studio-v3-escargot-tshirt-sunflower-yellow-84f7a72baf.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "180x150",
+        "centerPx": "314x272"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-v3-escargot-tshirt-sunflower-yellow-84f7a72baf.webp",
+        "artworkFile": "Escargot-v3.png",
+        "checksum": "84f7a72baf519ca1",
+        "artworkChecksum": "380092cbfda8e926"
+      }
+    },
+    {
+      "designId": "V3_Escargot",
+      "title": "L’Escargot qui crie",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-escargot-380092cbfd.webp",
+      "id": "studio-v3-escargot-tshirt-sage",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sage",
+        "hex": "#77906f",
+        "label": {
+          "fr": "Sauge",
+          "en": "Sage"
+        }
+      },
+      "image": "/catalog/studio-v3-escargot-tshirt-sage-f0fa7ae060.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "180x150",
+        "centerPx": "314x272"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-v3-escargot-tshirt-sage-f0fa7ae060.webp",
+        "artworkFile": "Escargot-v3.png",
+        "checksum": "f0fa7ae060ea5dc2",
+        "artworkChecksum": "380092cbfda8e926"
+      }
+    },
+    {
+      "designId": "IMG_6301",
+      "title": "La Carotte Assise",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6301-tshirt-black",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "black",
+        "hex": "#20201f",
+        "label": {
+          "fr": "Noir",
+          "en": "Black"
+        }
+      },
+      "image": "/catalog/studio-img-6301-tshirt-black-280328d73b.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "88x115",
+        "centerPx": "547x277"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6301-tshirt-black-280328d73b.webp",
+        "artworkFile": "IMG_6301-colored.png",
+        "checksum": "280328d73bff461c",
+        "artworkChecksum": "222f7f42691debe1"
+      }
+    },
+    {
+      "designId": "IMG_6301",
+      "title": "La Carotte Assise",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6301-tshirt-white",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "white",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Blanc",
+          "en": "White"
+        }
+      },
+      "image": "/catalog/studio-img-6301-tshirt-white-11c51da7ed.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "88x115",
+        "centerPx": "547x277"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6301-tshirt-white-11c51da7ed.webp",
+        "artworkFile": "IMG_6301-colored.png",
+        "checksum": "11c51da7ed8363db",
+        "artworkChecksum": "222f7f42691debe1"
+      }
+    },
+    {
+      "designId": "IMG_6301",
+      "title": "La Carotte Assise",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6301-tshirt-sky-blue",
+      "sectionId": "vivid",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sky-blue",
+        "hex": "#80bbd6",
+        "label": {
+          "fr": "Bleu ciel",
+          "en": "Sky blue"
+        }
+      },
+      "image": "/catalog/studio-img-6301-tshirt-sky-blue-1f49edc4d1.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "62x81",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6301-tshirt-sky-blue-1f49edc4d1.webp",
+        "artworkFile": "IMG_6301-colored.png",
+        "checksum": "1f49edc4d10bddd6",
+        "artworkChecksum": "222f7f42691debe1"
+      }
+    },
+    {
+      "designId": "IMG_6301",
+      "title": "La Carotte Assise",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6301-tshirt-sage",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sage",
+        "hex": "#77906f",
+        "label": {
+          "fr": "Sauge",
+          "en": "Sage"
+        }
+      },
+      "image": "/catalog/studio-img-6301-tshirt-sage-9797d73190.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "62x81",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6301-tshirt-sage-9797d73190.webp",
+        "artworkFile": "IMG_6301-colored.png",
+        "checksum": "9797d731902e9557",
+        "artworkChecksum": "222f7f42691debe1"
+      }
+    },
+    {
+      "designId": "IMG_6301",
+      "title": "La Carotte Assise",
+      "themeId": "gourmandises",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6301-tshirt-navy",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "image": "/catalog/studio-img-6301-tshirt-navy-f379b14ca6.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "260x345",
+        "centerPx": "627x545"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6301-tshirt-navy-f379b14ca6.webp",
+        "artworkFile": "IMG_6301-colored.png",
+        "checksum": "f379b14ca6aa32c1",
+        "artworkChecksum": "222f7f42691debe1"
+      }
+    },
+    {
+      "designId": "IMG_6235",
+      "title": "Le Chat aux Grands Yeux",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6235-tshirt-black",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "black",
+        "hex": "#20201f",
+        "label": {
+          "fr": "Noir",
+          "en": "Black"
+        }
+      },
+      "image": "/catalog/studio-img-6235-tshirt-black-e761ef309b.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "100x99",
+        "centerPx": "547x277"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6235-tshirt-black-e761ef309b.webp",
+        "artworkFile": "IMG_6235-colored.png",
+        "checksum": "e761ef309bcca164",
+        "artworkChecksum": "0e2bf6026fff9ccc"
+      }
+    },
+    {
+      "designId": "IMG_6235",
+      "title": "Le Chat aux Grands Yeux",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6235-tshirt-white",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "white",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Blanc",
+          "en": "White"
+        }
+      },
+      "image": "/catalog/studio-img-6235-tshirt-white-f994d73c21.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "100x99",
+        "centerPx": "547x277"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6235-tshirt-white-f994d73c21.webp",
+        "artworkFile": "IMG_6235-colored.png",
+        "checksum": "f994d73c21a1185d",
+        "artworkChecksum": "0e2bf6026fff9ccc"
+      }
+    },
+    {
+      "designId": "IMG_6235",
+      "title": "Le Chat aux Grands Yeux",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6235-tshirt-sky-blue",
+      "sectionId": "vivid",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sky-blue",
+        "hex": "#80bbd6",
+        "label": {
+          "fr": "Bleu ciel",
+          "en": "Sky blue"
+        }
+      },
+      "image": "/catalog/studio-img-6235-tshirt-sky-blue-019fe88c86.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "71x70",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6235-tshirt-sky-blue-019fe88c86.webp",
+        "artworkFile": "IMG_6235-colored.png",
+        "checksum": "019fe88c86213ac0",
+        "artworkChecksum": "0e2bf6026fff9ccc"
+      }
+    },
+    {
+      "designId": "IMG_6235",
+      "title": "Le Chat aux Grands Yeux",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6235-tshirt-coral-red",
+      "sectionId": "vivid",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "coral-red",
+        "hex": "#f05555",
+        "label": {
+          "fr": "Rouge corail",
+          "en": "Coral red"
+        }
+      },
+      "image": "/catalog/studio-img-6235-tshirt-coral-red-7164c2adcd.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "71x70",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6235-tshirt-coral-red-7164c2adcd.webp",
+        "artworkFile": "IMG_6235-colored.png",
+        "checksum": "7164c2adcdbb5a2a",
+        "artworkChecksum": "0e2bf6026fff9ccc"
+      }
+    },
+    {
+      "designId": "IMG_6739",
+      "title": "Le Chat à Lunettes",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6739-tshirt-white",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "white",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Blanc",
+          "en": "White"
+        }
+      },
+      "image": "/catalog/studio-img-6739-tshirt-white-d52bf35988.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "99x110",
+        "centerPx": "547x277"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6739-tshirt-white-d52bf35988.webp",
+        "artworkFile": "IMG_6739-colored.png",
+        "checksum": "d52bf3598809bb66",
+        "artworkChecksum": "583fd53322c01da2"
+      }
+    },
+    {
+      "designId": "IMG_6739",
+      "title": "Le Chat à Lunettes",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6739-tshirt-sage",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sage",
+        "hex": "#77906f",
+        "label": {
+          "fr": "Sauge",
+          "en": "Sage"
+        }
+      },
+      "image": "/catalog/studio-img-6739-tshirt-sage-7f1145271b.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "70x78",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6739-tshirt-sage-7f1145271b.webp",
+        "artworkFile": "IMG_6739-colored.png",
+        "checksum": "7f1145271badb15e",
+        "artworkChecksum": "583fd53322c01da2"
+      }
+    },
+    {
+      "designId": "IMG_6739",
+      "title": "Le Chat à Lunettes",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6739-tshirt-coral-red",
+      "sectionId": "vivid",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "coral-red",
+        "hex": "#f05555",
+        "label": {
+          "fr": "Rouge corail",
+          "en": "Coral red"
+        }
+      },
+      "image": "/catalog/studio-img-6739-tshirt-coral-red-864c581692.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "70x78",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6739-tshirt-coral-red-864c581692.webp",
+        "artworkFile": "IMG_6739-colored.png",
+        "checksum": "864c581692ac1ea1",
+        "artworkChecksum": "583fd53322c01da2"
+      }
+    },
+    {
+      "designId": "IMG_6739",
+      "title": "Le Chat à Lunettes",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6739-tshirt-black",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "black",
+        "hex": "#20201f",
+        "label": {
+          "fr": "Noir",
+          "en": "Black"
+        }
+      },
+      "image": "/catalog/studio-img-6739-tshirt-black-c4fd986e85.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "202x226",
+        "centerPx": "444x385"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6739-tshirt-black-c4fd986e85.webp",
+        "artworkFile": "IMG_6739-colored.png",
+        "checksum": "c4fd986e8525167c",
+        "artworkChecksum": "583fd53322c01da2"
+      }
+    },
+    {
+      "designId": "IMG_6299",
+      "title": "L'Oiseau aux Yeux Bleus",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6299-tshirt-black",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "black",
+        "hex": "#20201f",
+        "label": {
+          "fr": "Noir",
+          "en": "Black"
+        }
+      },
+      "image": "/catalog/studio-img-6299-tshirt-black-5b833ec62c.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "88x115",
+        "centerPx": "547x277"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6299-tshirt-black-5b833ec62c.webp",
+        "artworkFile": "IMG_6299-colored.png",
+        "checksum": "5b833ec62c758418",
+        "artworkChecksum": "83dd0433e0962c7b"
+      }
+    },
+    {
+      "designId": "IMG_6299",
+      "title": "L'Oiseau aux Yeux Bleus",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6299-tshirt-navy",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "image": "/catalog/studio-img-6299-tshirt-navy-fb2e221f3d.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "124x163",
+        "centerPx": "774x391"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6299-tshirt-navy-fb2e221f3d.webp",
+        "artworkFile": "IMG_6299-colored.png",
+        "checksum": "fb2e221f3d4a3e27",
+        "artworkChecksum": "83dd0433e0962c7b"
+      }
+    },
+    {
+      "designId": "IMG_6299",
+      "title": "L'Oiseau aux Yeux Bleus",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6299-tshirt-sage",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sage",
+        "hex": "#77906f",
+        "label": {
+          "fr": "Sauge",
+          "en": "Sage"
+        }
+      },
+      "image": "/catalog/studio-img-6299-tshirt-sage-6269c146b7.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "62x82",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6299-tshirt-sage-6269c146b7.webp",
+        "artworkFile": "IMG_6299-colored.png",
+        "checksum": "6269c146b7221f9c",
+        "artworkChecksum": "83dd0433e0962c7b"
+      }
+    },
+    {
+      "designId": "IMG_6299",
+      "title": "L'Oiseau aux Yeux Bleus",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6299-tshirt-sunflower-yellow",
+      "sectionId": "vivid",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sunflower-yellow",
+        "hex": "#ffc928",
+        "label": {
+          "fr": "Jaune tournesol",
+          "en": "Sunflower yellow"
+        }
+      },
+      "image": "/catalog/studio-img-6299-tshirt-sunflower-yellow-39b540db52.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "62x82",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6299-tshirt-sunflower-yellow-39b540db52.webp",
+        "artworkFile": "IMG_6299-colored.png",
+        "checksum": "39b540db52f296c1",
+        "artworkChecksum": "83dd0433e0962c7b"
+      }
+    },
+    {
+      "designId": "V3_HotDog_Furieux",
+      "title": "Le Hot-Dog furieux",
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-hotdog-furieux-44613d46c6.webp",
+      "id": "studio-v3-hotdog-furieux-tshirt-white",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "white",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Blanc",
+          "en": "White"
+        }
+      },
+      "image": "/catalog/studio-v3-hotdog-furieux-tshirt-white-19cb8c6678.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "118x94",
+        "centerPx": "547x277"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-v3-hotdog-furieux-tshirt-white-19cb8c6678.webp",
+        "artworkFile": "HotDog_Furieux-v3.png",
+        "checksum": "19cb8c667870dd79",
+        "artworkChecksum": "44613d46c6a10cd8"
+      }
+    },
+    {
+      "designId": "V3_HotDog_Furieux",
+      "title": "Le Hot-Dog furieux",
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-hotdog-furieux-44613d46c6.webp",
+      "id": "studio-v3-hotdog-furieux-tshirt-black",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "black",
+        "hex": "#20201f",
+        "label": {
+          "fr": "Noir",
+          "en": "Black"
+        }
+      },
+      "image": "/catalog/studio-v3-hotdog-furieux-tshirt-black-ceed0db71f.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "118x94",
+        "centerPx": "547x277"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-v3-hotdog-furieux-tshirt-black-ceed0db71f.webp",
+        "artworkFile": "HotDog_Furieux-v3.png",
+        "checksum": "ceed0db71f38638f",
+        "artworkChecksum": "44613d46c6a10cd8"
+      }
+    },
+    {
+      "designId": "V3_HotDog_Furieux",
+      "title": "Le Hot-Dog furieux",
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-hotdog-furieux-44613d46c6.webp",
+      "id": "studio-v3-hotdog-furieux-tshirt-sky-blue",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sky-blue",
+        "hex": "#80bbd6",
+        "label": {
+          "fr": "Bleu ciel",
+          "en": "Sky blue"
+        }
+      },
+      "image": "/catalog/studio-v3-hotdog-furieux-tshirt-sky-blue-f32e1e33f8.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "84x66",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-v3-hotdog-furieux-tshirt-sky-blue-f32e1e33f8.webp",
+        "artworkFile": "HotDog_Furieux-v3.png",
+        "checksum": "f32e1e33f8e33d9f",
+        "artworkChecksum": "44613d46c6a10cd8"
+      }
+    },
+    {
+      "designId": "V3_HotDog_Furieux",
+      "title": "Le Hot-Dog furieux",
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-hotdog-furieux-44613d46c6.webp",
+      "id": "studio-v3-hotdog-furieux-tshirt-sage",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sage",
+        "hex": "#77906f",
+        "label": {
+          "fr": "Sauge",
+          "en": "Sage"
+        }
+      },
+      "image": "/catalog/studio-v3-hotdog-furieux-tshirt-sage-665fe3a999.webp",
+      "render": {
+        "placement": "center-chest",
+        "printBoxPx": "172x142",
+        "centerPx": "314x272"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-v3-hotdog-furieux-tshirt-sage-665fe3a999.webp",
+        "artworkFile": "HotDog_Furieux-v3.png",
+        "checksum": "665fe3a99940c9b0",
+        "artworkChecksum": "44613d46c6a10cd8"
+      }
+    },
+    {
+      "designId": "IMG_6443",
+      "title": "Grenouille Grand Bras",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6443-tshirt-white",
+      "sectionId": "classics",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "white",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Blanc",
+          "en": "White"
+        }
+      },
+      "image": "/catalog/studio-img-6443-tshirt-white-0c7f23bad2.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "104x108",
+        "centerPx": "547x277"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6443-tshirt-white-0c7f23bad2.webp",
+        "artworkFile": "IMG_6443-colored.png",
+        "checksum": "0c7f23bad20d02d6",
+        "artworkChecksum": "eaeefc82d1104fee"
+      }
+    },
+    {
+      "designId": "IMG_6443",
+      "title": "Grenouille Grand Bras",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6443-tshirt-sky-blue",
+      "sectionId": "vivid",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sky-blue",
+        "hex": "#80bbd6",
+        "label": {
+          "fr": "Bleu ciel",
+          "en": "Sky blue"
+        }
+      },
+      "image": "/catalog/studio-img-6443-tshirt-sky-blue-f07625ab7a.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "74x76",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6443-tshirt-sky-blue-f07625ab7a.webp",
+        "artworkFile": "IMG_6443-colored.png",
+        "checksum": "f07625ab7ab36de2",
+        "artworkChecksum": "eaeefc82d1104fee"
+      }
+    },
+    {
+      "designId": "IMG_6443",
+      "title": "Grenouille Grand Bras",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": null,
+      "collectionRole": null,
+      "active": true,
+      "id": "studio-img-6443-tshirt-coral-red",
+      "sectionId": "vivid",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "coral-red",
+        "hex": "#f05555",
+        "label": {
+          "fr": "Rouge corail",
+          "en": "Coral red"
+        }
+      },
+      "image": "/catalog/studio-img-6443-tshirt-coral-red-eba282a95e.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "74x76",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-img-6443-tshirt-coral-red-eba282a95e.webp",
+        "artworkFile": "IMG_6443-colored.png",
+        "checksum": "eba282a95ec106ce",
+        "artworkChecksum": "eaeefc82d1104fee"
+      }
+    },
+    {
+      "designId": "V3_chat",
+      "title": "Le Chat violet",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-chat-68d95e563b.webp",
+      "id": "studio-v3-chat-tshirt-white",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "white",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Blanc",
+          "en": "White"
+        }
+      },
+      "image": "/catalog/studio-v3-chat-tshirt-white-68b80808a3.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "115x98",
+        "centerPx": "547x277"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-v3-chat-tshirt-white-68b80808a3.webp",
+        "artworkFile": "chat-v3.png",
+        "checksum": "68b80808a33cbef8",
+        "artworkChecksum": "68d95e563b558d47"
+      }
+    },
+    {
+      "designId": "V3_chat",
+      "title": "Le Chat violet",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-chat-68d95e563b.webp",
+      "id": "studio-v3-chat-tshirt-sage",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sage",
+        "hex": "#77906f",
+        "label": {
+          "fr": "Sauge",
+          "en": "Sage"
+        }
+      },
+      "image": "/catalog/studio-v3-chat-tshirt-sage-110b327eca.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "81x69",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-v3-chat-tshirt-sage-110b327eca.webp",
+        "artworkFile": "chat-v3.png",
+        "checksum": "110b327ecafc5784",
+        "artworkChecksum": "68d95e563b558d47"
+      }
+    },
+    {
+      "designId": "V3_chat",
+      "title": "Le Chat violet",
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "nouveautes-v3",
+      "collectionRole": null,
+      "active": true,
+      "artworkImage": "/designs/v3-chat-68d95e563b.webp",
+      "id": "studio-v3-chat-tshirt-sunflower-yellow",
+      "sectionId": "nouveautes-v3",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "sunflower-yellow",
+        "hex": "#ffc928",
+        "label": {
+          "fr": "Jaune tournesol",
+          "en": "Sunflower yellow"
+        }
+      },
+      "image": "/catalog/studio-v3-chat-tshirt-sunflower-yellow-f555fc0aeb.webp",
+      "render": {
+        "placement": "left-chest",
+        "printBoxPx": "81x69",
+        "centerPx": "387x196"
+      },
+      "source": {
+        "collection": "studio-petits-motifs",
+        "file": "studio-v3-chat-tshirt-sunflower-yellow-f555fc0aeb.webp",
+        "artworkFile": "chat-v3.png",
+        "checksum": "f555fc0aeb903b55",
+        "artworkChecksum": "68d95e563b558d47"
+      }
+    }
+  ]
+}

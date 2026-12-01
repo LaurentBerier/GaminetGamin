@@ -1,6 +1,6 @@
 const drawings = {
   lapinou: '/designs/v3-lapinou-49df9c56b9.webp',
-  harry: '/designs/v3-harryhearth-8d97ee348b.webp',
+  harry: '/designs/harry-hearth-contour-b127f83daa.webp',
   egg: '/designs/v3-oeufsouriant-8e9285529b.webp',
   chat: '/designs/v3-chat-68d95e563b.webp',
   monstru: '/designs/v3-montru-bdc5116dfc.webp',

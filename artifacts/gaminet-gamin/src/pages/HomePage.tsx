@@ -22,12 +22,11 @@ function shuffled<T>(items: readonly T[]) {
 
 const copy = {
   fr: {
-    eyebrow: "Nouveautés V3 · Vote ouvert",
     title: "Tu choisis la prochaine collection.",
     intro:
       "La vraie collection est prête à être départagée. Choisis autant de favoris que tu veux : tes votes nous aideront à décider quels vêtements prendront vie.",
     primaryCta: "Voter pour mes préférés",
-    secondaryCta: "Voir les candidats",
+    secondaryCta: "Voir les chandails",
     pieces: "créations en lice",
     choices: "favoris sans limite",
     madeHere: "imaginé au Québec",
@@ -45,12 +44,11 @@ const copy = {
     finalCta: "Je choisis mes favoris",
   },
   en: {
-    eyebrow: "New in V3 · Voting is open",
     title: "You choose the next collection.",
     intro:
       "The real collection is ready for your verdict. Pick as many favorites as you like: your votes will help decide which garments come to life.",
     primaryCta: "Vote for my favorites",
-    secondaryCta: "Meet the candidates",
+    secondaryCta: "See the shirts",
     pieces: "designs in the running",
     choices: "unlimited favorites",
     madeHere: "imagined in Québec",
@@ -68,12 +66,11 @@ const copy = {
     finalCta: "Choose my favorites",
   },
   es: {
-    eyebrow: "Novedades V3 · Votación abierta",
     title: "Tú eliges la próxima colección.",
     intro:
       "La colección real está lista para tu veredicto. Elige todas las favoritas que quieras: tus votos nos ayudarán a decidir qué prendas cobrarán vida.",
     primaryCta: "Votar por mis favoritas",
-    secondaryCta: "Ver las candidatas",
+    secondaryCta: "Ver las camisetas",
     pieces: "diseños candidatos",
     choices: "favoritas sin límite",
     madeHere: "imaginado en Québec",
@@ -142,16 +139,8 @@ export default function HomePage() {
 
         <div className="relative mx-auto grid min-h-[calc(100vh-4rem)] max-w-7xl items-center gap-14 px-5 py-16 sm:px-8 lg:grid-cols-[0.9fr_1.1fr] lg:py-20">
           <div className="relative z-10 max-w-2xl">
-            <div className="inline-flex items-center gap-2 rounded-full border border-black/10 bg-white/80 px-4 py-2 text-[11px] font-black uppercase tracking-[0.18em] text-[#a45c26] shadow-sm backdrop-blur">
-              <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#ef6a48] opacity-75" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-[#ef6a48]" />
-              </span>
-              {pageCopy.eyebrow}
-            </div>
-
             <h1
-              className="mt-7 max-w-3xl text-5xl font-black uppercase leading-[0.92] tracking-[-0.055em] text-[#201c19] sm:text-6xl lg:text-7xl xl:text-[5.4rem]"
+              className="max-w-3xl text-5xl font-black uppercase leading-[0.92] tracking-[-0.055em] text-[#201c19] sm:text-6xl lg:text-7xl xl:text-[5.4rem]"
               style={{ fontFamily: "'Nunito', sans-serif" }}
               data-testid="hero-slogan"
             >
