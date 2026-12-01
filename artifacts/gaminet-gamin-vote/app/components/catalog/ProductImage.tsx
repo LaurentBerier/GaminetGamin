@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import type { PointerEvent } from 'react';
+import { productImageSizes, responsiveImage } from '../responsive-images';
 
 export function ProductImage({ src, alt }: { src: string; alt: string }) {
   const [open, setOpen] = useState(false);
@@ -60,7 +61,7 @@ export function ProductImage({ src, alt }: { src: string; alt: string }) {
 
   return <>
     <button type="button" onClick={() => { reset(); setOpen(true); }} className="group relative block w-full overflow-hidden rounded-[2rem] bg-stone-100 text-left" aria-label={'Agrandir ' + alt}>
-      <img src={src} alt={alt} className="aspect-square w-full object-cover" />
+      <img {...responsiveImage(src, productImageSizes)} alt={alt} fetchPriority="high" decoding="async" className="aspect-square w-full object-cover" />
       <span className="absolute bottom-4 right-4 rounded-full bg-white px-4 py-2 text-sm font-bold shadow-sm">Agrandir</span>
     </button>
     {open && <dialog ref={dialog} onCancel={() => setOpen(false)} onClose={() => setOpen(false)} className="m-auto w-[min(94vw,1040px)] max-w-none overflow-hidden rounded-3xl bg-[#faf9f6] p-0 text-[#201c19] shadow-2xl backdrop:bg-black/70" aria-label={'Photo agrandie — ' + alt}>
@@ -69,7 +70,8 @@ export function ProductImage({ src, alt }: { src: string; alt: string }) {
         <button autoFocus type="button" onClick={() => setOpen(false)} className="rounded-full bg-stone-200 px-4 py-2 text-sm font-bold">Fermer</button>
       </div>
       <div ref={frame} className="relative mx-auto aspect-square max-h-[70vh] overflow-hidden touch-none bg-stone-100" onPointerDown={start} onPointerMove={move} onPointerUp={finish} onPointerCancel={finish}>
-        <img src={src} alt={alt} draggable={false} className="h-full w-full select-none object-contain" style={{ transform: 'translate(' + pan.x + 'px,' + pan.y + 'px) scale(' + zoom + ')' }} />
+        {/* Download the original only when the visitor opens the detailed zoom. */}
+        <img src={src} alt={alt} decoding="async" draggable={false} className="h-full w-full select-none object-contain" style={{ transform: 'translate(' + pan.x + 'px,' + pan.y + 'px) scale(' + zoom + ')' }} />
       </div>
       <div className="flex flex-wrap items-center justify-center gap-3 p-4">
         <button type="button" onClick={() => { setZoom(Math.max(1, zoom - 0.5)); setPan({ x: 0, y: 0 }); }} disabled={zoom <= 1} className="rounded-full border border-stone-300 px-4 py-2 font-bold disabled:opacity-40" aria-label="Réduire">−</button>

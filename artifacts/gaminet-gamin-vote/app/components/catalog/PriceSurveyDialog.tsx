@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { priceChoices } from "../../../lib/price-survey.mjs";
 import type { PriceSurvey } from "../../../lib/price-survey.mjs";
 import type { CatalogItem } from "./grouping";
+import { responsiveImage } from '../responsive-images';
 
 export function PriceSurveyDialog({
   item,
@@ -106,7 +107,8 @@ export function PriceSurveyDialog({
       </p>
       <div className="mt-3 flex items-center gap-3 rounded-2xl border border-stone-200 bg-white p-2">
         <img
-          src={item.image}
+          {...responsiveImage(item.image, '64px', 320)}
+          decoding="async"
           alt={item.title + " — " + item.garment.label.fr}
           className="h-16 w-16 rounded-xl object-cover"
         />

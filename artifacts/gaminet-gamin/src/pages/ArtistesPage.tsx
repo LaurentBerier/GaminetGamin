@@ -10,6 +10,7 @@ import { buildArtistEntries, getArtistPreviews } from "@/lib/artists";
 import { ArtworkAccent } from "../../../gaminet-gamin-vote/app/components/ArtworkAccent";
 import catalog from "../../../gaminet-gamin-vote/content/catalog.json";
 import { productUrl } from "../../../gaminet-gamin-vote/app/components/catalog/grouping";
+import { responsiveImage } from "../../../gaminet-gamin-vote/app/components/responsive-images";
 
 const artistes = buildArtistEntries(profilsArtistes, produits as Product[], catalog.items).map((artiste) => ({
   ...artiste,
@@ -153,7 +154,7 @@ export default function ArtistesPage() {
                   <div className={`w-16 h-16 shrink-0 overflow-hidden rounded-2xl flex items-center justify-center font-black text-3xl ${AVATAR_COLORS[i % AVATAR_COLORS.length]}`}>
                     {artiste.photo ? (
                       <img
-                        src={artiste.photo}
+                        {...responsiveImage(artiste.photo, `${64 * (artiste.photoCadrage?.zoom ?? 1)}px`, 640)}
                         alt={artiste.nom}
                         width={64}
                         height={64}
@@ -191,7 +192,7 @@ export default function ArtistesPage() {
                     {artiste.products.map((p) => (
                       <Link key={p.id} href={`${shopRoute}/${p.id}`}>
                         <div className="w-12 h-12 rounded-xl overflow-hidden border border-stone-100 hover:border-stone-300 transition-colors cursor-pointer" title={translateField(p.nom as any)}>
-                          <img src={p.image} alt={translateField(p.nom as any)} className="w-full h-full object-cover" />
+                          <img {...responsiveImage(p.image, '48px', 160)} alt={translateField(p.nom as any)} loading="lazy" decoding="async" className="w-full h-full object-cover" />
                         </div>
                       </Link>
                     ))}
@@ -207,7 +208,7 @@ export default function ArtistesPage() {
                           className="w-12 h-12 rounded-xl overflow-hidden border border-stone-100 hover:border-stone-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gg-green transition-colors"
                           data-testid={`artiste-creation-${artiste.id}-${product.id}`}
                         >
-                          <img src={variant.image} alt={title} loading="lazy" className="w-full h-full object-cover" />
+                          <img {...responsiveImage(variant.image, '48px', 160)} alt={title} loading="lazy" decoding="async" className="w-full h-full object-cover" />
                         </Link>
                       );
                     })}

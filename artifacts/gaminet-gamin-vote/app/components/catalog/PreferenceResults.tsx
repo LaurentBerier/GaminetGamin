@@ -3,6 +3,7 @@
 import { useMemo, useState } from 'react';
 import type { VoteSummary } from '../../../lib/vote-results.mjs';
 import type { CatalogItem } from './grouping';
+import { responsiveImage } from '../responsive-images';
 
 type Row = { id: string; label: string; votes: number; image?: string; hex?: string };
 const percentage = (votes: number, participants: number) => participants ? Math.round(votes / participants * 100) : 0;
@@ -80,7 +81,7 @@ export function PreferenceResults({ items, summary, groupLabel = 'Tous' }: { ite
       <ol>{(showAll ? illustrations : illustrations.slice(0, 8)).map((row, index) => <li key={row.id} className="border-b border-stone-100 last:border-0">
         <button type="button" onClick={() => setSelectedIllustration(activeId === row.id ? '' : row.id)} aria-pressed={activeId === row.id} aria-label={'Voir couleurs et vêtements pour ' + row.label} className={'flex w-full items-center gap-3 p-4 text-left transition sm:gap-5 sm:px-6 ' + (activeId === row.id ? 'bg-[#e9e1fa]' : 'hover:bg-stone-50')}>
           <span className="w-6 shrink-0 text-lg font-black text-stone-400">{index + 1}</span>
-          <img src={row.image} alt="" loading="lazy" className="h-14 w-14 shrink-0 rounded-xl bg-[#faf9f6] object-contain sm:h-20 sm:w-20" />
+          <img {...responsiveImage(row.image, '80px', 320)} alt="" loading="lazy" decoding="async" className="h-14 w-14 shrink-0 rounded-xl bg-[#faf9f6] object-contain sm:h-20 sm:w-20" />
           <span className="min-w-0 flex-1"><span className="block text-base font-black sm:text-lg">{row.label}</span><span className="mt-1 block text-sm text-stone-500">Voir ses couleurs et vêtements</span></span>
           <span className="shrink-0 text-right"><span className="block text-2xl font-black">{row.votes}</span><span className="text-sm text-stone-500">{percentage(row.votes, summary?.participants ?? 0)} %</span></span>
         </button>

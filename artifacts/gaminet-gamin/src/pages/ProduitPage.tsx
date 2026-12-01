@@ -5,6 +5,7 @@ import { ArrowLeft, ShoppingBag, Share2, Heart } from "lucide-react";
 import { useState } from "react";
 import { Link } from "wouter";
 import { GarmentMockup } from "@/components/GarmentMockup";
+import { productImageSizes, responsiveImage } from "../../../gaminet-gamin-vote/app/components/responsive-images";
 import {
   getColorOptions,
   getDefaultGarment,
@@ -89,7 +90,7 @@ export default function ProduitPage() {
             <>
               <div className="relative rounded-2xl overflow-hidden bg-stone-50 aspect-square border border-stone-100">
                 <img
-                  src={produit.images?.[selectedImg] ?? produit.image}
+                  {...responsiveImage(produit.images?.[selectedImg] ?? produit.image, productImageSizes)}
                   alt={translateField(produit.nom)}
                   className="w-full h-full object-cover"
                   width="1100"
@@ -118,7 +119,7 @@ export default function ProduitPage() {
                       data-testid={`img-thumb-${i}`}
                     >
                       <img
-                        src={img}
+                        {...responsiveImage(img, '64px', 320)}
                         alt=""
                         className="w-full h-full object-cover"
                         width="64"

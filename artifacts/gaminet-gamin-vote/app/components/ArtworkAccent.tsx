@@ -1,3 +1,5 @@
+import { responsiveImage } from './responsive-images';
+
 const drawings = {
   lapinou: '/designs/v3-lapinou-49df9c56b9.webp',
   harry: '/designs/harry-hearth-contour-b127f83daa.webp',
@@ -13,7 +15,7 @@ export function ArtworkAccent({ name, className = '', eager = false }: {
   eager?: boolean;
 }) {
   return <span aria-hidden="true" className={'artwork-accent pointer-events-none shrink-0 select-none ' + className} data-artwork={name}>
-    <img src={drawings[name]} alt="" width={160} height={160} className="block aspect-square h-auto w-full object-contain" loading={eager ? 'eager' : 'lazy'} decoding="async" draggable={false} />
+    <img {...responsiveImage(drawings[name], '160px', 640)} alt="" width={160} height={160} className="block aspect-square h-auto w-full object-contain" loading={eager ? 'eager' : 'lazy'} decoding="async" draggable={false} />
   </span>;
 }
 

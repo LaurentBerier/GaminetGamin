@@ -2,6 +2,7 @@ import { useLang } from "@/contexts/LangContext";
 import { Link } from "wouter";
 import { Instagram } from "lucide-react";
 import { ArtworkParade } from "../../../gaminet-gamin-vote/app/components/ArtworkAccent";
+import { responsiveImage } from "../../../gaminet-gamin-vote/app/components/responsive-images";
 
 export function Footer() {
   const { lang, t } = useLang();
@@ -25,9 +26,7 @@ export function Footer() {
               className="mb-5 inline-block rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
             >
               <img
-                src="/brand/gaminet-gamin-blanc-v1-400.png"
-                srcSet="/brand/gaminet-gamin-blanc-v1-400.png 400w, /brand/gaminet-gamin-blanc-v1-800.png 800w"
-                sizes="208px"
+                {...responsiveImage('/brand/gaminet-gamin-blanc-v1-800.png', '208px', 640)}
                 width={1448}
                 height={1086}
                 alt="Gaminet Gamin"

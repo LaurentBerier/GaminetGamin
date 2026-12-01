@@ -5,6 +5,7 @@ import type { MouseEvent } from 'react';
 import { categoryOrder, garmentCategory, garmentNames, groupProducts, productId, productUrl, relatedProducts } from './grouping';
 import type { CatalogItem, ProductGroup } from './grouping';
 import { ProductImage } from './ProductImage';
+import { catalogImageSizes, responsiveImage } from '../responsive-images';
 import { SiteHeader } from '../SiteHeader';
 import { ArtworkAccent } from '../ArtworkAccent';
 import { PriceSurveyDialog } from './PriceSurveyDialog';
@@ -277,7 +278,7 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
     const likes = entry.variants.filter((item) => selected.includes(item.id)).length;
     return <article key={entry.id} className="group overflow-hidden rounded-3xl border border-stone-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg" data-product-id={entry.id}>
       <a href={productUrl(shopPath, entry)} onClick={(event) => productClick(event, entry)} className="relative block overflow-hidden" aria-label={entry.title + ' — ' + image.garment.label.fr + ', ' + colorCount}>
-        <img src={image.image} alt={entry.title + ' — ' + image.garment.label.fr + ' ' + image.color.label.fr} loading="lazy" className="aspect-square w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
+        <img {...responsiveImage(image.image, catalogImageSizes, 960)} alt={entry.title + ' — ' + image.garment.label.fr + ' ' + image.color.label.fr} loading="lazy" decoding="async" className="aspect-square w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
         {likes > 0 && <span className="absolute right-3 top-3 rounded-full bg-[#ff718a] px-3 py-2 text-sm font-bold">♥ {likes}</span>}
       </a>
       <div className="p-4 sm:p-5">

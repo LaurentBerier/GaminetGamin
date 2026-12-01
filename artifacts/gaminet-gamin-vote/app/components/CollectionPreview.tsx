@@ -3,6 +3,7 @@
 /* eslint-disable @next/next/no-img-element */
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import catalog from '../../content/catalog.json';
+import { responsiveImage } from './responsive-images';
 import { CollectionStorefront } from './catalog/CollectionStorefront';
 
 import { PreferenceResults } from './catalog/PreferenceResults';
@@ -212,7 +213,7 @@ function ResultsDashboard({ resultsKey }: { resultsKey: string }) {
               return (
                 <div key={item.id} className="grid grid-cols-[44px_1fr_72px] items-center border-b border-black/6 px-4 py-3 last:border-0 sm:grid-cols-[56px_90px_1fr_100px] sm:px-6">
                   <span className="text-xl font-black text-black/30">{index + 1}</span>
-                  <img src={item.image} alt="" className="hidden h-16 w-16 rounded-xl object-cover sm:block" />
+                  <img {...responsiveImage(item.image, '64px', 320)} alt="" loading="lazy" decoding="async" className="hidden h-16 w-16 rounded-xl object-cover sm:block" />
                   <div className="min-w-0 pr-4">
                     <p className="truncate font-black">{item.title}</p>
                     <p className="mt-1 truncate text-xs text-black/45">{item.garment.label.fr} · {item.color.label.fr}</p>

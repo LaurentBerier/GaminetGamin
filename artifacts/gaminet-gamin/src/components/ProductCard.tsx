@@ -3,6 +3,7 @@ import { useLang } from "@/contexts/LangContext";
 import { Link } from "wouter";
 import { ShoppingBag } from "lucide-react";
 import { GarmentMockup } from "@/components/GarmentMockup";
+import { catalogImageSizes, responsiveImage } from "../../../gaminet-gamin-vote/app/components/responsive-images";
 import {
   getColorOptions,
   getDefaultGarment,
@@ -49,7 +50,7 @@ export function ProductCard({ produit, priority = false }: ProductCardProps) {
           ) : (
             <>
               <img
-                src={produit.image}
+                {...responsiveImage(produit.image, catalogImageSizes, 960)}
                 alt={translateField(produit.nom)}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 width="1100"

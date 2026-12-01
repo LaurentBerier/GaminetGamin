@@ -16,6 +16,7 @@ import {
   Users,
 } from 'lucide-react';
 import catalog from '../../../gaminet-gamin-vote/content/catalog.json';
+import { responsiveImage } from '../../../gaminet-gamin-vote/app/components/responsive-images';
 
 import { PreferenceResults } from '../../../gaminet-gamin-vote/app/components/catalog/PreferenceResults';
 import { PriceSurveyResults } from '../../../gaminet-gamin-vote/app/components/catalog/PriceSurveyResults';
@@ -491,7 +492,7 @@ export default function AdminDashboardPage() {
               return (
                 <article key={item.id} className="grid grid-cols-[42px_1fr_72px] items-center border-b border-black/6 px-4 py-3 last:border-0 sm:grid-cols-[50px_74px_1fr_110px_90px] sm:px-6">
                   <span className="text-lg font-black text-black/25">{index + 1}</span>
-                  <img src={item.image} alt="" loading="lazy" className="hidden h-14 w-14 rounded-xl bg-stone-100 object-cover sm:block" />
+                  <img {...responsiveImage(item.image, '56px', 160)} alt="" loading="lazy" decoding="async" className="hidden h-14 w-14 rounded-xl bg-stone-100 object-cover sm:block" />
                   <div className="min-w-0 pr-4">
                     <h3 className="truncate text-sm font-black sm:text-base">{item.title}</h3>
                     <p className="mt-1 truncate text-[11px] font-semibold text-black/40">{item.garment.label.fr} · {item.color.label.fr}</p>

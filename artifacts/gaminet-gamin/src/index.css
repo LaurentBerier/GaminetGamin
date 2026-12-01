@@ -1,4 +1,4 @@
-@import "tailwindcss";
+@import "tailwindcss" source(".");
 
 html {
   scroll-padding-top: calc(var(--site-masthead-height, 8rem) + 1rem);

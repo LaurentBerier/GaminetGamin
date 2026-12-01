@@ -1,21 +1,18 @@
 import { Switch, Route, Router as WouterRouter, useLocation } from "wouter";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { TooltipProvider } from "@/components/ui/tooltip";
 import { LangProvider } from "@/contexts/LangContext";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { lazy, Suspense, useEffect } from "react";
-import HomePage from "@/pages/HomePage";
-import BoutiquePage from "@/pages/BoutiquePage";
-import ProduitPage from "@/pages/ProduitPage";
-import AproposPage from "@/pages/AproposPage";
-import ArtistesPage from "@/pages/ArtistesPage";
-import ContactPage from "@/pages/ContactPage";
-import { CollectionPreview as CollectionVotingPage } from "@/pages/CollectionVotingPage";
-import NotFound from "@/pages/not-found";
 
-const queryClient = new QueryClient();
 const AdminDashboardPage = lazy(() => import("@/pages/AdminDashboardPage"));
+const HomePage = lazy(() => import("@/pages/HomePage"));
+const BoutiquePage = lazy(() => import("@/pages/BoutiquePage"));
+const ProduitPage = lazy(() => import("@/pages/ProduitPage"));
+const AproposPage = lazy(() => import("@/pages/AproposPage"));
+const ArtistesPage = lazy(() => import("@/pages/ArtistesPage"));
+const ContactPage = lazy(() => import("@/pages/ContactPage"));
+const NotFound = lazy(() => import("@/pages/not-found"));
+const CollectionVotingPage = lazy(() => import("@/pages/CollectionVotingPage").then((module) => ({ default: module.CollectionPreview })));
 
 function RedirectToFr() {
   const [, setLocation] = useLocation();
@@ -30,14 +27,14 @@ function AppLayout() {
   const isVotingStorefront = ["/fr/boutique", "/en/shop", "/es/tienda"].includes(location.replace(/\/$/, ""));
 
   const isAdmin = location === "/admin" || location === "/admin/";
+  const loadingLabel = location.startsWith('/en') ? 'Loading…' : location.startsWith('/es') ? 'Cargando…' : 'Chargement…';
 
   return (
     <div className="min-h-screen flex flex-col bg-stone-50">
       <Header />
       <div className="flex-1">
-        {isAdmin ? <Suspense fallback={<main className="grid min-h-[70vh] place-items-center">Ouverture de l’administration…</main>}>
-          <AdminDashboardPage />
-        </Suspense> : isVotingStorefront ? <CollectionVotingPage key={location} /> : <Switch>
+        <Suspense fallback={<main role="status" className="grid min-h-[70vh] place-items-center text-stone-500">{loadingLabel}</main>}>
+          {isAdmin ? <AdminDashboardPage /> : isVotingStorefront ? <CollectionVotingPage key={location} /> : <Switch>
           <Route path="/" component={RedirectToFr} />
           <Route path="/fr" component={HomePage} />
           <Route path="/fr/boutique" component={BoutiquePage} />
@@ -58,7 +55,8 @@ function AppLayout() {
           <Route path="/es/pequenos-monstruos" component={ArtistesPage} />
           <Route path="/es/contacto" component={ContactPage} />
           <Route component={NotFound} />
-        </Switch>}
+          </Switch>}
+        </Suspense>
       </div>
       {!isAdmin && <Footer />}
     </div>
@@ -67,15 +65,11 @@ function AppLayout() {
 
 function App() {
   return (
-    <QueryClientProvider client={queryClient}>
-      <TooltipProvider>
-        <LangProvider>
-          <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
-            <AppLayout />
-          </WouterRouter>
-        </LangProvider>
-      </TooltipProvider>
-    </QueryClientProvider>
+    <LangProvider>
+      <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
+        <AppLayout />
+      </WouterRouter>
+    </LangProvider>
   );
 }
 

@@ -91,6 +91,24 @@ The saved `collections/zzzzzz-petits-motifs-dec-2026.json` extension is reapplie
 by future catalog syncs. Generation uses the built-in image tool; this script
 only exports already reviewed assets and retains the full PNG originals.
 
+## Responsive image delivery
+
+After adding or replacing website images, run `python3 scripts/optimize_site_images.py`
+from the repository root (requires Pillow). It creates WebP sizes from 160 to
+1280 pixels in both apps' `public/media/v1/` folders and generates
+`content/image-manifest.json`. Approved source files stay intact; product zoom
+loads the original only when opened. Transparency and image composition are
+preserved. Logos use lossless WebP.
+
+`responsiveImage()` supplies `srcset`, display sizes and intrinsic dimensions for
+catalog cards, product pages, portraits, logos and decorative drawings. URLs
+include a source content hash and use immutable caching. If encoding settings
+change, increment the media directory version in the generator and helper.
+Commit the manifest and generated files together. The main build verifies the
+source hashes and both public copies, catching stale or missing images before
+deployment. Page components load on demand so other routes are not downloaded
+on the first visit.
+
 ## Preference results
 
 Each saved product choice identifies an illustration (`designId`), colour

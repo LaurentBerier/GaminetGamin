@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import type { MouseEvent } from "react";
+import { responsiveImage } from './responsive-images';
 
 type Lang = "fr" | "en" | "es";
 const routes = {
@@ -120,14 +121,13 @@ export function SiteHeader({
             data-testid="logo-link"
           >
             <img
-              src="/brand/gaminet-gamin-couleur-v1-320.png"
-              srcSet="/brand/gaminet-gamin-couleur-v1-320.png 320w, /brand/gaminet-gamin-couleur-v1-640.png 640w"
-              sizes="(min-width: 640px) 144px, 128px"
+              {...responsiveImage('/brand/gaminet-gamin-couleur-v1-640.png', '(min-width: 640px) 144px, 128px', 640)}
               width={1430}
               height={1100}
               alt=""
               className="block h-auto w-32 sm:w-36"
               fetchPriority="high"
+              decoding="async"
             />
           </a>
           <nav

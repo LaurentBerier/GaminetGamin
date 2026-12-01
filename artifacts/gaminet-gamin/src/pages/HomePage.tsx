@@ -1,4 +1,5 @@
 import { ArtworkAccent } from "../../../gaminet-gamin-vote/app/components/ArtworkAccent";
+import { responsiveImage } from "../../../gaminet-gamin-vote/app/components/responsive-images";
 import { Link } from "wouter";
 import { ArrowRight, Heart, Sparkles } from "lucide-react";
 import { useState } from "react";
@@ -200,10 +201,11 @@ export default function HomePage() {
                 >
                   <div className="relative aspect-[4/5] overflow-hidden rounded-[1.55rem]" style={{ backgroundColor: `${item.color.hex}24` }}>
                     <img
-                      src={item.image}
+                      {...responsiveImage(item.image, '(min-width: 1280px) 300px, (min-width: 1024px) 26vw, (min-width: 672px) 312px, calc((100vw - 64px) / 2)', 960)}
                       alt={`${item.title} — ${garmentLabel(item, lang)}`}
                       className="h-full w-full object-contain p-2 transition duration-500 group-hover:scale-[1.035]"
                       loading={index < 2 ? "eager" : "lazy"}
+                      fetchPriority={index === 0 ? "high" : "auto"}
                       decoding="async"
                     />
                     <span className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-white text-[#ef5d82] shadow-md">
@@ -244,7 +246,7 @@ export default function HomePage() {
             >
               <div className="relative aspect-square overflow-hidden" style={{ backgroundColor: `${item.color.hex}1f` }}>
                 <img
-                  src={item.image}
+                  {...responsiveImage(item.image, '(min-width: 1280px) 384px, (min-width: 768px) calc((100vw - 96px) / 3), calc((100vw - 56px) / 2)', 960)}
                   alt={`${item.title} — ${garmentLabel(item, lang)}`}
                   className="h-full w-full object-contain p-3 transition duration-500 group-hover:scale-105"
                   loading="lazy"

@@ -1,4 +1,5 @@
 import type { GarmentId } from "@/types/product";
+import { responsiveImage } from "../../../gaminet-gamin-vote/app/components/responsive-images";
 
 interface GarmentMockupProps {
   alt: string;
@@ -30,7 +31,7 @@ export function GarmentMockup({
         {garment === "hoodie" && <span className="garment-mockup__pocket" />}
       </div>
       <img
-        src={designImage}
+        {...responsiveImage(designImage, '(min-width: 1024px) 200px, 40vw', 640)}
         alt={alt}
         className="garment-mockup__art"
         width="734"
