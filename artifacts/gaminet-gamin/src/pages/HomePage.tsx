@@ -127,7 +127,18 @@ function colorLabel(item: CatalogItem, lang: Lang) {
 export default function HomePage() {
   const { lang, t } = useLang();
   const pageCopy = copy[lang];
-  const [featuredItems] = useState(() => shuffled(groupProducts(newItems.length ? newItems : activeItems).map((product) => product.variants[0])).slice(0, 6));
+  const [{ heroItems, collectionItems }] = useState(() => {
+    const seenDesigns = new Set<string>();
+    const selection = shuffled(groupProducts(newItems.length ? newItems : activeItems))
+      .filter((product) => {
+        // A different colour or garment still repeats the same illustration.
+        if (seenDesigns.has(product.designId)) return false;
+        seenDesigns.add(product.designId);
+        return true;
+      })
+      .map((product) => product.variants[0]);
+    return { heroItems: selection.slice(0, 4), collectionItems: selection.slice(4, 10) };
+  });
 
   const shopRoute = lang === "fr" ? "/fr/boutique" : lang === "en" ? "/en/shop" : "/es/tienda";
   const programRoute = lang === "fr" ? "/fr/artistes" : lang === "en" ? "/en/little-monsters" : "/es/pequenos-monstruos";
@@ -191,7 +202,7 @@ export default function HomePage() {
               {pageCopy.vote} ♥
             </div>
             <div className="grid grid-cols-2 gap-3 sm:gap-4">
-              {featuredItems.slice(0, 4).map((item, index) => (
+              {heroItems.map((item, index) => (
                 <Link
                   key={item.id}
                   href={`${shopRoute}?collection=nouveautes-v3&product=${encodeURIComponent(productId(item))}&color=${encodeURIComponent(item.color.id)}`}
@@ -237,7 +248,7 @@ export default function HomePage() {
         </div>
 
         <div className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-3 lg:gap-6">
-          {featuredItems.map((item, index) => (
+          {collectionItems.map((item, index) => (
             <Link
               key={item.id}
               href={`${shopRoute}?collection=nouveautes-v3&product=${encodeURIComponent(productId(item))}&color=${encodeURIComponent(item.color.id)}`}
