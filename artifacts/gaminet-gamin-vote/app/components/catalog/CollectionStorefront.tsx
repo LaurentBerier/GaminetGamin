@@ -2,8 +2,8 @@
 
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { MouseEvent } from 'react';
-import { categoryOrder, garmentCategory, garmentNames, groupProducts, productId, productUrl, relatedProducts } from './grouping';
-import type { CatalogItem, ProductGroup } from './grouping';
+import { categoryOrder, garmentCategory, garmentNames, groupProducts, productId, productsForArtist, productUrl, relatedProducts } from './grouping';
+import type { CatalogArtist, CatalogItem, ProductGroup } from './grouping';
 import { ProductImage } from './ProductImage';
 import { catalogImageSizes, responsiveImage } from '../responsive-images';
 import { SiteHeader } from '../SiteHeader';
@@ -21,8 +21,14 @@ type Catalog = {
 };
 type Route = { product: string; color: string; legacyItem: string };
 const emptyRoute: Route = { product: '', color: '', legacyItem: '' };
+const noArtists: readonly CatalogArtist[] = [];
+const artistCopy = {
+  fr: { title: 'Toutes les créations de', label: 'Artiste', all: 'Tous les artistes', unknown: 'Artiste introuvable', clear: 'Voir toute la collection', intro: 'Retrouvez tous ses chandails, accessoires et autocollants, puis choisissez vos modèles et vos couleurs préférés.' },
+  en: { title: 'All creations by', label: 'Artist', all: 'All artists', unknown: 'Artist not found', clear: 'View the full collection', intro: 'Explore all their shirts, accessories and stickers, then choose your favorite designs and colors.' },
+  es: { title: 'Todas las creaciones de', label: 'Artista', all: 'Todos los artistas', unknown: 'Artista no encontrado', clear: 'Ver toda la colección', intro: 'Descubre todas sus camisetas, accesorios y pegatinas, y elige tus diseños y colores favoritos.' },
+};
 
-export function CollectionStorefront({ catalog, standalone = false }: { catalog: Catalog; standalone?: boolean }) {
+export function CollectionStorefront({ catalog, standalone = false, artists = noArtists, lang = 'fr' }: { catalog: Catalog; standalone?: boolean; artists?: readonly CatalogArtist[]; lang?: 'fr' | 'en' | 'es' }) {
   const products = useMemo(() => groupProducts(catalog.items), [catalog.items]);
   const itemById = useMemo(() => new Map(catalog.items.filter((item) => item.active).map((item) => [item.id, item])), [catalog.items]);
   const [route, setRoute] = useState<Route>(emptyRoute);
@@ -31,6 +37,13 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
   const [shade, setShade] = useState('all');
   const [theme, setTheme] = useState('all');
   const [query, setQuery] = useState('');
+  const [artistId, setArtistId] = useState('');
+  const artist = artists.find((entry) => entry.id === artistId);
+  const artistProducts = useMemo(() => productsForArtist(products, artists, artistId), [products, artists, artistId]);
+  const artistText = artistCopy[lang];
+  const artistTitle = artist
+    ? (lang === 'fr' && /^[aeiouyhàâéèêëîïôùûüœ]/i.test(artist.nom) ? 'Toutes les créations d’' + artist.nom : artistText.title + ' ' + artist.nom)
+    : artistText.unknown;
   const [selected, setSelected] = useState<string[]>([]);
   const [ready, setReady] = useState(false);
   const [saveState, setSaveState] = useState<'idle' | 'saving' | 'saved' | 'error'>('idle');
@@ -50,6 +63,7 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
   const pendingScroll = useRef<number | null>(0);
   const previousProduct = useRef('');
   const previousCategory = useRef('all');
+  const previousArtist = useRef('');
   const productHeading = useRef<HTMLHeadingElement>(null);
   const [shopPath, setShopPath] = useState(standalone ? '/' : '/fr/boutique');
 
@@ -57,7 +71,8 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
     const params = new URLSearchParams(window.location.search);
     const nextProduct = params.get('product') || params.get('item') || '';
     const nextCategory = garmentCategory(params.get('type') ?? 'all');
-    if (nextCategory !== previousCategory.current && pendingScroll.current === null) {
+    const nextArtist = params.get('artist') ?? '';
+    if ((nextCategory !== previousCategory.current || nextArtist !== previousArtist.current) && pendingScroll.current === null) {
       pendingScroll.current = 0;
     }
     if (nextProduct !== previousProduct.current && pendingScroll.current === null) {
@@ -65,6 +80,8 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
     }
     previousProduct.current = nextProduct;
     previousCategory.current = nextCategory;
+    previousArtist.current = nextArtist;
+    setArtistId(nextArtist);
     setRoute({ product: params.get('product') ?? '', color: params.get('color') ?? '', legacyItem: params.get('item') ?? '' });
     setCategory(garmentCategory(params.get('type') ?? 'all'));
     setCollection(params.get('collection') ?? 'all');
@@ -151,20 +168,20 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
 
   const legacyItem = itemById.get(route.legacyItem);
   const currentProductId = route.product || (legacyItem ? productId(legacyItem) : '');
-  const product = products.find((entry) => entry.id === currentProductId);
+  const product = artistProducts.find((entry) => entry.id === currentProductId);
   const variant = product?.variants.find((entry) => entry.color.id === route.color)
     ?? product?.variants.find((entry) => entry.id === route.legacyItem)
     ?? product?.variants[0];
-  const recommendations = useMemo(() => product ? relatedProducts(product, products) : null, [product, products]);
-  const categoryIds = categoryOrder.filter((id) => products.some((entry) => garmentCategory(entry.garmentId) === id));
+  const recommendations = useMemo(() => product ? relatedProducts(product, artistProducts) : null, [product, artistProducts]);
+  const categoryIds = categoryOrder.filter((id) => artistProducts.some((entry) => garmentCategory(entry.garmentId) === id));
   const colors = useMemo(() => {
-    const byId = new Map(catalog.items.filter((item) => item.active).map((item) => [item.color.id, item.color]));
+    const byId = new Map(artistProducts.flatMap((entry) => entry.variants.map((item) => [item.color.id, item.color] as const)));
     return [...byId.values()].sort((a, b) => a.label.fr.localeCompare(b.label.fr, 'fr'));
-  }, [catalog.items]);
+  }, [artistProducts]);
   const filtered = useMemo(() => {
     const text = query.trim().toLocaleLowerCase('fr');
     const chestCollection = collection === 'cote-coeur';
-    return products.flatMap((entry) => {
+    return artistProducts.flatMap((entry) => {
       if (category !== 'all' && garmentCategory(entry.garmentId) !== category) return [];
       const variants = entry.variants.filter((item) =>
         (shade === 'all' || item.color.id === shade)
@@ -173,23 +190,23 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
         && (!text || [item.title, item.previousTitle, item.garment.label.fr, item.color.label.fr].join(' ').toLocaleLowerCase('fr').includes(text)));
       return variants.length ? [{ ...entry, variants }] : [];
     });
-  }, [products, category, collection, shade, theme, query]);
-  const designCount = new Set(products.map((entry) => entry.designId)).size;
+  }, [artistProducts, category, collection, shade, theme, query]);
+  const designCount = new Set(artistProducts.map((entry) => entry.designId)).size;
   const status = !ready ? 'Chargement des favoris…' : saveState === 'saving' ? 'Enregistrement…' : saveState === 'saved' ? 'Chaque favori est enregistré et compté, même si vous vous arrêtez ici.' : saveState === 'error' ? 'Connexion interrompue — réessayez votre vote' : 'Vos coups de cœur comptent.';
   const maxSelections = catalog.campaign.maxSelections;
   const mainOrigin = standalone ? 'https://gaminetgamin.com' : '';
 
   useEffect(() => {
     const previousTitle = document.title;
-    document.title = product ? product.title + ' · ' + product.variants[0].garment.label.fr + ' | Gaminet Gamin' : (category === 'sticker' ? 'Autocollants' : 'La collection') + ' | Gaminet Gamin';
+    document.title = product ? product.title + ' · ' + product.variants[0].garment.label.fr + ' | Gaminet Gamin' : (artistId ? artistTitle : category === 'sticker' ? 'Autocollants' : 'La collection') + ' | Gaminet Gamin';
     if (product) productHeading.current?.focus({ preventScroll: true });
     return () => { document.title = previousTitle; };
-  }, [product, category]);
+  }, [product, category, artistId, artistTitle]);
 
   function browseUrl() {
     const url = new URL(window.location.href);
     for (const key of ['product', 'color', 'item']) url.searchParams.delete(key);
-    for (const [key, value] of [['type', category], ['collection', collection], ['couleur', shade], ['theme', theme], ['q', query]]) {
+    for (const [key, value] of [['artist', artistId], ['type', category], ['collection', collection], ['couleur', shade], ['theme', theme], ['q', query]]) {
       if (value && value !== 'all') url.searchParams.set(key, value);
       else url.searchParams.delete(key);
     }
@@ -231,17 +248,22 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
   function showCollection(reset = false) {
     const url = browseUrl();
     if (reset) {
-      for (const key of ['type', 'collection', 'couleur', 'theme', 'q']) url.searchParams.delete(key);
-      setCategory('all'); setCollection('all'); setShade('all'); setTheme('all'); setQuery('');
+      for (const key of ['artist', 'type', 'collection', 'couleur', 'theme', 'q']) url.searchParams.delete(key);
+      setArtistId(''); setCategory('all'); setCollection('all'); setShade('all'); setTheme('all'); setQuery('');
     }
     pendingScroll.current = reset ? 0 : browsePosition.current;
     window.history.pushState({}, '', url);
     setRoute(emptyRoute);
   }
-  function updateFilter(key: 'type' | 'collection' | 'couleur' | 'theme' | 'q', value: string) {
+  function updateFilter(key: 'artist' | 'type' | 'collection' | 'couleur' | 'theme' | 'q', value: string) {
     const url = new URL(window.location.href);
+    if (key === 'artist') {
+      for (const filter of ['type', 'collection', 'couleur', 'theme', 'q']) url.searchParams.delete(filter);
+      setCategory('all'); setCollection('all'); setShade('all'); setTheme('all'); setQuery('');
+    }
     if (value && value !== 'all') url.searchParams.set(key, value); else url.searchParams.delete(key);
     window.history.replaceState({}, '', url);
+    if (key === 'artist') setArtistId(value === 'all' ? '' : value);
     if (key === 'type') setCategory(garmentCategory(value));
     if (key === 'collection') setCollection(value);
     if (key === 'couleur') setShade(value);
@@ -300,16 +322,16 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
     const colorCount = entry.garmentId === 'sticker' ? 'Bordure blanche' : entry.variants.length + (entry.variants.length === 1 ? ' couleur' : ' couleurs');
     const likes = entry.variants.filter((item) => selected.includes(item.id)).length;
     return <article key={entry.id} className="group overflow-hidden rounded-3xl border border-stone-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg" data-product-id={entry.id}>
-      <a href={productUrl(shopPath, entry)} onClick={(event) => productClick(event, entry)} className="relative block overflow-hidden" aria-label={entry.title + ' — ' + image.garment.label.fr + ', ' + colorCount}>
+      <a href={productUrl(shopPath, entry, image, artistId)} onClick={(event) => productClick(event, entry)} className="relative block overflow-hidden" aria-label={entry.title + ' — ' + image.garment.label.fr + ', ' + colorCount}>
         <img {...responsiveImage(image.image, catalogImageSizes, 960)} alt={entry.title + ' — ' + image.garment.label.fr + ' ' + image.color.label.fr} loading="lazy" decoding="async" className="aspect-square w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
         {likes > 0 && <span className="absolute right-3 top-3 rounded-full bg-[#ff718a] px-3 py-2 text-sm font-bold">♥ {likes}</span>}
       </a>
       <div className="p-4 sm:p-5">
         <p className="text-sm font-semibold text-stone-500">{image.garment.label.fr}</p>
-        <h3 className="mt-1 text-lg font-black leading-tight"><a href={productUrl(shopPath, entry)} onClick={(event) => productClick(event, entry)}>{entry.title}</a></h3>
+        <h3 className="mt-1 text-lg font-black leading-tight"><a href={productUrl(shopPath, entry, image, artistId)} onClick={(event) => productClick(event, entry)}>{entry.title}</a></h3>
         <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-1.5" aria-label={colorCount}>
-            {entry.variants.map((item) => <a key={item.id} href={productUrl(shopPath, entry, item)} onClick={(event) => productClick(event, entry, item)} aria-label={entry.title + ' en ' + item.color.label.fr} title={item.color.label.fr} className="grid h-8 w-8 place-items-center rounded-full border border-stone-200 hover:border-stone-800"><span className="h-5 w-5 rounded-full border border-black/10" style={{ backgroundColor: item.color.hex }} /></a>)}
+            {entry.variants.map((item) => <a key={item.id} href={productUrl(shopPath, entry, item, artistId)} onClick={(event) => productClick(event, entry, item)} aria-label={entry.title + ' en ' + item.color.label.fr} title={item.color.label.fr} className="grid h-8 w-8 place-items-center rounded-full border border-stone-200 hover:border-stone-800"><span className="h-5 w-5 rounded-full border border-black/10" style={{ backgroundColor: item.color.hex }} /></a>)}
           </div>
         </div>
         <p className="mt-3 text-sm font-semibold text-stone-500">{colorCount} · Choisir mon modèle</p>
@@ -337,7 +359,7 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
     {product && variant ? <>
       <section className="mx-auto max-w-7xl px-4 pb-14 pt-6 sm:px-6 sm:pt-10">
         <nav className="mb-7 flex flex-wrap items-center gap-3 text-sm font-semibold text-stone-500" aria-label="Fil d’Ariane">
-          <button type="button" onClick={() => showCollection()} className="underline underline-offset-4">Retour à la collection</button>
+          <button type="button" onClick={() => showCollection()} className="underline underline-offset-4">{artistId ? artistTitle : 'Retour à la collection'}</button>
           <span aria-hidden="true">/</span>
           <a href={garmentCategoryHref(product.garmentId)} onClick={openGarmentCategory} className="underline underline-offset-4 hover:text-stone-800">{garmentNames[garmentCategory(product.garmentId)] ?? variant.garment.label.fr}</a>
           <span aria-hidden="true">/</span>
@@ -389,8 +411,8 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
     </> : currentProductId ? <section className="mx-auto max-w-3xl px-6 py-24 text-center"><h1 className="text-3xl font-black">Ce modèle n’est plus dans la collection.</h1><button type="button" onClick={() => showCollection(true)} className="mt-6 rounded-full bg-[#201c19] px-6 py-3 font-bold text-white">Voir la collection</button></section> : <>
       <section className="mx-auto max-w-7xl px-4 pb-8 pt-10 sm:px-6 sm:pt-16">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
-          <div><p className="text-sm font-bold uppercase tracking-[0.18em] text-[#96682f]">Des petits dessins. Beaucoup de caractère.</p><h1 className="mt-3 text-4xl font-black tracking-tight sm:text-6xl">{category === 'sticker' ? 'Des petits dessins à coller partout.' : 'À chacun son coup de cœur.'}</h1><p className="mt-5 max-w-2xl text-lg leading-relaxed text-stone-600">Choisissez un chandail, un accessoire ou un autocollant, trouvez votre dessin, puis explorez ses couleurs. Chaque cœur compte, sans minimum de choix. Répondez aux questions sur le prix seulement si vous le souhaitez.</p></div>
-          <div className="flex shrink-0 items-center gap-4 text-sm text-stone-500 lg:max-w-xs lg:flex-col lg:items-start"><ArtworkAccent name="chat" eager className="w-24 -rotate-6 lg:w-32" /><div><p><strong className="text-2xl text-[#201c19]">{products.length}</strong> modèles · {designCount} dessins</p><p className="mt-2" role="status" aria-live="polite">{status}</p></div></div>
+          <div><p className="text-sm font-bold uppercase tracking-[0.18em] text-[#96682f]">Des petits dessins. Beaucoup de caractère.</p><h1 className="mt-3 text-4xl font-black tracking-tight sm:text-6xl">{artistId ? artistTitle : category === 'sticker' ? 'Des petits dessins à coller partout.' : 'À chacun son coup de cœur.'}</h1><p className="mt-5 max-w-2xl text-lg leading-relaxed text-stone-600">{artistId ? artistText.intro : 'Choisissez un chandail, un accessoire ou un autocollant, trouvez votre dessin, puis explorez ses couleurs. Chaque cœur compte, sans minimum de choix. Répondez aux questions sur le prix seulement si vous le souhaitez.'}</p>{artistId && <button type="button" onClick={() => showCollection(true)} className="mt-4 min-h-11 font-bold underline underline-offset-4">{artistText.clear}</button>}</div>
+          <div className="flex shrink-0 items-center gap-4 text-sm text-stone-500 lg:max-w-xs lg:flex-col lg:items-start"><ArtworkAccent name="chat" eager className="w-24 -rotate-6 lg:w-32" /><div><p><strong className="text-2xl text-[#201c19]">{artistProducts.length}</strong> modèles · {designCount} dessins</p><p className="mt-2" role="status" aria-live="polite">{status}</p></div></div>
         </div>
       </section>
       <section className="mx-auto max-w-7xl px-4 pb-20 sm:px-6" aria-label="Catalogue par type de produit">
@@ -398,13 +420,14 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
           <div className="flex gap-2 overflow-x-auto pb-3" aria-label="Types de produits">
             {['all', ...categoryIds].map((id) => <button key={id} type="button" onClick={() => updateFilter('type', id)} aria-pressed={category === id} className={'shrink-0 rounded-full px-4 py-3 text-sm font-bold ' + (category === id ? 'bg-[#201c19] text-white' : 'bg-stone-100 text-stone-600 hover:bg-stone-200')}>{id === 'all' ? 'Tout' : garmentNames[id]}</button>)}
           </div>
-          <div className="grid gap-3 border-t border-stone-100 pt-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className={'grid gap-3 border-t border-stone-100 pt-4 sm:grid-cols-2 ' + (artists.length ? 'lg:grid-cols-5' : 'lg:grid-cols-4')}>
+            {artists.length > 0 && <label className="block text-sm font-semibold text-stone-500">{artistText.label}<select value={artistId} onChange={(event) => updateFilter('artist', event.target.value)} className="mt-1 w-full rounded-xl border border-stone-200 bg-[#faf9f6] px-3 py-3 text-base text-[#201c19]"><option value="">{artistText.all}</option>{artistId && !artist && <option value={artistId}>{artistText.unknown}</option>}{artists.filter((entry) => entry.designIds?.length).map((entry) => <option key={entry.id} value={entry.id}>{entry.nom}</option>)}</select></label>}
             <label className="block text-sm font-semibold text-stone-500">Rechercher<input type="search" value={query} onChange={(event) => updateFilter('q', event.target.value)} placeholder="Un dessin, une couleur…" className="mt-1 w-full rounded-xl border border-stone-200 bg-[#faf9f6] px-3 py-3 text-base text-[#201c19]" /></label>
             <label className="block text-sm font-semibold text-stone-500">Collection<select value={collection} onChange={(event) => updateFilter('collection', event.target.value)} className="mt-1 w-full rounded-xl border border-stone-200 bg-[#faf9f6] px-3 py-3 text-base text-[#201c19]"><option value="all">Toutes les collections</option><option value="cote-coeur">Petits motifs côté cœur</option>{catalog.specialCollections?.map((entry) => <option key={entry.id} value={entry.id}>{entry.label.fr}</option>)}</select></label>
             <label className="block text-sm font-semibold text-stone-500">Couleur<select value={shade} onChange={(event) => updateFilter('couleur', event.target.value)} className="mt-1 w-full rounded-xl border border-stone-200 bg-[#faf9f6] px-3 py-3 text-base text-[#201c19]"><option value="all">Toutes les couleurs</option>{colors.map((color) => <option key={color.id} value={color.id}>{color.label.fr}</option>)}</select></label>
             <label className="block text-sm font-semibold text-stone-500">Univers<select value={theme} onChange={(event) => updateFilter('theme', event.target.value)} className="mt-1 w-full rounded-xl border border-stone-200 bg-[#faf9f6] px-3 py-3 text-base text-[#201c19]"><option value="all">Tous les univers</option>{catalog.themes?.map((entry) => <option key={entry.id} value={entry.id}>{entry.label.fr}</option>)}</select></label>
           </div>
-          <div className="mt-4 flex items-center justify-between text-sm text-stone-500"><span>{filtered.length} modèles</span><button type="button" onClick={() => { updateFilter('type', 'all'); updateFilter('collection', 'all'); updateFilter('couleur', 'all'); updateFilter('theme', 'all'); updateFilter('q', ''); }} className="font-bold underline underline-offset-4">Tout réinitialiser</button></div>
+          <div className="mt-4 flex items-center justify-between text-sm text-stone-500"><span>{filtered.length} modèles</span><button type="button" onClick={() => showCollection(true)} className="font-bold underline underline-offset-4">Tout réinitialiser</button></div>
         </div>
         <div className="space-y-14">
           {categoryIds.map((id) => {

@@ -22,6 +22,19 @@ export type ProductGroup = {
   variants: CatalogItem[];
 };
 
+export type CatalogArtist = { id: string; nom: string; designIds?: readonly string[] };
+
+/** Browsing only: keep the full catalog available to ballot loading and saving. */
+export function productsForArtist(products: readonly ProductGroup[], artists: readonly CatalogArtist[], artistId: string) {
+  if (!artistId) return [...products];
+  const drawings = new Set(artists.find((artist) => artist.id === artistId)?.designIds ?? []);
+  return products.filter((product) => drawings.has(product.designId));
+}
+
+export function artistCollectionUrl(base: string, artistId: string) {
+  return `${base}?artist=${encodeURIComponent(artistId)}`;
+}
+
 export const garmentOrder = ['tshirt', 'longsleeve', 'crewneck', 'hoodie', 'cap', 'bucket-hat', 'beanie', 'tote', 'mug', 'sticker'];
 export const garmentNames: Record<string, string> = {
   tshirt: 'T-shirts', longsleeve: 'Manches longues', crewneck: 'Crewnecks',
@@ -79,6 +92,6 @@ export function relatedProducts(product: ProductGroup, products: readonly Produc
   return { otherGarments, similar };
 }
 
-export function productUrl(base: string, product: ProductGroup, variant = product.variants[0]) {
-  return `${base}?product=${encodeURIComponent(product.id)}&color=${encodeURIComponent(variant.color.id)}`;
+export function productUrl(base: string, product: ProductGroup, variant = product.variants[0], artistId = '') {
+  return `${base}?product=${encodeURIComponent(product.id)}&color=${encodeURIComponent(variant.color.id)}${artistId ? '&artist=' + encodeURIComponent(artistId) : ''}`;
 }

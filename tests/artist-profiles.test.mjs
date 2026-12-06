@@ -2,11 +2,46 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { buildArtistEntries, getArtistPreviews } from '../artifacts/gaminet-gamin/src/lib/artists.ts';
-import { productUrl } from '../artifacts/gaminet-gamin-vote/app/components/catalog/grouping.ts';
+import { artistCollectionUrl, groupProducts, productsForArtist, productUrl } from '../artifacts/gaminet-gamin-vote/app/components/catalog/grouping.ts';
 
 const catalog = JSON.parse(readFileSync(new URL('../artifacts/gaminet-gamin-vote/content/catalog.json', import.meta.url)));
 const base = catalog.items.find((item) => item.active);
 const bio = { fr: 'Description confirmée', en: 'Confirmed description', es: 'Descripción confirmada' };
+
+test('artist browsing includes every attributed variant across product categories without modifying the catalog', () => {
+  const profiles = JSON.parse(readFileSync(new URL('../artifacts/gaminet-gamin/src/data/artistes.json', import.meta.url)));
+  const groups = groupProducts(catalog.items);
+  const original = JSON.stringify(groups);
+  for (const artist of profiles) {
+    const visible = productsForArtist(groups, profiles, artist.id);
+    const expected = catalog.items.filter((item) => item.active && artist.designIds.includes(item.designId));
+    assert.deepEqual(new Set(visible.flatMap((product) => product.variants.map((item) => item.id))), new Set(expected.map((item) => item.id)));
+    assert.equal(new Set(visible.map((product) => product.designId)).size, artist.designIds.length);
+  }
+  const adele = productsForArtist(groups, profiles, 'adele');
+  assert.equal(adele.filter((product) => product.garmentId === 'sticker').length, 4);
+  assert.ok(adele.some((product) => product.garmentId === 'tote'));
+  assert.ok(adele.some((product) => product.garmentId === 'mug'));
+  assert.equal(productsForArtist(groups, profiles, '').length, groups.length);
+  assert.deepEqual(productsForArtist(groups, profiles, 'unknown-artist'), []);
+  assert.equal(JSON.stringify(groups), original);
+});
+
+test('profile and product links retain the artist across languages and color variants', () => {
+  const product = groupProducts(catalog.items).find((entry) => entry.designId === 'V4_IMG_7310' && entry.garmentId === 'tshirt');
+  for (const route of ['/fr/boutique', '/en/shop', '/es/tienda']) {
+    const collection = new URL(artistCollectionUrl(route, 'adele'), 'https://example.test');
+    assert.equal(collection.pathname, route);
+    assert.equal(collection.searchParams.get('artist'), 'adele');
+    for (const variant of product.variants) {
+      const detail = new URL(productUrl(route, product, variant, 'adele'), 'https://example.test');
+      assert.equal(detail.searchParams.get('artist'), 'adele');
+      assert.equal(detail.searchParams.get('product'), product.id);
+      assert.equal(detail.searchParams.get('color'), variant.color.id);
+    }
+  }
+  assert.equal(new URL(productUrl('/fr/boutique', product), 'https://example.test').searchParams.has('artist'), false);
+});
 
 test('artist attribution requires an explicit drawing ID, not a name in the title', () => {
   const items = [

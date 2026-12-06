@@ -9,7 +9,7 @@ import type { Product } from "@/types/product";
 import { buildArtistEntries, getArtistPreviews } from "@/lib/artists";
 import { ArtworkAccent } from "../../../gaminet-gamin-vote/app/components/ArtworkAccent";
 import catalog from "../../../gaminet-gamin-vote/content/catalog.json";
-import { productUrl } from "../../../gaminet-gamin-vote/app/components/catalog/grouping";
+import { artistCollectionUrl, productUrl } from "../../../gaminet-gamin-vote/app/components/catalog/grouping";
 import { responsiveImage } from "../../../gaminet-gamin-vote/app/components/responsive-images";
 
 const artistes = buildArtistEntries(profilsArtistes, produits as Product[], catalog.items).map((artiste) => ({
@@ -202,7 +202,7 @@ export default function ArtistesPage() {
                       return (
                         <Link
                           key={product.id}
-                          href={productUrl(shopRoute, product)}
+                          href={productUrl(shopRoute, product, variant, artiste.id)}
                           title={title}
                           aria-label={title}
                           className="w-12 h-12 rounded-xl overflow-hidden border border-stone-100 hover:border-stone-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gg-green transition-colors"
@@ -218,6 +218,16 @@ export default function ArtistesPage() {
                   <p className="mt-3 text-xs text-stone-500" data-testid={`artiste-collection-count-${artiste.id}`}>
                     {artiste.designCount} {artiste.designCount === 1 ? t.artistes.dessin_collection : t.artistes.dessins_collection}
                   </p>
+                )}
+                {artiste.collection.length > 0 && (
+                  <Link
+                    href={artistCollectionUrl(shopRoute, artiste.id)}
+                    className="mt-5 inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-stone-900 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-gg-green focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gg-green"
+                    data-testid={`artiste-all-creations-${artiste.id}`}
+                  >
+                    {lang === "fr" ? "Voir toutes ses créations" : lang === "en" ? "View all their creations" : "Ver todas sus creaciones"}
+                    <ArrowRight size={16} aria-hidden="true" />
+                  </Link>
                 )}
               </div>
             </div>
