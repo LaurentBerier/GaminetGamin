@@ -2,6 +2,7 @@ import { Switch, Route, Router as WouterRouter, useLocation } from "wouter";
 import { LangProvider } from "@/contexts/LangContext";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { PageScrollReset } from "@/components/PageScrollReset";
 import { lazy, Suspense, useEffect } from "react";
 
 const AdminDashboardPage = lazy(() => import("@/pages/AdminDashboardPage"));
@@ -33,7 +34,7 @@ function AppLayout() {
     <div className="min-h-screen flex flex-col bg-stone-50">
       <Header />
       <div className="flex-1">
-        <Suspense fallback={<main role="status" className="grid min-h-[70vh] place-items-center text-stone-500">{loadingLabel}</main>}>
+        <Suspense fallback={<><PageScrollReset /><main role="status" className="grid min-h-[70vh] place-items-center text-stone-500">{loadingLabel}</main></>}>
           {isAdmin ? <AdminDashboardPage /> : isVotingStorefront ? <CollectionVotingPage key={location} /> : <Switch>
           <Route path="/" component={RedirectToFr} />
           <Route path="/fr" component={HomePage} />
@@ -56,6 +57,7 @@ function AppLayout() {
           <Route path="/es/contacto" component={ContactPage} />
           <Route component={NotFound} />
           </Switch>}
+          <PageScrollReset />
         </Suspense>
       </div>
       {!isAdmin && <Footer />}

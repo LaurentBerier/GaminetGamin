@@ -49,11 +49,11 @@
   },
   "apropos": {
     "titre": "¿Qué es Gaminet Gamin GG?",
-    "p1": "¿Tienes niños que dibujan bichos raros en papel y no sabes qué hacer con eso? Nosotros decidimos ponerlos en ropa.",
-    "p2": "Gaminet Gamin GG es una tienda quebequense que convierte dibujos de niños en prendas de calidad. Cada diseño viene de un niño con una idea rarísima y sin miedo a mostrarla.",
+    "p1": "¿Tienes niños que dibujan bichos en papel y no sabes qué hacer con eso? Les damos un lugar en camisetas, accesorios y pegatinas.",
+    "p2": "Gaminet Gamin GG es una tienda quebequense que celebra los dibujos de niños. Desde ropa hasta bolsas de tela, tazas y pegatinas, cada creación conserva el carácter del dibujo que la inspiró.",
     "p3": "Nos enorgullece hacer esto aquí mismo en Québec — Hecho en Québec, sin asterisco. Porque la imaginación de los niños merece algo mejor que el fondo de un cajón.",
     "mission": "Nuestra misión",
-    "mission_texte": "Transformar garabatos geniales en ropa que la gente de verdad quiera usar.",
+    "mission_texte": "Sacar los dibujos del cajón para vestirlos y llevarlos a todas partes.",
     "valeurs": "Lo que nos importa",
     "val1_titre": "100% Québec",
     "val1_texte": "Diseñado, producido y enviado desde Québec.",
@@ -64,7 +64,7 @@
   },
   "artistes": {
     "titre": "Los pequeños monstruos detrás de los diseños",
-    "sous_titre": "Estos niños no saben dibujar — y eso es exactamente por lo que los amamos.",
+    "sous_titre": "Los niños están llenos de imaginación y queremos compartir la belleza de sus creaciones con el mundo.",
     "age": "años",
     "dessin_collection": "dibujo en la colección",
     "dessins_collection": "dibujos en la colección"

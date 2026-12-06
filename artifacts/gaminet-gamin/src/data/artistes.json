@@ -28,5 +28,13 @@
     "photo": "/artistes/clovis.png",
     "photoCadrage": { "zoom": 1.65, "origine": "30% 32%" },
     "designIds": ["IMG_6166", "IMG_6164", "V3_Montru"]
+  },
+  {
+    "id": "adele",
+    "nom": "Adèle",
+    "age": 13,
+    "photo": "/artistes/adele-v1.png",
+    "photoCadrage": { "zoom": 1.3, "origine": "53% 35%" },
+    "designIds": []
   }
 ]

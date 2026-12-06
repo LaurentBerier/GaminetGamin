@@ -10,6 +10,18 @@
   },
   "sections": [
     {
+      "id": "nouveautes-v4",
+      "order": 4,
+      "label": {
+        "fr": "Nouveautés V4",
+        "en": "New in V4"
+      },
+      "description": {
+        "fr": "Sept nouveaux dessins sur des chandails, sacs en toile et tasses.",
+        "en": "Seven new drawings on shirts, tote bags, and mugs."
+      }
+    },
+    {
       "id": "nouveautes-v3",
       "order": 5,
       "label": {
@@ -19,6 +31,18 @@
       "description": {
         "fr": "20 nouveaux dessins, déclinés en chandails, casquettes, chapeau, sacs en toile et tasse.",
         "en": "20 new drawings on shirts, caps, a bucket hat, tote bags, and a mug."
+      }
+    },
+    {
+      "id": "autocollants",
+      "order": 6,
+      "label": {
+        "fr": "Autocollants (Stickers)",
+        "en": "Stickers"
+      },
+      "description": {
+        "fr": "Six personnages à coller partout, avec une bordure blanche découpée autour du dessin.",
+        "en": "Six characters to stick anywhere, with a white border cut around each drawing."
       }
     },
     {
@@ -167,6 +191,36 @@
       "description": {
         "fr": "Les derniers dessins des p’tits monstres, en couleurs et tout en caractère.",
         "en": "The latest little-monster drawings, full of color and personality."
+      }
+    },
+    {
+      "id": "nouveautes-v4",
+      "label": {
+        "fr": "Nouveautés V4",
+        "en": "New in V4"
+      },
+      "kind": {
+        "fr": "Nouvelle collection",
+        "en": "New collection"
+      },
+      "description": {
+        "fr": "Sept nouveaux dessins sur des chandails, sacs en toile et tasses.",
+        "en": "Seven new drawings on shirts, tote bags, and mugs."
+      }
+    },
+    {
+      "id": "autocollants",
+      "label": {
+        "fr": "Autocollants (Stickers)",
+        "en": "Stickers"
+      },
+      "kind": {
+        "fr": "Nouvelle collection",
+        "en": "New collection"
+      },
+      "description": {
+        "fr": "Six personnages à coller partout, avec une bordure blanche découpée autour du dessin.",
+        "en": "Six characters to stick anywhere, with a white border cut around each drawing."
       }
     }
   ],
@@ -15173,6 +15227,958 @@
       },
       "render": {
         "placement": "left-chest"
+      }
+    },
+    {
+      "id": "v4-img-7299-hoodie-black",
+      "designId": "V4_IMG_7299",
+      "title": "Affreux Noël",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "black",
+        "hex": "#20201f",
+        "label": {
+          "fr": "Noir",
+          "en": "Black"
+        }
+      },
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7299-hoodie-black-1a1653e288.webp",
+      "artworkImage": "/designs/v4-img-7299-e87fb9f38b.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7299-hoodie-black-v4.png",
+        "checksum": "1a1653e288ffb4f6",
+        "artworkChecksum": "e87fb9f38b07c1a5"
+      }
+    },
+    {
+      "id": "v4-img-7299-hoodie-navy",
+      "designId": "V4_IMG_7299",
+      "title": "Affreux Noël",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7299-hoodie-navy-22eaa80710.webp",
+      "artworkImage": "/designs/v4-img-7299-e87fb9f38b.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7299-hoodie-navy-v4.png",
+        "checksum": "22eaa80710a71c80",
+        "artworkChecksum": "e87fb9f38b07c1a5"
+      }
+    },
+    {
+      "id": "v4-img-7303-crewneck-grey",
+      "designId": "V4_IMG_7303",
+      "title": "Le Petit sapin",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "grey",
+        "hex": "#b7b7b4",
+        "label": {
+          "fr": "Gris chiné",
+          "en": "Heather grey"
+        }
+      },
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7303-crewneck-grey-eae07cdc9d.webp",
+      "artworkImage": "/designs/v4-img-7303-48f3a9a121.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7303-crewneck-grey-v4.png",
+        "checksum": "eae07cdc9d033cde",
+        "artworkChecksum": "48f3a9a1218fe8fe"
+      }
+    },
+    {
+      "id": "v4-img-7303-crewneck-natural",
+      "designId": "V4_IMG_7303",
+      "title": "Le Petit sapin",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "natural",
+        "hex": "#eee5d4",
+        "label": {
+          "fr": "Naturel",
+          "en": "Natural"
+        }
+      },
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7303-crewneck-natural-4b38b2cb7b.webp",
+      "artworkImage": "/designs/v4-img-7303-48f3a9a121.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7303-crewneck-natural-v4.png",
+        "checksum": "4b38b2cb7b1a626e",
+        "artworkChecksum": "48f3a9a1218fe8fe"
+      }
+    },
+    {
+      "id": "v4-img-7303-mug-white",
+      "designId": "V4_IMG_7303",
+      "title": "Le Petit sapin",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "mug",
+        "label": {
+          "fr": "Tasse",
+          "en": "Mug"
+        },
+        "price": 24.99
+      },
+      "color": {
+        "id": "white",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Blanc",
+          "en": "White"
+        }
+      },
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7303-mug-white-d0956a76b5.webp",
+      "artworkImage": "/designs/v4-img-7303-48f3a9a121.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7303-mug-white-v4.png",
+        "checksum": "d0956a76b5937dbf",
+        "artworkChecksum": "48f3a9a1218fe8fe"
+      }
+    },
+    {
+      "id": "v4-img-7303-mug-green-accent",
+      "designId": "V4_IMG_7303",
+      "title": "Le Petit sapin",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "mug",
+        "label": {
+          "fr": "Tasse",
+          "en": "Mug"
+        },
+        "price": 24.99
+      },
+      "color": {
+        "id": "green-accent",
+        "hex": "#29542c",
+        "label": {
+          "fr": "Blanc / vert forêt",
+          "en": "White / forest green"
+        }
+      },
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7303-mug-green-accent-c1af4513e6.webp",
+      "artworkImage": "/designs/v4-img-7303-48f3a9a121.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7303-mug-green-accent-v4.png",
+        "checksum": "c1af4513e6532b89",
+        "artworkChecksum": "48f3a9a1218fe8fe"
+      }
+    },
+    {
+      "id": "v4-img-7304-crewneck-grey",
+      "designId": "V4_IMG_7304",
+      "title": "Un Noël tout simple",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "grey",
+        "hex": "#b7b7b4",
+        "label": {
+          "fr": "Gris chiné",
+          "en": "Heather grey"
+        }
+      },
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7304-crewneck-grey-bb45dd854f.webp",
+      "artworkImage": "/designs/v4-img-7304-ec10800216.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7304-crewneck-grey-v4.png",
+        "checksum": "bb45dd854fe8101a",
+        "artworkChecksum": "ec108002161f101f"
+      }
+    },
+    {
+      "id": "v4-img-7304-crewneck-natural",
+      "designId": "V4_IMG_7304",
+      "title": "Un Noël tout simple",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "crewneck",
+        "label": {
+          "fr": "Crewneck",
+          "en": "Crewneck"
+        },
+        "price": 64.99
+      },
+      "color": {
+        "id": "natural",
+        "hex": "#eee5d4",
+        "label": {
+          "fr": "Naturel",
+          "en": "Natural"
+        }
+      },
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7304-crewneck-natural-6a28af5441.webp",
+      "artworkImage": "/designs/v4-img-7304-ec10800216.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7304-crewneck-natural-v4.png",
+        "checksum": "6a28af5441aced7c",
+        "artworkChecksum": "ec108002161f101f"
+      }
+    },
+    {
+      "id": "v4-img-7306-tshirt-navy",
+      "designId": "V4_IMG_7306",
+      "title": "Le Chien à lunettes",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7306-tshirt-navy-8968d407e7.webp",
+      "artworkImage": "/designs/v4-img-7306-c8388332b5.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7306-tshirt-navy-v4.png",
+        "checksum": "8968d407e7ca76a6",
+        "artworkChecksum": "c8388332b58e12ba"
+      }
+    },
+    {
+      "id": "v4-img-7306-tshirt-natural",
+      "designId": "V4_IMG_7306",
+      "title": "Le Chien à lunettes",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "natural",
+        "hex": "#eee5d4",
+        "label": {
+          "fr": "Naturel",
+          "en": "Natural"
+        }
+      },
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7306-tshirt-natural-6d42e1b382.webp",
+      "artworkImage": "/designs/v4-img-7306-c8388332b5.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7306-tshirt-natural-v4.png",
+        "checksum": "6d42e1b382d58a1b",
+        "artworkChecksum": "c8388332b58e12ba"
+      }
+    },
+    {
+      "id": "v4-img-7307-tshirt-natural",
+      "designId": "V4_IMG_7307",
+      "title": "The Beatles et les copains",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "natural",
+        "hex": "#eee5d4",
+        "label": {
+          "fr": "Naturel",
+          "en": "Natural"
+        }
+      },
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7307-tshirt-natural-ce5988fd84.webp",
+      "artworkImage": "/designs/v4-img-7307-5190839bc9.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7307-tshirt-natural-v4.png",
+        "checksum": "ce5988fd840d591b",
+        "artworkChecksum": "5190839bc9e388dd"
+      }
+    },
+    {
+      "id": "v4-img-7307-tshirt-grey",
+      "designId": "V4_IMG_7307",
+      "title": "The Beatles et les copains",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "grey",
+        "hex": "#b7b7b4",
+        "label": {
+          "fr": "Gris chiné",
+          "en": "Heather grey"
+        }
+      },
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7307-tshirt-grey-9f9aefa7f8.webp",
+      "artworkImage": "/designs/v4-img-7307-5190839bc9.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7307-tshirt-grey-v4.png",
+        "checksum": "9f9aefa7f8eb9074",
+        "artworkChecksum": "5190839bc9e388dd"
+      }
+    },
+    {
+      "id": "v4-img-7307-tote-natural",
+      "designId": "V4_IMG_7307",
+      "title": "The Beatles et les copains",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "tote",
+        "label": {
+          "fr": "Sac en toile",
+          "en": "Tote bag"
+        },
+        "price": 29.99
+      },
+      "color": {
+        "id": "natural",
+        "hex": "#eee5d4",
+        "label": {
+          "fr": "Naturel",
+          "en": "Natural"
+        }
+      },
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7307-tote-natural-eddd81cf06.webp",
+      "artworkImage": "/designs/v4-img-7307-5190839bc9.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7307-tote-natural-v4.png",
+        "checksum": "eddd81cf067ff492",
+        "artworkChecksum": "5190839bc9e388dd"
+      }
+    },
+    {
+      "id": "v4-img-7307-tote-grey",
+      "designId": "V4_IMG_7307",
+      "title": "The Beatles et les copains",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "tote",
+        "label": {
+          "fr": "Sac en toile",
+          "en": "Tote bag"
+        },
+        "price": 29.99
+      },
+      "color": {
+        "id": "grey",
+        "hex": "#b7b7b4",
+        "label": {
+          "fr": "Gris",
+          "en": "Grey"
+        }
+      },
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7307-tote-grey-f35c5b1dbf.webp",
+      "artworkImage": "/designs/v4-img-7307-5190839bc9.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7307-tote-grey-v4.png",
+        "checksum": "f35c5b1dbfebd154",
+        "artworkChecksum": "5190839bc9e388dd"
+      }
+    },
+    {
+      "id": "v4-img-7309-hoodie-green",
+      "designId": "V4_IMG_7309",
+      "title": "Le Champignon rêveur",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "green",
+        "hex": "#455646",
+        "label": {
+          "fr": "Vert forêt",
+          "en": "Forest green"
+        }
+      },
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7309-hoodie-green-c314ba227a.webp",
+      "artworkImage": "/designs/v4-img-7309-ab12a19825.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7309-hoodie-green-v4.png",
+        "checksum": "c314ba227a8ad833",
+        "artworkChecksum": "ab12a1982550b53e"
+      }
+    },
+    {
+      "id": "v4-img-7309-hoodie-natural",
+      "designId": "V4_IMG_7309",
+      "title": "Le Champignon rêveur",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "hoodie",
+        "label": {
+          "fr": "Hoodie",
+          "en": "Hoodie"
+        },
+        "price": 74.99
+      },
+      "color": {
+        "id": "natural",
+        "hex": "#eee5d4",
+        "label": {
+          "fr": "Naturel",
+          "en": "Natural"
+        }
+      },
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7309-hoodie-natural-d98e913090.webp",
+      "artworkImage": "/designs/v4-img-7309-ab12a19825.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7309-hoodie-natural-v4.png",
+        "checksum": "d98e913090c6013a",
+        "artworkChecksum": "ab12a1982550b53e"
+      }
+    },
+    {
+      "id": "v4-img-7309-tote-natural",
+      "designId": "V4_IMG_7309",
+      "title": "Le Champignon rêveur",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "tote",
+        "label": {
+          "fr": "Sac en toile",
+          "en": "Tote bag"
+        },
+        "price": 29.99
+      },
+      "color": {
+        "id": "natural",
+        "hex": "#eee5d4",
+        "label": {
+          "fr": "Naturel",
+          "en": "Natural"
+        }
+      },
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7309-tote-natural-64dd6e637a.webp",
+      "artworkImage": "/designs/v4-img-7309-ab12a19825.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7309-tote-natural-v4.png",
+        "checksum": "64dd6e637aa979e7",
+        "artworkChecksum": "ab12a1982550b53e"
+      }
+    },
+    {
+      "id": "v4-img-7309-tote-grey",
+      "designId": "V4_IMG_7309",
+      "title": "Le Champignon rêveur",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "tote",
+        "label": {
+          "fr": "Sac en toile",
+          "en": "Tote bag"
+        },
+        "price": 29.99
+      },
+      "color": {
+        "id": "grey",
+        "hex": "#b7b7b4",
+        "label": {
+          "fr": "Gris",
+          "en": "Grey"
+        }
+      },
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7309-tote-grey-7be542e71c.webp",
+      "artworkImage": "/designs/v4-img-7309-ab12a19825.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7309-tote-grey-v4.png",
+        "checksum": "7be542e71ce4ba6d",
+        "artworkChecksum": "ab12a1982550b53e"
+      }
+    },
+    {
+      "id": "v4-img-7310-tshirt-navy",
+      "designId": "V4_IMG_7310",
+      "title": "Le Bonbon royal",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "navy",
+        "hex": "#243750",
+        "label": {
+          "fr": "Bleu marine",
+          "en": "Navy"
+        }
+      },
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7310-tshirt-navy-eb1e27e622.webp",
+      "artworkImage": "/designs/v4-img-7310-1e1fbeff17.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7310-tshirt-navy-v4.png",
+        "checksum": "eb1e27e6221d2aac",
+        "artworkChecksum": "1e1fbeff170e4521"
+      }
+    },
+    {
+      "id": "v4-img-7310-tshirt-natural",
+      "designId": "V4_IMG_7310",
+      "title": "Le Bonbon royal",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "tshirt",
+        "label": {
+          "fr": "T-shirt",
+          "en": "T-shirt"
+        },
+        "price": 44.99
+      },
+      "color": {
+        "id": "natural",
+        "hex": "#eee5d4",
+        "label": {
+          "fr": "Naturel",
+          "en": "Natural"
+        }
+      },
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7310-tshirt-natural-e828f69582.webp",
+      "artworkImage": "/designs/v4-img-7310-1e1fbeff17.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7310-tshirt-natural-v4.png",
+        "checksum": "e828f69582f34647",
+        "artworkChecksum": "1e1fbeff170e4521"
+      }
+    },
+    {
+      "id": "v4-img-7310-mug-white",
+      "designId": "V4_IMG_7310",
+      "title": "Le Bonbon royal",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "mug",
+        "label": {
+          "fr": "Tasse",
+          "en": "Mug"
+        },
+        "price": 24.99
+      },
+      "color": {
+        "id": "white",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Blanc",
+          "en": "White"
+        }
+      },
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7310-mug-white-3f5a8617be.webp",
+      "artworkImage": "/designs/v4-img-7310-1e1fbeff17.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7310-mug-white-v4.png",
+        "checksum": "3f5a8617be5e473b",
+        "artworkChecksum": "1e1fbeff170e4521"
+      }
+    },
+    {
+      "id": "v4-img-7310-mug-teal-accent",
+      "designId": "V4_IMG_7310",
+      "title": "Le Bonbon royal",
+      "sectionId": "nouveautes-v4",
+      "garment": {
+        "id": "mug",
+        "label": {
+          "fr": "Tasse",
+          "en": "Mug"
+        },
+        "price": 24.99
+      },
+      "color": {
+        "id": "teal-accent",
+        "hex": "#10a6a2",
+        "label": {
+          "fr": "Blanc / turquoise",
+          "en": "White / teal"
+        }
+      },
+      "themeId": "gourmandises",
+      "specialCollectionId": "nouveautes-v4",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7310-mug-teal-accent-4728a820be.webp",
+      "artworkImage": "/designs/v4-img-7310-1e1fbeff17.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7310-mug-teal-accent-v4.png",
+        "checksum": "4728a820be1a3498",
+        "artworkChecksum": "1e1fbeff170e4521"
+      }
+    },
+    {
+      "id": "v4-img-7304-sticker-white",
+      "designId": "V4_IMG_7304",
+      "title": "Un Noël tout simple",
+      "sectionId": "autocollants",
+      "garment": {
+        "id": "sticker",
+        "label": {
+          "fr": "Autocollant",
+          "en": "Sticker"
+        },
+        "price": 4.99
+      },
+      "color": {
+        "id": "white-border",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Bordure blanche",
+          "en": "White border"
+        }
+      },
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": "autocollants",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7304-sticker-white-1a4d94e6a1.webp",
+      "artworkImage": "/designs/v4-img-7304-ec10800216.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7304-sticker-white-v4.png",
+        "checksum": "1a4d94e6a1f203d9",
+        "artworkChecksum": "ec108002161f101f"
+      }
+    },
+    {
+      "id": "v4-img-7306-sticker-white",
+      "designId": "V4_IMG_7306",
+      "title": "Le Chien à lunettes",
+      "sectionId": "autocollants",
+      "garment": {
+        "id": "sticker",
+        "label": {
+          "fr": "Autocollant",
+          "en": "Sticker"
+        },
+        "price": 4.99
+      },
+      "color": {
+        "id": "white-border",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Bordure blanche",
+          "en": "White border"
+        }
+      },
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "autocollants",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7306-sticker-white-bce96ee345.webp",
+      "artworkImage": "/designs/v4-img-7306-c8388332b5.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7306-sticker-white-v4.png",
+        "checksum": "bce96ee345ab350c",
+        "artworkChecksum": "c8388332b58e12ba"
+      }
+    },
+    {
+      "id": "v4-img-7309-sticker-white",
+      "designId": "V4_IMG_7309",
+      "title": "Le Champignon rêveur",
+      "sectionId": "autocollants",
+      "garment": {
+        "id": "sticker",
+        "label": {
+          "fr": "Autocollant",
+          "en": "Sticker"
+        },
+        "price": 4.99
+      },
+      "color": {
+        "id": "white-border",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Bordure blanche",
+          "en": "White border"
+        }
+      },
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "autocollants",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7309-sticker-white-233e5214bc.webp",
+      "artworkImage": "/designs/v4-img-7309-ab12a19825.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7309-sticker-white-v4.png",
+        "checksum": "233e5214bc3af1a8",
+        "artworkChecksum": "ab12a1982550b53e"
+      }
+    },
+    {
+      "id": "v4-img-7310-sticker-white",
+      "designId": "V4_IMG_7310",
+      "title": "Le Bonbon royal",
+      "sectionId": "autocollants",
+      "garment": {
+        "id": "sticker",
+        "label": {
+          "fr": "Autocollant",
+          "en": "Sticker"
+        },
+        "price": 4.99
+      },
+      "color": {
+        "id": "white-border",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Bordure blanche",
+          "en": "White border"
+        }
+      },
+      "themeId": "gourmandises",
+      "specialCollectionId": "autocollants",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7310-sticker-white-9932b59b26.webp",
+      "artworkImage": "/designs/v4-img-7310-1e1fbeff17.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7310-sticker-white-v4.png",
+        "checksum": "9932b59b26833b46",
+        "artworkChecksum": "1e1fbeff170e4521"
+      }
+    },
+    {
+      "id": "v3-lapinou-sticker-white",
+      "designId": "V3_Lapinou",
+      "title": "Lapinou",
+      "sectionId": "autocollants",
+      "garment": {
+        "id": "sticker",
+        "label": {
+          "fr": "Autocollant",
+          "en": "Sticker"
+        },
+        "price": 4.99
+      },
+      "color": {
+        "id": "white-border",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Bordure blanche",
+          "en": "White border"
+        }
+      },
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "autocollants",
+      "collectionRole": null,
+      "image": "/catalog/v3-lapinou-sticker-white-3c9c7fee91.webp",
+      "artworkImage": "/designs/v3-lapinou-49df9c56b9.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "Lapinou-sticker-white-v4.png",
+        "checksum": "3c9c7fee91f2909a",
+        "artworkChecksum": "49df9c56b9fc7a17"
+      }
+    },
+    {
+      "id": "v3-oeufsouriant-sticker-white",
+      "designId": "V3_OeufSouriant",
+      "title": "Coco Mollo",
+      "sectionId": "autocollants",
+      "garment": {
+        "id": "sticker",
+        "label": {
+          "fr": "Autocollant",
+          "en": "Sticker"
+        },
+        "price": 4.99
+      },
+      "color": {
+        "id": "white-border",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Bordure blanche",
+          "en": "White border"
+        }
+      },
+      "themeId": "gourmandises",
+      "specialCollectionId": "autocollants",
+      "collectionRole": null,
+      "image": "/catalog/v3-oeufsouriant-sticker-white-3820d06817.webp",
+      "artworkImage": "/designs/v3-oeufsouriant-8e9285529b.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "OeufSouriant-sticker-white-v4.png",
+        "checksum": "3820d06817aab15b",
+        "artworkChecksum": "8e9285529b839ab1"
       }
     }
   ]

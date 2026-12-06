@@ -7,6 +7,7 @@ export const priceChoices = {
   'bucket-hat': [20, 25, 30, 35, 40],
   tote: [15, 20, 25, 30, 35],
   mug: [10, 15, 20, 25, 30],
+  sticker: [2, 3, 4, 5, 6],
 };
 
 // One response per visitor and garment type; retain the latest liked example.

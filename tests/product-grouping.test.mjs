@@ -41,15 +41,29 @@ test('long sleeves and crewnecks share one browsing category while retaining eve
   assert.deepEqual(displayedIds.sort(), groups.map((product) => product.id).sort());
 });
 
-test('every product offers at least two distinct colours with existing image files', () => {
+test('wearables and accessories offer two colours; stickers have a white border and existing images', () => {
   for (const group of groups) {
     const colours = group.variants.map((item) => item.color.id);
-    assert.ok(new Set(colours).size >= 2, group.id + ' needs a second colour');
+    assert.ok(new Set(colours).size >= (group.garmentId === 'sticker' ? 1 : 2), group.id + ' needs a second colour');
     assert.equal(new Set(colours).size, colours.length, group.id + ' repeats a colour');
     for (const item of group.variants) {
       assert.ok(existsSync(new URL('../artifacts/gaminet-gamin-vote/public' + item.image, import.meta.url)), item.image);
       assert.ok(existsSync(new URL('../artifacts/gaminet-gamin/public' + item.image, import.meta.url)), item.image);
     }
+  }
+});
+
+test('stickers form a separate category and retain drawing identity across product types', () => {
+  const stickers = groups.filter((group) => garmentCategory(group.garmentId) === 'sticker');
+  assert.equal(stickers.length, 6);
+  assert.ok(categoryOrder.includes('sticker'));
+  for (const sticker of stickers) {
+    assert.deepEqual(sticker.variants.map((item) => item.color.label.fr), ['Bordure blanche']);
+    const { otherGarments } = relatedProducts(sticker, groups);
+    assert.ok(otherGarments.length > 0, sticker.id);
+    assert.ok(otherGarments.every((group) => group.designId === sticker.designId));
+    const url = new URL(productUrl('/fr/boutique', sticker), 'https://gaminetgamin.com');
+    assert.equal(url.searchParams.get('product'), sticker.id);
   }
 });
 

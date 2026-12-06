@@ -66,15 +66,21 @@ export function SiteHeader({
     .find(({ route }) => path === route || path.startsWith(route + "/"));
   const currentIndex = currentRoute?.index ?? 0;
   const origin = standalone ? "https://gaminetgamin.com" : "";
+  const isStickers = new URLSearchParams(location.split('?')[1] ?? '').get('type') === 'sticker';
   const links = routes[lang]
     .slice(1)
     .map((href, index) => ({
       href: standalone && index === 0 ? "/" : origin + href,
       label: labels[lang][index + 1],
       active: standalone
-        ? index === 0
-        : currentIndex === index + 1 && path !== "/admin",
+        ? index === 0 && !isStickers
+        : currentIndex === index + 1 && path !== "/admin" && !(index === 0 && isStickers),
     }));
+  links.splice(1, 0, {
+    href: (standalone ? '/' : routes[lang][1]) + '?type=sticker',
+    label: lang === 'fr' ? 'Autocollants' : lang === 'en' ? 'Stickers' : 'Pegatinas',
+    active: (standalone || currentIndex === 1) && isStickers,
+  });
 
   useEffect(() => {
     setMobileOpen(false);

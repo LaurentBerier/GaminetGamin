@@ -10,7 +10,7 @@ import type { CatalogItem } from "../../../gaminet-gamin-vote/app/components/cat
 
 const activeItems = catalog.items.filter((item) => item.active);
 const activeItemCount = groupProducts(activeItems).length;
-const newItems = activeItems.filter((item) => item.specialCollectionId === "nouveautes-v3");
+const newItems = activeItems.filter((item) => item.specialCollectionId === "nouveautes-v4" || item.specialCollectionId === "autocollants");
 
 function shuffled<T>(items: readonly T[]) {
   const result = [...items];
@@ -25,21 +25,22 @@ const copy = {
   fr: {
     title: "Tu choisis la prochaine collection.",
     intro:
-      "La vraie collection est prête à être départagée. Choisis autant de favoris que tu veux : tes votes nous aideront à décider quels vêtements prendront vie.",
+      "La vraie collection est prête à être départagée. Choisis autant de favoris que tu veux : tes votes nous aideront à décider quelles créations prendront vie.",
     primaryCta: "Voter pour mes préférés",
-    secondaryCta: "Voir les chandails",
+    secondaryCta: "Voir les nouveautés",
+    stickersCta: "Découvrir les autocollants",
     pieces: "créations en lice",
     choices: "favoris sans limite",
     madeHere: "imaginé au Québec",
     collectionEyebrow: "Les derniers dessins prennent vie",
     collectionTitle: "De la couleur. Des monstres. Ton dernier mot.",
     collectionIntro:
-      "20 nouveaux dessins, du Broco-Bili à Lapinou : découvre les chandails, casquettes, sacs et la tasse de la collection V3.",
-    candidate: "Nouveauté V3",
+      "Sept nouveaux dessins, des chandails, des sacs et des tasses. Et maintenant, des autocollants pour emporter tes personnages préférés partout!",
+    candidate: "Nouveauté",
     vote: "Voter",
     seeAll: `Découvrir les ${activeItemCount} créations`,
     finalEyebrow: "Ton vote compte",
-    finalTitle: "Quel vêtement mérite sa place dans la prochaine collection?",
+    finalTitle: "Quelle création mérite sa place dans la prochaine collection?",
     finalText:
       "Fais défiler toute la collection et garde tous les coups de cœur que tu veux. Chaque cœur est enregistré automatiquement.",
     finalCta: "Je choisis mes favoris",
@@ -47,21 +48,22 @@ const copy = {
   en: {
     title: "You choose the next collection.",
     intro:
-      "The real collection is ready for your verdict. Pick as many favorites as you like: your votes will help decide which garments come to life.",
+      "The real collection is ready for your verdict. Pick as many favorites as you like: your votes will help decide which creations come to life.",
     primaryCta: "Vote for my favorites",
-    secondaryCta: "See the shirts",
+    secondaryCta: "See what’s new",
+    stickersCta: "Explore the stickers",
     pieces: "designs in the running",
     choices: "unlimited favorites",
     madeHere: "imagined in Québec",
     collectionEyebrow: "The latest drawings come to life",
     collectionTitle: "Big color. Little monsters. Your final say.",
     collectionIntro:
-      "20 new drawings, from Broco-Bili to Lapinou: discover the shirts, caps, bags, and mug in the V3 collection.",
-    candidate: "New in V3",
+      "Seven new drawings on shirts, bags and mugs. Plus stickers to take your favorite characters everywhere!",
+    candidate: "New arrival",
     vote: "Vote",
     seeAll: `Explore all ${activeItemCount} designs`,
     finalEyebrow: "Your vote counts",
-    finalTitle: "Which garment deserves a place in the next collection?",
+    finalTitle: "Which creation deserves a place in the next collection?",
     finalText:
       "Browse the full collection and save every favorite you like. Each heart is recorded automatically.",
     finalCta: "Choose my favorites",
@@ -69,21 +71,22 @@ const copy = {
   es: {
     title: "Tú eliges la próxima colección.",
     intro:
-      "La colección real está lista para tu veredicto. Elige todas las favoritas que quieras: tus votos nos ayudarán a decidir qué prendas cobrarán vida.",
+      "La colección real está lista para tu veredicto. Elige todas las favoritas que quieras: tus votos nos ayudarán a decidir qué creaciones cobrarán vida.",
     primaryCta: "Votar por mis favoritas",
-    secondaryCta: "Ver las camisetas",
+    secondaryCta: "Ver las novedades",
+    stickersCta: "Descubrir las pegatinas",
     pieces: "diseños candidatos",
     choices: "favoritas sin límite",
     madeHere: "imaginado en Québec",
     collectionEyebrow: "Los nuevos dibujos cobran vida",
     collectionTitle: "Mucho color. Pequeños monstruos. Tú decides.",
     collectionIntro:
-      "20 nuevos dibujos, de Broco-Bili a Lapinou: descubre las camisetas, gorras, bolsas y la taza de la colección V3.",
-    candidate: "Novedad V3",
+      "Siete nuevos dibujos en camisetas, bolsas y tazas. ¡Y ahora pegatinas para llevar tus personajes favoritos a todas partes!",
+    candidate: "Novedad",
     vote: "Votar",
     seeAll: `Descubrir los ${activeItemCount} diseños`,
     finalEyebrow: "Tu voto cuenta",
-    finalTitle: "¿Qué prenda merece un lugar en la próxima colección?",
+    finalTitle: "¿Qué creación merece un lugar en la próxima colección?",
     finalText:
       "Explora la colección completa y guarda todas las favoritas que quieras. Cada corazón se registra automáticamente.",
     finalCta: "Elegir mis favoritas",
@@ -103,9 +106,18 @@ const spanishGarments: Record<string, string> = {
   cap: "Gorra",
   tote: "Bolsa de tela",
   mug: "Taza",
+  sticker: "Pegatina",
 };
 
 const spanishColors: Record<string, string> = {
+  black: "Negro",
+  grey: "Gris",
+  navy: "Azul marino",
+  green: "Verde bosque",
+  natural: "Natural",
+  white: "Blanco",
+  "green-accent": "Blanco / verde bosque",
+  "teal-accent": "Blanco / turquesa",
   "hot-pink": "Rosa intenso",
   "bright-teal": "Turquesa intenso",
   "tangerine-orange": "Naranja mandarina",
@@ -120,6 +132,7 @@ function garmentLabel(item: CatalogItem, lang: Lang) {
 }
 
 function colorLabel(item: CatalogItem, lang: Lang) {
+  if (lang === "es" && item.garment.id === "sticker") return "Borde blanco";
   if (lang === "es") return spanishColors[item.color.id] ?? item.color.label.en;
   return item.color.label[lang];
 }
@@ -205,7 +218,7 @@ export default function HomePage() {
               {heroItems.map((item, index) => (
                 <Link
                   key={item.id}
-                  href={`${shopRoute}?collection=nouveautes-v3&product=${encodeURIComponent(productId(item))}&color=${encodeURIComponent(item.color.id)}`}
+                  href={`${shopRoute}?collection=${item.specialCollectionId}&product=${encodeURIComponent(productId(item))}&color=${encodeURIComponent(item.color.id)}`}
                   className={`group relative overflow-hidden rounded-[2rem] border border-black/10 bg-white p-2 shadow-[0_18px_50px_rgba(53,45,36,0.11)] transition duration-300 hover:-translate-y-1 ${
                     index === 1 ? "mt-8" : index === 2 ? "-mt-8" : ""
                   }`}
@@ -251,7 +264,7 @@ export default function HomePage() {
           {collectionItems.map((item, index) => (
             <Link
               key={item.id}
-              href={`${shopRoute}?collection=nouveautes-v3&product=${encodeURIComponent(productId(item))}&color=${encodeURIComponent(item.color.id)}`}
+              href={`${shopRoute}?collection=${item.specialCollectionId}&product=${encodeURIComponent(productId(item))}&color=${encodeURIComponent(item.color.id)}`}
               className="group overflow-hidden rounded-[1.7rem] border border-black/10 bg-white shadow-[0_8px_30px_rgba(53,45,36,0.06)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_16px_38px_rgba(53,45,36,0.12)]"
               data-testid={`collection-card-${index}`}
             >
@@ -287,7 +300,11 @@ export default function HomePage() {
           ))}
         </div>
 
-        <div className="mt-10 flex justify-center">
+        <div className="mt-10 flex flex-wrap justify-center gap-4">
+          <Link href={shopRoute + '?type=sticker'} className="group inline-flex items-center gap-2 rounded-full bg-[#dce77d] px-7 py-3.5 text-sm font-black text-[#201c19] transition hover:bg-[#cbd66c]" data-testid="cta-stickers">
+            {pageCopy.stickersCta}
+            <ArrowRight size={16} />
+          </Link>
           <Link href={shopRoute} className="group inline-flex items-center gap-2 rounded-full border-2 border-[#201c19] px-7 py-3.5 text-sm font-black text-[#201c19] transition hover:bg-[#201c19] hover:text-white" data-testid="cta-see-all">
             {pageCopy.seeAll}
             <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />

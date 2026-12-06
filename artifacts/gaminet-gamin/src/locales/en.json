@@ -49,11 +49,11 @@
   },
   "apropos": {
     "titre": "What is Gaminet Gamin GG?",
-    "p1": "You know those drawings your kid scribbles on paper and you're not sure what to do with them? We put them on clothes.",
-    "p2": "Gaminet Gamin GG is a Québec-based shop that turns children's drawings into quality garments. Every design comes from a kid with a weird idea and zero fear of showing it.",
+    "p1": "You know those drawings your kid scribbles on paper and you're not sure what to do with them? We give them a home on shirts, accessories and stickers.",
+    "p2": "Gaminet Gamin GG is a Québec-based shop celebrating children's drawings. From clothing to tote bags, mugs and stickers, each creation keeps the character of the drawing that inspired it.",
     "p3": "We're proud to do this right here in Québec — Made in Québec, no asterisk. Because kids' imaginations deserve better than a kitchen drawer.",
     "mission": "Our mission",
-    "mission_texte": "Turn genius scribbles into clothes real people actually want to wear.",
+    "mission_texte": "Bring drawings out of the drawer, ready to wear and take everywhere.",
     "valeurs": "What we care about",
     "val1_titre": "100% Québec",
     "val1_texte": "Designed, produced, and shipped from Québec.",
@@ -64,7 +64,7 @@
   },
   "artistes": {
     "titre": "The little monsters behind the designs",
-    "sous_titre": "These kids can't draw — and that's exactly why we love them.",
+    "sous_titre": "Kids are full of imagination, and we want to share the beauty of their creations with the world.",
     "age": "years old",
     "dessin_collection": "design in the collection",
     "dessins_collection": "designs in the collection"

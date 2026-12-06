@@ -1,0 +1,9 @@
+# Local image generation and review artifacts are not production source.
+generated_images/
+output/
+tmp/
+**/__pycache__/
+**/dist/
+**/*.tsbuildinfo
+.env*
+**/.env*

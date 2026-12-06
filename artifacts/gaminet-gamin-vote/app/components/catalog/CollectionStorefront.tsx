@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { MouseEvent } from 'react';
 import { categoryOrder, garmentCategory, garmentNames, groupProducts, productId, productUrl, relatedProducts } from './grouping';
 import type { CatalogItem, ProductGroup } from './grouping';
@@ -47,11 +47,24 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
   const queue = useRef<Promise<void>>(Promise.resolve());
   const revision = useRef(0);
   const browsePosition = useRef(0);
+  const pendingScroll = useRef<number | null>(0);
+  const previousProduct = useRef('');
+  const previousCategory = useRef('all');
   const productHeading = useRef<HTMLHeadingElement>(null);
   const [shopPath, setShopPath] = useState(standalone ? '/' : '/fr/boutique');
 
   const readRoute = useCallback(() => {
     const params = new URLSearchParams(window.location.search);
+    const nextProduct = params.get('product') || params.get('item') || '';
+    const nextCategory = garmentCategory(params.get('type') ?? 'all');
+    if (nextCategory !== previousCategory.current && pendingScroll.current === null) {
+      pendingScroll.current = 0;
+    }
+    if (nextProduct !== previousProduct.current && pendingScroll.current === null) {
+      pendingScroll.current = nextProduct ? 0 : browsePosition.current;
+    }
+    previousProduct.current = nextProduct;
+    previousCategory.current = nextCategory;
     setRoute({ product: params.get('product') ?? '', color: params.get('color') ?? '', legacyItem: params.get('item') ?? '' });
     setCategory(garmentCategory(params.get('type') ?? 'all'));
     setCollection(params.get('collection') ?? 'all');
@@ -60,6 +73,14 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
     setQuery(params.get('q') ?? '');
     setShopPath(window.location.pathname);
   }, []);
+
+  // Wait for the destination DOM: scrolling before React commits can leave a
+  // mobile visitor at the bottom or clamp the restored catalogue position.
+  useLayoutEffect(() => {
+    if (pendingScroll.current === null) return;
+    window.scrollTo({ top: pendingScroll.current, left: 0, behavior: 'instant' });
+    pendingScroll.current = null;
+  });
 
   useEffect(() => {
     readRoute();
@@ -159,9 +180,11 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
   const mainOrigin = standalone ? 'https://gaminetgamin.com' : '';
 
   useEffect(() => {
-    document.title = product ? product.title + ' · ' + product.variants[0].garment.label.fr + ' | Gaminet Gamin' : 'La collection | Gaminet Gamin';
+    const previousTitle = document.title;
+    document.title = product ? product.title + ' · ' + product.variants[0].garment.label.fr + ' | Gaminet Gamin' : (category === 'sticker' ? 'Autocollants' : 'La collection') + ' | Gaminet Gamin';
     if (product) productHeading.current?.focus({ preventScroll: true });
-  }, [product]);
+    return () => { document.title = previousTitle; };
+  }, [product, category]);
 
   function browseUrl() {
     const url = new URL(window.location.href);
@@ -181,19 +204,19 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
   function openGarmentCategory(event: MouseEvent<HTMLAnchorElement>) {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
+    pendingScroll.current = 0;
     window.history.pushState({}, '', event.currentTarget.href);
     readRoute();
-    window.scrollTo({ top: 0, behavior: 'instant' });
   }
   function openProduct(entry: ProductGroup, color = entry.variants[0]) {
     if (!product) browsePosition.current = window.scrollY;
     const url = browseUrl();
     url.searchParams.set('product', entry.id);
     url.searchParams.set('color', color.color.id);
+    pendingScroll.current = 0;
     window.history.pushState({}, '', url);
     setRoute({ product: entry.id, color: color.color.id, legacyItem: '' });
     setNotice('');
-    window.scrollTo({ top: 0, behavior: 'instant' });
   }
   function selectColor(item: CatalogItem) {
     if (!product) return;
@@ -211,9 +234,9 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
       for (const key of ['type', 'collection', 'couleur', 'theme', 'q']) url.searchParams.delete(key);
       setCategory('all'); setCollection('all'); setShade('all'); setTheme('all'); setQuery('');
     }
+    pendingScroll.current = reset ? 0 : browsePosition.current;
     window.history.pushState({}, '', url);
     setRoute(emptyRoute);
-    window.scrollTo({ top: reset ? 0 : browsePosition.current, behavior: 'instant' });
   }
   function updateFilter(key: 'type' | 'collection' | 'couleur' | 'theme' | 'q', value: string) {
     const url = new URL(window.location.href);
@@ -274,7 +297,7 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
   }
   function card(entry: ProductGroup) {
     const image = entry.variants[0];
-    const colorCount = entry.variants.length + (entry.variants.length === 1 ? ' couleur' : ' couleurs');
+    const colorCount = entry.garmentId === 'sticker' ? 'Bordure blanche' : entry.variants.length + (entry.variants.length === 1 ? ' couleur' : ' couleurs');
     const likes = entry.variants.filter((item) => selected.includes(item.id)).length;
     return <article key={entry.id} className="group overflow-hidden rounded-3xl border border-stone-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg" data-product-id={entry.id}>
       <a href={productUrl(shopPath, entry)} onClick={(event) => productClick(event, entry)} className="relative block overflow-hidden" aria-label={entry.title + ' — ' + image.garment.label.fr + ', ' + colorCount}>
@@ -323,11 +346,11 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
         <div className="grid items-start gap-8 lg:grid-cols-[1.15fr_1fr] lg:gap-14">
           <ProductImage key={variant.id} src={variant.image} alt={product.title + ' — ' + variant.garment.label.fr + ' ' + variant.color.label.fr} />
           <div className="lg:sticky" style={{ top: 'calc(var(--site-masthead-height, 8rem) + 1rem)' }}>
-            <p className="text-sm font-black uppercase tracking-[0.16em] text-[#96682f]">{variant.garment.label.fr}{product.designId.startsWith('V3_') ? ' · Nouveauté' : ''}</p>
+            <p className="text-sm font-black uppercase tracking-[0.16em] text-[#96682f]">{variant.garment.label.fr}{/^V[34]_/.test(product.designId) ? ' · Nouveauté' : ''}</p>
             <h1 ref={productHeading} tabIndex={-1} className="mt-3 text-4xl font-black leading-tight tracking-tight outline-none sm:text-5xl">{product.title}</h1>
-            <p className="mt-5 text-base leading-relaxed text-stone-600">Un dessin d’enfant, tout son caractère. Choisissez votre couleur préférée et aidez-nous à lui faire une place dans la prochaine collection.</p>
+            <p className="mt-5 text-base leading-relaxed text-stone-600">{product.garmentId === 'sticker' ? 'Un petit dessin à coller partout : sur un carnet, un ordinateur ou une boîte à lunch. Votez pour les autocollants que vous aimeriez voir dans la prochaine collection.' : 'Un dessin d’enfant, tout son caractère. Choisissez votre couleur préférée et aidez-nous à lui faire une place dans la prochaine collection.'}</p>
             <fieldset className="mt-8">
-              <legend className="mb-3 text-base font-bold">Couleur : <span className="font-medium">{variant.color.label.fr}</span></legend>
+              <legend className="mb-3 text-base font-bold">{product.garmentId === 'sticker' ? 'Finition' : 'Couleur'} : <span className="font-medium">{variant.color.label.fr}</span></legend>
               <div className="flex flex-wrap gap-3">
                 {product.variants.map((item) => <label key={item.id} className={'flex cursor-pointer items-center gap-3 rounded-2xl border-2 px-4 py-3 text-sm font-bold transition ' + (item.id === variant.id ? 'border-[#201c19] bg-white' : 'border-stone-200 hover:border-stone-400')}>
                   <input type="radio" name="product-color" value={item.id} checked={item.id === variant.id} onChange={() => selectColor(item)} className="sr-only peer" />
@@ -346,7 +369,7 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
             <p className="mt-3 text-center text-sm text-stone-600" role="status" aria-live="polite">{notice || status}</p>
             <div className="mt-8 rounded-2xl bg-[#e9e1fa] p-5">
               <p className="font-bold">C’est vous qui choisissez la suite.</p>
-              <p className="mt-2 text-sm leading-relaxed text-[#594276]">Chaque cœur exprime trois préférences : l’illustration, la couleur et le type de vêtement. Un même dessin compte une seule fois par personne, même si vous aimez plusieurs versions.</p>
+              <p className="mt-2 text-sm leading-relaxed text-[#594276]">Chaque cœur exprime trois préférences : l’illustration, la couleur et le type de produit. Un même dessin compte une seule fois par personne, même si vous aimez plusieurs versions.</p>
             </div>
           </div>
         </div>
@@ -366,13 +389,13 @@ export function CollectionStorefront({ catalog, standalone = false }: { catalog:
     </> : currentProductId ? <section className="mx-auto max-w-3xl px-6 py-24 text-center"><h1 className="text-3xl font-black">Ce modèle n’est plus dans la collection.</h1><button type="button" onClick={() => showCollection(true)} className="mt-6 rounded-full bg-[#201c19] px-6 py-3 font-bold text-white">Voir la collection</button></section> : <>
       <section className="mx-auto max-w-7xl px-4 pb-8 pt-10 sm:px-6 sm:pt-16">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
-          <div><p className="text-sm font-bold uppercase tracking-[0.18em] text-[#96682f]">Des petits dessins. Beaucoup de caractère.</p><h1 className="mt-3 text-4xl font-black tracking-tight sm:text-6xl">À chacun son coup de cœur.</h1><p className="mt-5 max-w-2xl text-lg leading-relaxed text-stone-600">Choisissez un vêtement, trouvez votre dessin, puis explorez ses couleurs. Chaque cœur compte, sans minimum de choix. Répondez aux questions sur le prix seulement si vous le souhaitez.</p></div>
+          <div><p className="text-sm font-bold uppercase tracking-[0.18em] text-[#96682f]">Des petits dessins. Beaucoup de caractère.</p><h1 className="mt-3 text-4xl font-black tracking-tight sm:text-6xl">{category === 'sticker' ? 'Des petits dessins à coller partout.' : 'À chacun son coup de cœur.'}</h1><p className="mt-5 max-w-2xl text-lg leading-relaxed text-stone-600">Choisissez un chandail, un accessoire ou un autocollant, trouvez votre dessin, puis explorez ses couleurs. Chaque cœur compte, sans minimum de choix. Répondez aux questions sur le prix seulement si vous le souhaitez.</p></div>
           <div className="flex shrink-0 items-center gap-4 text-sm text-stone-500 lg:max-w-xs lg:flex-col lg:items-start"><ArtworkAccent name="chat" eager className="w-24 -rotate-6 lg:w-32" /><div><p><strong className="text-2xl text-[#201c19]">{products.length}</strong> modèles · {designCount} dessins</p><p className="mt-2" role="status" aria-live="polite">{status}</p></div></div>
         </div>
       </section>
-      <section className="mx-auto max-w-7xl px-4 pb-20 sm:px-6" aria-label="Catalogue par type de vêtement">
+      <section className="mx-auto max-w-7xl px-4 pb-20 sm:px-6" aria-label="Catalogue par type de produit">
         <div className="mb-8 rounded-3xl border border-stone-200 bg-white p-4 sm:p-5">
-          <div className="flex gap-2 overflow-x-auto pb-3" aria-label="Types de vêtements">
+          <div className="flex gap-2 overflow-x-auto pb-3" aria-label="Types de produits">
             {['all', ...categoryIds].map((id) => <button key={id} type="button" onClick={() => updateFilter('type', id)} aria-pressed={category === id} className={'shrink-0 rounded-full px-4 py-3 text-sm font-bold ' + (category === id ? 'bg-[#201c19] text-white' : 'bg-stone-100 text-stone-600 hover:bg-stone-200')}>{id === 'all' ? 'Tout' : garmentNames[id]}</button>)}
           </div>
           <div className="grid gap-3 border-t border-stone-100 pt-4 sm:grid-cols-2 lg:grid-cols-4">

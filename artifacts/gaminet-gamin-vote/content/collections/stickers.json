@@ -1,0 +1,240 @@
+{
+  "collectionId": "autocollants",
+  "sections": [
+    {
+      "id": "autocollants",
+      "order": 6,
+      "label": {
+        "fr": "Autocollants (Stickers)",
+        "en": "Stickers"
+      },
+      "description": {
+        "fr": "Six personnages à coller partout, avec une bordure blanche découpée autour du dessin.",
+        "en": "Six characters to stick anywhere, with a white border cut around each drawing."
+      }
+    }
+  ],
+  "specialCollections": [
+    {
+      "id": "autocollants",
+      "label": {
+        "fr": "Autocollants (Stickers)",
+        "en": "Stickers"
+      },
+      "kind": {
+        "fr": "Nouvelle collection",
+        "en": "New collection"
+      },
+      "description": {
+        "fr": "Six personnages à coller partout, avec une bordure blanche découpée autour du dessin.",
+        "en": "Six characters to stick anywhere, with a white border cut around each drawing."
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "v4-img-7304-sticker-white",
+      "designId": "V4_IMG_7304",
+      "title": "Un Noël tout simple",
+      "sectionId": "autocollants",
+      "garment": {
+        "id": "sticker",
+        "label": {
+          "fr": "Autocollant",
+          "en": "Sticker"
+        },
+        "price": 4.99
+      },
+      "color": {
+        "id": "white-border",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Bordure blanche",
+          "en": "White border"
+        }
+      },
+      "themeId": "aventures-et-copains",
+      "specialCollectionId": "autocollants",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7304-sticker-white-1a4d94e6a1.webp",
+      "artworkImage": "/designs/v4-img-7304-ec10800216.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7304-sticker-white-v4.png",
+        "checksum": "1a4d94e6a1f203d9",
+        "artworkChecksum": "ec108002161f101f"
+      }
+    },
+    {
+      "id": "v4-img-7306-sticker-white",
+      "designId": "V4_IMG_7306",
+      "title": "Le Chien à lunettes",
+      "sectionId": "autocollants",
+      "garment": {
+        "id": "sticker",
+        "label": {
+          "fr": "Autocollant",
+          "en": "Sticker"
+        },
+        "price": 4.99
+      },
+      "color": {
+        "id": "white-border",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Bordure blanche",
+          "en": "White border"
+        }
+      },
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "autocollants",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7306-sticker-white-bce96ee345.webp",
+      "artworkImage": "/designs/v4-img-7306-c8388332b5.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7306-sticker-white-v4.png",
+        "checksum": "bce96ee345ab350c",
+        "artworkChecksum": "c8388332b58e12ba"
+      }
+    },
+    {
+      "id": "v4-img-7309-sticker-white",
+      "designId": "V4_IMG_7309",
+      "title": "Le Champignon rêveur",
+      "sectionId": "autocollants",
+      "garment": {
+        "id": "sticker",
+        "label": {
+          "fr": "Autocollant",
+          "en": "Sticker"
+        },
+        "price": 4.99
+      },
+      "color": {
+        "id": "white-border",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Bordure blanche",
+          "en": "White border"
+        }
+      },
+      "themeId": "monstres-et-merveilles",
+      "specialCollectionId": "autocollants",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7309-sticker-white-233e5214bc.webp",
+      "artworkImage": "/designs/v4-img-7309-ab12a19825.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7309-sticker-white-v4.png",
+        "checksum": "233e5214bc3af1a8",
+        "artworkChecksum": "ab12a1982550b53e"
+      }
+    },
+    {
+      "id": "v4-img-7310-sticker-white",
+      "designId": "V4_IMG_7310",
+      "title": "Le Bonbon royal",
+      "sectionId": "autocollants",
+      "garment": {
+        "id": "sticker",
+        "label": {
+          "fr": "Autocollant",
+          "en": "Sticker"
+        },
+        "price": 4.99
+      },
+      "color": {
+        "id": "white-border",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Bordure blanche",
+          "en": "White border"
+        }
+      },
+      "themeId": "gourmandises",
+      "specialCollectionId": "autocollants",
+      "collectionRole": null,
+      "image": "/catalog/v4-img-7310-sticker-white-9932b59b26.webp",
+      "artworkImage": "/designs/v4-img-7310-1e1fbeff17.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "IMG_7310-sticker-white-v4.png",
+        "checksum": "9932b59b26833b46",
+        "artworkChecksum": "1e1fbeff170e4521"
+      }
+    },
+    {
+      "id": "v3-lapinou-sticker-white",
+      "designId": "V3_Lapinou",
+      "title": "Lapinou",
+      "sectionId": "autocollants",
+      "garment": {
+        "id": "sticker",
+        "label": {
+          "fr": "Autocollant",
+          "en": "Sticker"
+        },
+        "price": 4.99
+      },
+      "color": {
+        "id": "white-border",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Bordure blanche",
+          "en": "White border"
+        }
+      },
+      "themeId": "animaux-rigolos",
+      "specialCollectionId": "autocollants",
+      "collectionRole": null,
+      "image": "/catalog/v3-lapinou-sticker-white-3c9c7fee91.webp",
+      "artworkImage": "/designs/v3-lapinou-49df9c56b9.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "Lapinou-sticker-white-v4.png",
+        "checksum": "3c9c7fee91f2909a",
+        "artworkChecksum": "49df9c56b9fc7a17"
+      }
+    },
+    {
+      "id": "v3-oeufsouriant-sticker-white",
+      "designId": "V3_OeufSouriant",
+      "title": "Coco Mollo",
+      "sectionId": "autocollants",
+      "garment": {
+        "id": "sticker",
+        "label": {
+          "fr": "Autocollant",
+          "en": "Sticker"
+        },
+        "price": 4.99
+      },
+      "color": {
+        "id": "white-border",
+        "hex": "#ffffff",
+        "label": {
+          "fr": "Bordure blanche",
+          "en": "White border"
+        }
+      },
+      "themeId": "gourmandises",
+      "specialCollectionId": "autocollants",
+      "collectionRole": null,
+      "image": "/catalog/v3-oeufsouriant-sticker-white-3820d06817.webp",
+      "artworkImage": "/designs/v3-oeufsouriant-8e9285529b.webp",
+      "active": true,
+      "source": {
+        "collection": "v4",
+        "file": "OeufSouriant-sticker-white-v4.png",
+        "checksum": "3820d06817aab15b",
+        "artworkChecksum": "8e9285529b839ab1"
+      }
+    }
+  ]
+}

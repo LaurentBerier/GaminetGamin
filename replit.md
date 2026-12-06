@@ -39,7 +39,7 @@ See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and pa
   - Language persistence via localStorage
   - Localized routes: `/fr/boutique`, `/en/shop`, `/es/tienda`
   - Language switcher in header with smart route translation
-  - Product catalog with 15 products from `src/data/produits.json`
+  - Live collection from `gaminet-gamin-vote/content/catalog.json`, grouped by drawing and product type, with color variants and voting; `src/data/produits.json` retains the legacy product pages
   - Each product has multilingual `nom`, `description`, and `artiste.bio`
   - Translation files: `src/locales/fr.json`, `src/locales/en.json`, `src/locales/es.json`
   - Pages: Home, Shop (with category filter), Product detail, About, Artists, Contact
@@ -52,6 +52,13 @@ See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and pa
 - `designIds` links authors to stable drawing IDs in the current collection: every garment and every active colour variant inherits the drawing's artist. Keep the full collection in `ArtistEntry.collection`. The artist page shows at most four representative thumbnails, each for a different drawing, plus the total drawing count; this preview never limits attribution. Thumbnails link to the existing product/colour URL. Do not infer authorship from product titles; provisional assignments require the user's direction.
 - `src/lib/artists.ts` also preserves the older product-based artist entries and uses explicit public profiles first. Missing ages and biographies are omitted until provided.
 - **Temporary assignments approved by Laurent on 2026-11-29:** Mégane (9) has `BreuvageGentilGlace`, `IMG_0103`, `V3_CornetMulti`, `V3_CinamonRoll`, `V3_Lapinou`, `V3_OeufSouriant`, `V3_Broco_Bili`, `V3_pomi`, and `IMG_6739`; Clovis (10) has `IMG_6166`, `IMG_6164`, and `V3_Montru`. These are illustrative selections, not verified authorship. Replace them with the correct `designIds` in the next attribution pass. The ages and biographies are based on Laurent's supplied details.
+
+### V4 and stickers (December 2026)
+
+- The live voting catalog is `artifacts/gaminet-gamin-vote/content/catalog.json`, shared by the storefront and `api/votes.js`. V4 adds 7 garment models and 4 accessories in two colors, plus 6 die-cut sticker proposals: 28 variants total. All previous item IDs and campaign settings remain unchanged.
+- Reviewed masters, product mockups, generation prompts, and a CSV manifest are preserved in `Designs/Batch5_V4_output`. Export with `python3 artifacts/gaminet-gamin-vote/scripts/sync_v4.py`, then `python3 scripts/optimize_site_images.py`. Saved extensions are `content/collections/v4.json` and `stickers.json`.
+- Adèle (13) has an illustrated profile portrait. V4 authorship is awaiting Laurent’s attribution; do not infer it. Lapinou and Coco Mollo stickers retain their existing V3 drawing IDs and attribution.
+- Page scroll resets after route content renders inside Suspense. The collection defers scrolling until the destination DOM exists and restores the browse position on return from a product. Changing a color preserves position.
 
 ### Planned parent accounts (not implemented)
 

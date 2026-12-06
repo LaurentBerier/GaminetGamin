@@ -29,6 +29,18 @@ test('rejects invalid amounts, preset choices, item mismatches and metadata', ()
     assert.equal(validPriceSurvey({ ...answer, status, amount: null }, ids, catalog.items), true);
 });
 
+test('sticker votes accept small price choices and share drawing totals with apparel', () => {
+  const sticker = catalog.items.find(item => item.active && item.garment.id === 'sticker');
+  const apparel = catalog.items.find(item => item.active && item.designId === sticker.designId && item.garment.id !== 'sticker');
+  const selections = [sticker.id, apparel.id];
+  const stickerAnswer = { ...answer, itemId: sticker.id, garmentId: 'sticker', amount: 4 };
+  assert.equal(validPriceSurvey(stickerAnswer, selections, catalog.items), true);
+  assert.equal(validPriceSurvey({ ...stickerAnswer, amount: 40 }, selections, catalog.items), false);
+  assert.ok(surveyEligibleItems(selections, catalog.items).some(item => item.id === sticker.id));
+  const result = summarizeBallots([{ selectedItemIds: selections, updatedAt: 1, priceSurvey: mergePriceSurvey(null, stickerAnswer) }], catalog.items);
+  assert.equal(result.priceSurvey.garments.sticker.amounts['4'], 1);
+});
+
 test('merges by type, preserves historical answers and replaces edits without duplicates', () => {
   const legacy = { ...answer, version: 1, amount: 39.5, answerSource: undefined };
   assert.equal(validPriceSurvey(legacy, [shirts[0].id], catalog.items), true);

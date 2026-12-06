@@ -1,0 +1,107 @@
+{
+  "sourceFolder": "Batch5_V4_output",
+  "designs": [
+    {
+      "stem": "IMG_7299",
+      "designId": "V4_IMG_7299",
+      "title": "Affreux Noël",
+      "theme": "monstres-et-merveilles",
+      "products": [
+        "hoodie-black",
+        "hoodie-navy"
+      ]
+    },
+    {
+      "stem": "IMG_7303",
+      "designId": "V4_IMG_7303",
+      "title": "Le Petit sapin",
+      "theme": "aventures-et-copains",
+      "products": [
+        "crewneck-grey",
+        "crewneck-natural",
+        "mug-white",
+        "mug-green-accent"
+      ]
+    },
+    {
+      "stem": "IMG_7304",
+      "designId": "V4_IMG_7304",
+      "title": "Un Noël tout simple",
+      "theme": "aventures-et-copains",
+      "products": [
+        "crewneck-grey",
+        "crewneck-natural",
+        "sticker-white"
+      ]
+    },
+    {
+      "stem": "IMG_7306",
+      "designId": "V4_IMG_7306",
+      "title": "Le Chien à lunettes",
+      "theme": "animaux-rigolos",
+      "products": [
+        "tshirt-navy",
+        "tshirt-natural",
+        "sticker-white"
+      ]
+    },
+    {
+      "stem": "IMG_7307",
+      "designId": "V4_IMG_7307",
+      "title": "The Beatles et les copains",
+      "theme": "aventures-et-copains",
+      "products": [
+        "tshirt-natural",
+        "tshirt-grey",
+        "tote-natural",
+        "tote-grey"
+      ]
+    },
+    {
+      "stem": "IMG_7309",
+      "designId": "V4_IMG_7309",
+      "title": "Le Champignon rêveur",
+      "theme": "monstres-et-merveilles",
+      "products": [
+        "hoodie-green",
+        "hoodie-natural",
+        "tote-natural",
+        "tote-grey",
+        "sticker-white"
+      ]
+    },
+    {
+      "stem": "IMG_7310",
+      "designId": "V4_IMG_7310",
+      "title": "Le Bonbon royal",
+      "theme": "gourmandises",
+      "products": [
+        "tshirt-navy",
+        "tshirt-natural",
+        "mug-white",
+        "mug-teal-accent",
+        "sticker-white"
+      ]
+    },
+    {
+      "stem": "Lapinou",
+      "designId": "V3_Lapinou",
+      "title": "Lapinou",
+      "theme": "animaux-rigolos",
+      "artwork": "Batch4_V3_output/colored/Lapinou-v3.png",
+      "products": [
+        "sticker-white"
+      ]
+    },
+    {
+      "stem": "OeufSouriant",
+      "designId": "V3_OeufSouriant",
+      "title": "Coco Mollo",
+      "theme": "gourmandises",
+      "artwork": "Batch4_V3_output/colored/OeufSouriant-v3.png",
+      "products": [
+        "sticker-white"
+      ]
+    }
+  ]
+}

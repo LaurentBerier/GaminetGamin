@@ -22,11 +22,11 @@ export type ProductGroup = {
   variants: CatalogItem[];
 };
 
-export const garmentOrder = ['tshirt', 'longsleeve', 'crewneck', 'hoodie', 'cap', 'bucket-hat', 'beanie', 'tote', 'mug'];
+export const garmentOrder = ['tshirt', 'longsleeve', 'crewneck', 'hoodie', 'cap', 'bucket-hat', 'beanie', 'tote', 'mug', 'sticker'];
 export const garmentNames: Record<string, string> = {
   tshirt: 'T-shirts', longsleeve: 'Manches longues', crewneck: 'Crewnecks',
   hoodie: 'Hoodies', cap: 'Casquettes', 'bucket-hat': 'Chapeaux',
-  beanie: 'Tuques', tote: 'Sacs en toile', mug: 'Tasses',
+  beanie: 'Tuques', tote: 'Sacs en toile', mug: 'Tasses', sticker: 'Autocollants (Stickers)',
 };
 
 /** Browsing categories can combine garment types without changing product or voting IDs. */
@@ -55,6 +55,7 @@ export function groupProducts(items: readonly CatalogItem[]): ProductGroup[] {
   }
   return [...groups.values()].sort((left, right) =>
     garmentOrder.indexOf(left.garmentId) - garmentOrder.indexOf(right.garmentId)
+    || Number(right.designId.startsWith('V4_')) - Number(left.designId.startsWith('V4_'))
     || Number(right.designId.startsWith('V3_')) - Number(left.designId.startsWith('V3_'))
     || left.title.localeCompare(right.title, 'fr'),
   );
