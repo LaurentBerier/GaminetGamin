@@ -33,8 +33,16 @@
     "id": "adele",
     "nom": "Adèle",
     "age": 13,
+    "bio": {
+      "fr": "Adèle adore les arts, le dessin et Roblox. Elle aime aussi regarder des fails : les bonnes débarques, ça la fait rire!",
+      "en": "Adèle loves art, drawing and Roblox. She also enjoys watching fail videos: a good wipeout makes her laugh!",
+      "es": "A Adèle le encantan el arte, el dibujo y Roblox. También disfruta los videos de fails: ¡las buenas caídas la hacen reír!"
+    },
     "photo": "/artistes/adele-v1.png",
     "photoCadrage": { "zoom": 1.3, "origine": "53% 35%" },
-    "designIds": []
+    "designIds": [
+      "V4_IMG_7299", "V4_IMG_7303", "V4_IMG_7304", "V4_IMG_7306",
+      "V4_IMG_7307", "V4_IMG_7309", "V4_IMG_7310"
+    ]
   }
 ]

@@ -57,7 +57,7 @@ See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and pa
 
 - The live voting catalog is `artifacts/gaminet-gamin-vote/content/catalog.json`, shared by the storefront and `api/votes.js`. V4 adds 7 garment models and 4 accessories in two colors, plus 6 die-cut sticker proposals: 28 variants total. All previous item IDs and campaign settings remain unchanged.
 - Reviewed masters, product mockups, generation prompts, and a CSV manifest are preserved in `Designs/Batch5_V4_output`. Export with `python3 artifacts/gaminet-gamin-vote/scripts/sync_v4.py`, then `python3 scripts/optimize_site_images.py`. Saved extensions are `content/collections/v4.json` and `stickers.json`.
-- Adèle (13) has an illustrated profile portrait. V4 authorship is awaiting Laurent’s attribution; do not infer it. Lapinou and Coco Mollo stickers retain their existing V3 drawing IDs and attribution.
+- Adèle (13) has an illustrated profile portrait and a localized biography based on Laurent’s description (arts, drawing, Roblox, and funny fail videos). Laurent confirmed on 2026-12-06 that all seven V4 drawings belong to Adèle: `V4_IMG_7299`, `V4_IMG_7303`, `V4_IMG_7304`, `V4_IMG_7306`, `V4_IMG_7307`, `V4_IMG_7309`, and `V4_IMG_7310`. Every garment, accessory, sticker, and color variant inherits this attribution. Lapinou and Coco Mollo stickers retain their existing V3 drawing IDs and attribution.
 - Page scroll resets after route content renders inside Suspense. The collection defers scrolling until the destination DOM exists and restores the browse position on return from a product. Changing a color preserves position.
 
 ### Planned parent accounts (not implemented)
