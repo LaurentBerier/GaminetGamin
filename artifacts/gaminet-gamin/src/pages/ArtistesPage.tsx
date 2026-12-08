@@ -1,4 +1,5 @@
 import { useLang } from "@/contexts/LangContext";
+import { ProgramTerms } from "@/components/ProgramTerms";
 import { Link } from "wouter";
 import produits from "@/data/produits.json";
 import profilsArtistes from "@/data/artistes.json";
@@ -373,16 +374,14 @@ export default function ArtistesPage() {
                   className="mt-0.5 w-4 h-4 accent-stone-900 flex-shrink-0" data-testid="input-consent1" />
                 <span className="text-stone-600 text-sm leading-relaxed">{pa.form_consent1}</span>
               </label>
-              <label className="flex items-start gap-3 cursor-pointer">
-                <input type="checkbox" name="consent2" required checked={form.consent2} onChange={handleChange}
+              <div className="flex items-start gap-3">
+                <input id="program-consent2" type="checkbox" name="consent2" required checked={form.consent2} onChange={handleChange}
                   className="mt-0.5 w-4 h-4 accent-stone-900 flex-shrink-0" data-testid="input-consent2" />
-                <span className="text-stone-600 text-sm leading-relaxed">
-                  {pa.form_consent2}{" "}
-                  <span className="underline text-stone-900 cursor-pointer">
-                    {lang === "fr" ? "(lire les conditions)" : lang === "en" ? "(read terms)" : "(leer condiciones)"}
-                  </span>
-                </span>
-              </label>
+                <div className="text-stone-600 text-sm leading-relaxed">
+                  <label htmlFor="program-consent2" className="cursor-pointer">{pa.form_consent2}</label>{" "}
+                  <ProgramTerms />
+                </div>
+              </div>
             </div>
             {error && (
               <div className="bg-red-50 border border-red-100 rounded-xl px-5 py-4 text-red-700 text-sm" data-testid="pa-form-error">

@@ -1,4 +1,5 @@
 import { useLang } from "@/contexts/LangContext";
+import { ProgramTerms } from "@/components/ProgramTerms";
 import { Link } from "wouter";
 import soumissions from "@/data/soumissions-vedettes.json";
 import { useState, useRef } from "react";
@@ -346,8 +347,9 @@ export default function PtitsArtistesPage() {
                 />
                 <span className="text-stone-600 text-sm leading-relaxed">{pa.form_consent1}</span>
               </label>
-              <label className="flex items-start gap-3 cursor-pointer" data-testid="consent2-label">
+              <div className="flex items-start gap-3" data-testid="consent2-label">
                 <input
+                  id="program-consent2"
                   type="checkbox"
                   name="consent2"
                   required
@@ -356,13 +358,11 @@ export default function PtitsArtistesPage() {
                   className="mt-0.5 w-4 h-4 accent-stone-900 flex-shrink-0"
                   data-testid="input-consent2"
                 />
-                <span className="text-stone-600 text-sm leading-relaxed">
-                  {pa.form_consent2}{" "}
-                  <span className="underline text-stone-900 cursor-pointer">
-                    {lang === "fr" ? "(lire les conditions)" : lang === "en" ? "(read terms)" : "(leer condiciones)"}
-                  </span>
-                </span>
-              </label>
+                <div className="text-stone-600 text-sm leading-relaxed">
+                  <label htmlFor="program-consent2" className="cursor-pointer">{pa.form_consent2}</label>{" "}
+                  <ProgramTerms />
+                </div>
+              </div>
             </div>
 
             {error && (

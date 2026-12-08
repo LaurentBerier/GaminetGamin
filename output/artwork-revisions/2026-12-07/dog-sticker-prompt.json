@@ -1,0 +1,10 @@
+{
+  "mode": "built-in image_gen",
+  "args": {
+    "referenced_image_paths": [
+      "/Users/laurentbernier/Documents/GaminetGamin/repo/GaminetGamin/output/artwork-revisions/2026-12-07/colored/IMG_7306-v4-r2.png"
+    ],
+    "transparent_background": false,
+    "prompt": "Use case: product-mockup. Make a product preview from this supplied user artwork: a single die-cut sticker lying flat on a pale warm beige studio surface. Preserve this exact supplied handmade drawing, orientation, proportions, colors, facial expression and pencil texture. Add only a narrow white paper border following its silhouette and a subtle soft shadow on the beige surface. Fit the complete sticker centered inside a square with comfortable padding. Keep all white fur opaque. No additional graphics, no writing, no props."
+  }
+}

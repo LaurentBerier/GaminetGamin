@@ -57,7 +57,9 @@ def main():
             color = product[len(kind) + 1:]
             if color not in COLORS:
                 raise ValueError(f"Unknown color: {color}")
-            mockup = source / "mockups" / f"{stem}-{product}-v4.png"
+            # Versioned corrections keep approved originals intact on re-export.
+            override = design.get("mockups", {}).get(product)
+            mockup = root / override if override else source / "mockups" / f"{stem}-{product}-v4.png"
             with Image.open(mockup) as image:
                 image.verify()
             jobs.append((design, art, product, kind, color, mockup))

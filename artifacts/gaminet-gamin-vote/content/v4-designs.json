@@ -43,7 +43,13 @@
         "tshirt-navy",
         "tshirt-natural",
         "sticker-white"
-      ]
+      ],
+      "artwork": "Batch5_V4_output/revisions/2026-12-07/colored/IMG_7306-v4-r2.png",
+      "mockups": {
+        "tshirt-navy": "Batch5_V4_output/revisions/2026-12-07/mockups/IMG_7306-tshirt-navy-v4-r2.png",
+        "tshirt-natural": "Batch5_V4_output/revisions/2026-12-07/mockups/IMG_7306-tshirt-natural-v4-r2.png",
+        "sticker-white": "Batch5_V4_output/revisions/2026-12-07/mockups/IMG_7306-sticker-white-v4-r2.png"
+      }
     },
     {
       "stem": "IMG_7307",
@@ -55,7 +61,13 @@
         "tshirt-grey",
         "tote-natural",
         "tote-grey"
-      ]
+      ],
+      "mockups": {
+        "tshirt-natural": "Batch5_V4_output/revisions/2026-12-07/mockups/IMG_7307-tshirt-natural-v4-r2.png",
+        "tshirt-grey": "Batch5_V4_output/revisions/2026-12-07/mockups/IMG_7307-tshirt-grey-v4-r2.png",
+        "tote-natural": "Batch5_V4_output/revisions/2026-12-07/mockups/IMG_7307-tote-natural-v4-r2.png",
+        "tote-grey": "Batch5_V4_output/revisions/2026-12-07/mockups/IMG_7307-tote-grey-v4-r2.png"
+      }
     },
     {
       "stem": "IMG_7309",
@@ -68,7 +80,15 @@
         "tote-natural",
         "tote-grey",
         "sticker-white"
-      ]
+      ],
+      "artwork": "Batch5_V4_output/revisions/2026-12-07/colored/IMG_7309-v4-r2.png",
+      "mockups": {
+        "hoodie-green": "Batch5_V4_output/revisions/2026-12-07/mockups/IMG_7309-hoodie-green-v4-r2.png",
+        "hoodie-natural": "Batch5_V4_output/revisions/2026-12-07/mockups/IMG_7309-hoodie-natural-v4-r2.png",
+        "tote-natural": "Batch5_V4_output/revisions/2026-12-07/mockups/IMG_7309-tote-natural-v4-r2.png",
+        "tote-grey": "Batch5_V4_output/revisions/2026-12-07/mockups/IMG_7309-tote-grey-v4-r2.png",
+        "sticker-white": "Batch5_V4_output/revisions/2026-12-07/mockups/IMG_7309-sticker-white-v4-r2.png"
+      }
     },
     {
       "stem": "IMG_7310",

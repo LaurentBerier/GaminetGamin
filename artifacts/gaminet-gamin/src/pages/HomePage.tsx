@@ -7,19 +7,10 @@ import { useLang, type Lang } from "@/contexts/LangContext";
 import catalog from "../../../gaminet-gamin-vote/content/catalog.json";
 import { groupProducts, productId } from "../../../gaminet-gamin-vote/app/components/catalog/grouping";
 import type { CatalogItem } from "../../../gaminet-gamin-vote/app/components/catalog/grouping";
+import { selectHomeProducts } from "@/lib/home-selection";
 
 const activeItems = catalog.items.filter((item) => item.active);
 const activeItemCount = groupProducts(activeItems).length;
-const newItems = activeItems.filter((item) => item.specialCollectionId === "nouveautes-v4" || item.specialCollectionId === "autocollants");
-
-function shuffled<T>(items: readonly T[]) {
-  const result = [...items];
-  for (let index = result.length - 1; index > 0; index -= 1) {
-    const swapIndex = Math.floor(Math.random() * (index + 1));
-    [result[index], result[swapIndex]] = [result[swapIndex], result[index]];
-  }
-  return result;
-}
 
 const copy = {
   fr: {
@@ -140,18 +131,7 @@ function colorLabel(item: CatalogItem, lang: Lang) {
 export default function HomePage() {
   const { lang, t } = useLang();
   const pageCopy = copy[lang];
-  const [{ heroItems, collectionItems }] = useState(() => {
-    const seenDesigns = new Set<string>();
-    const selection = shuffled(groupProducts(newItems.length ? newItems : activeItems))
-      .filter((product) => {
-        // A different colour or garment still repeats the same illustration.
-        if (seenDesigns.has(product.designId)) return false;
-        seenDesigns.add(product.designId);
-        return true;
-      })
-      .map((product) => product.variants[0]);
-    return { heroItems: selection.slice(0, 4), collectionItems: selection.slice(4, 10) };
-  });
+  const [{ heroItems, collectionItems }] = useState(() => selectHomeProducts(activeItems));
 
   const shopRoute = lang === "fr" ? "/fr/boutique" : lang === "en" ? "/en/shop" : "/es/tienda";
   const programRoute = lang === "fr" ? "/fr/artistes" : lang === "en" ? "/en/little-monsters" : "/es/pequenos-monstruos";

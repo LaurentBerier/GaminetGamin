@@ -1,0 +1,28 @@
+{
+  "reason": "Two initial product edits were rejected by the image service. Retried the authorized local blue-background removal with the original product image only.",
+  "mode": "built-in image_gen",
+  "jobs": [
+    {
+      "stem": "IMG_7306",
+      "product": "tshirt-natural",
+      "args": {
+        "referenced_image_paths": [
+          "/Users/laurentbernier/Documents/GaminetGamin/Designs/Batch5_V4_output/mockups/IMG_7306-tshirt-natural-v4.png"
+        ],
+        "transparent_background": false,
+        "prompt": "Retouche locale de l'image fournie par l'utilisateur. Supprimer uniquement le fond griffonné bleu turquoise autour de son dessin de chien à lunettes. Conserver le dessin, ses couleurs, son trait fait main, son orientation et sa taille. À la place du bleu, laisser voir le tissu naturel du t-shirt. Conserver le t-shirt, son col, ses coutures, ses plis et la photographie. Garder les zones blanches du chien opaques, le chandail rose, les lunettes, le collier rouge et l'oreille noire. Conserver le cadrage carré et le fond beige existants. Aucun autre changement."
+      }
+    },
+    {
+      "stem": "IMG_7306",
+      "product": "sticker-white",
+      "args": {
+        "referenced_image_paths": [
+          "/Users/laurentbernier/Documents/GaminetGamin/Designs/Batch5_V4_output/mockups/IMG_7306-sticker-white-v4.png"
+        ],
+        "transparent_background": false,
+        "prompt": "Retouche locale de l'image fournie par l'utilisateur. Supprimer uniquement le fond griffonné bleu turquoise autour de son dessin de chien à lunettes. Conserver le dessin, ses couleurs, son trait fait main, son orientation et sa taille. À la place du bleu, conserver seulement une fine bordure blanche d'autocollant qui suit la silhouette du chien; le fond beige devient visible autour de cette bordure. Garder les zones blanches du chien opaques, le chandail rose, les lunettes, le collier rouge et l'oreille noire. Conserver le cadrage carré et le fond beige existants. Aucun autre changement."
+      }
+    }
+  ]
+}

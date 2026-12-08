@@ -90,14 +90,14 @@
       "themeId": "animaux-rigolos",
       "specialCollectionId": "autocollants",
       "collectionRole": null,
-      "image": "/catalog/v4-img-7306-sticker-white-bce96ee345.webp",
-      "artworkImage": "/designs/v4-img-7306-c8388332b5.webp",
+      "image": "/catalog/v4-img-7306-sticker-white-93a01c8583.webp",
+      "artworkImage": "/designs/v4-img-7306-1a83fd2b59.webp",
       "active": true,
       "source": {
         "collection": "v4",
-        "file": "IMG_7306-sticker-white-v4.png",
-        "checksum": "bce96ee345ab350c",
-        "artworkChecksum": "c8388332b58e12ba"
+        "file": "IMG_7306-sticker-white-v4-r2.png",
+        "checksum": "93a01c85838bd4bc",
+        "artworkChecksum": "1a83fd2b5921baed"
       }
     },
     {
@@ -124,14 +124,14 @@
       "themeId": "monstres-et-merveilles",
       "specialCollectionId": "autocollants",
       "collectionRole": null,
-      "image": "/catalog/v4-img-7309-sticker-white-233e5214bc.webp",
-      "artworkImage": "/designs/v4-img-7309-ab12a19825.webp",
+      "image": "/catalog/v4-img-7309-sticker-white-90b76e6f0a.webp",
+      "artworkImage": "/designs/v4-img-7309-97a9b4a0f9.webp",
       "active": true,
       "source": {
         "collection": "v4",
-        "file": "IMG_7309-sticker-white-v4.png",
-        "checksum": "233e5214bc3af1a8",
-        "artworkChecksum": "ab12a1982550b53e"
+        "file": "IMG_7309-sticker-white-v4-r2.png",
+        "checksum": "90b76e6f0ac1d27d",
+        "artworkChecksum": "97a9b4a0f9c38a35"
       }
     },
     {

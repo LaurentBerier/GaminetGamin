@@ -328,14 +328,14 @@
       "themeId": "animaux-rigolos",
       "specialCollectionId": "nouveautes-v4",
       "collectionRole": null,
-      "image": "/catalog/v4-img-7306-tshirt-navy-8968d407e7.webp",
-      "artworkImage": "/designs/v4-img-7306-c8388332b5.webp",
+      "image": "/catalog/v4-img-7306-tshirt-navy-3d8e82e1b5.webp",
+      "artworkImage": "/designs/v4-img-7306-1a83fd2b59.webp",
       "active": true,
       "source": {
         "collection": "v4",
-        "file": "IMG_7306-tshirt-navy-v4.png",
-        "checksum": "8968d407e7ca76a6",
-        "artworkChecksum": "c8388332b58e12ba"
+        "file": "IMG_7306-tshirt-navy-v4-r2.png",
+        "checksum": "3d8e82e1b53e3155",
+        "artworkChecksum": "1a83fd2b5921baed"
       }
     },
     {
@@ -362,14 +362,14 @@
       "themeId": "animaux-rigolos",
       "specialCollectionId": "nouveautes-v4",
       "collectionRole": null,
-      "image": "/catalog/v4-img-7306-tshirt-natural-6d42e1b382.webp",
-      "artworkImage": "/designs/v4-img-7306-c8388332b5.webp",
+      "image": "/catalog/v4-img-7306-tshirt-natural-4245b1d114.webp",
+      "artworkImage": "/designs/v4-img-7306-1a83fd2b59.webp",
       "active": true,
       "source": {
         "collection": "v4",
-        "file": "IMG_7306-tshirt-natural-v4.png",
-        "checksum": "6d42e1b382d58a1b",
-        "artworkChecksum": "c8388332b58e12ba"
+        "file": "IMG_7306-tshirt-natural-v4-r2.png",
+        "checksum": "4245b1d1146b96cf",
+        "artworkChecksum": "1a83fd2b5921baed"
       }
     },
     {
@@ -396,13 +396,13 @@
       "themeId": "aventures-et-copains",
       "specialCollectionId": "nouveautes-v4",
       "collectionRole": null,
-      "image": "/catalog/v4-img-7307-tshirt-natural-ce5988fd84.webp",
+      "image": "/catalog/v4-img-7307-tshirt-natural-c6d23b3f17.webp",
       "artworkImage": "/designs/v4-img-7307-5190839bc9.webp",
       "active": true,
       "source": {
         "collection": "v4",
-        "file": "IMG_7307-tshirt-natural-v4.png",
-        "checksum": "ce5988fd840d591b",
+        "file": "IMG_7307-tshirt-natural-v4-r2.png",
+        "checksum": "c6d23b3f1765ba14",
         "artworkChecksum": "5190839bc9e388dd"
       }
     },
@@ -430,13 +430,13 @@
       "themeId": "aventures-et-copains",
       "specialCollectionId": "nouveautes-v4",
       "collectionRole": null,
-      "image": "/catalog/v4-img-7307-tshirt-grey-9f9aefa7f8.webp",
+      "image": "/catalog/v4-img-7307-tshirt-grey-c44697094d.webp",
       "artworkImage": "/designs/v4-img-7307-5190839bc9.webp",
       "active": true,
       "source": {
         "collection": "v4",
-        "file": "IMG_7307-tshirt-grey-v4.png",
-        "checksum": "9f9aefa7f8eb9074",
+        "file": "IMG_7307-tshirt-grey-v4-r2.png",
+        "checksum": "c44697094d122c53",
         "artworkChecksum": "5190839bc9e388dd"
       }
     },
@@ -464,13 +464,13 @@
       "themeId": "aventures-et-copains",
       "specialCollectionId": "nouveautes-v4",
       "collectionRole": null,
-      "image": "/catalog/v4-img-7307-tote-natural-eddd81cf06.webp",
+      "image": "/catalog/v4-img-7307-tote-natural-9d34e8d9ef.webp",
       "artworkImage": "/designs/v4-img-7307-5190839bc9.webp",
       "active": true,
       "source": {
         "collection": "v4",
-        "file": "IMG_7307-tote-natural-v4.png",
-        "checksum": "eddd81cf067ff492",
+        "file": "IMG_7307-tote-natural-v4-r2.png",
+        "checksum": "9d34e8d9eff109cf",
         "artworkChecksum": "5190839bc9e388dd"
       }
     },
@@ -498,13 +498,13 @@
       "themeId": "aventures-et-copains",
       "specialCollectionId": "nouveautes-v4",
       "collectionRole": null,
-      "image": "/catalog/v4-img-7307-tote-grey-f35c5b1dbf.webp",
+      "image": "/catalog/v4-img-7307-tote-grey-27c8e3ab00.webp",
       "artworkImage": "/designs/v4-img-7307-5190839bc9.webp",
       "active": true,
       "source": {
         "collection": "v4",
-        "file": "IMG_7307-tote-grey-v4.png",
-        "checksum": "f35c5b1dbfebd154",
+        "file": "IMG_7307-tote-grey-v4-r2.png",
+        "checksum": "27c8e3ab00bc0ef1",
         "artworkChecksum": "5190839bc9e388dd"
       }
     },
@@ -532,14 +532,14 @@
       "themeId": "monstres-et-merveilles",
       "specialCollectionId": "nouveautes-v4",
       "collectionRole": null,
-      "image": "/catalog/v4-img-7309-hoodie-green-c314ba227a.webp",
-      "artworkImage": "/designs/v4-img-7309-ab12a19825.webp",
+      "image": "/catalog/v4-img-7309-hoodie-green-cebb16c75d.webp",
+      "artworkImage": "/designs/v4-img-7309-97a9b4a0f9.webp",
       "active": true,
       "source": {
         "collection": "v4",
-        "file": "IMG_7309-hoodie-green-v4.png",
-        "checksum": "c314ba227a8ad833",
-        "artworkChecksum": "ab12a1982550b53e"
+        "file": "IMG_7309-hoodie-green-v4-r2.png",
+        "checksum": "cebb16c75d2454b5",
+        "artworkChecksum": "97a9b4a0f9c38a35"
       }
     },
     {
@@ -566,14 +566,14 @@
       "themeId": "monstres-et-merveilles",
       "specialCollectionId": "nouveautes-v4",
       "collectionRole": null,
-      "image": "/catalog/v4-img-7309-hoodie-natural-d98e913090.webp",
-      "artworkImage": "/designs/v4-img-7309-ab12a19825.webp",
+      "image": "/catalog/v4-img-7309-hoodie-natural-314a805471.webp",
+      "artworkImage": "/designs/v4-img-7309-97a9b4a0f9.webp",
       "active": true,
       "source": {
         "collection": "v4",
-        "file": "IMG_7309-hoodie-natural-v4.png",
-        "checksum": "d98e913090c6013a",
-        "artworkChecksum": "ab12a1982550b53e"
+        "file": "IMG_7309-hoodie-natural-v4-r2.png",
+        "checksum": "314a8054714c3a4a",
+        "artworkChecksum": "97a9b4a0f9c38a35"
       }
     },
     {
@@ -600,14 +600,14 @@
       "themeId": "monstres-et-merveilles",
       "specialCollectionId": "nouveautes-v4",
       "collectionRole": null,
-      "image": "/catalog/v4-img-7309-tote-natural-64dd6e637a.webp",
-      "artworkImage": "/designs/v4-img-7309-ab12a19825.webp",
+      "image": "/catalog/v4-img-7309-tote-natural-cf5a5df08f.webp",
+      "artworkImage": "/designs/v4-img-7309-97a9b4a0f9.webp",
       "active": true,
       "source": {
         "collection": "v4",
-        "file": "IMG_7309-tote-natural-v4.png",
-        "checksum": "64dd6e637aa979e7",
-        "artworkChecksum": "ab12a1982550b53e"
+        "file": "IMG_7309-tote-natural-v4-r2.png",
+        "checksum": "cf5a5df08fe2c95b",
+        "artworkChecksum": "97a9b4a0f9c38a35"
       }
     },
     {
@@ -634,14 +634,14 @@
       "themeId": "monstres-et-merveilles",
       "specialCollectionId": "nouveautes-v4",
       "collectionRole": null,
-      "image": "/catalog/v4-img-7309-tote-grey-7be542e71c.webp",
-      "artworkImage": "/designs/v4-img-7309-ab12a19825.webp",
+      "image": "/catalog/v4-img-7309-tote-grey-0642bfde2c.webp",
+      "artworkImage": "/designs/v4-img-7309-97a9b4a0f9.webp",
       "active": true,
       "source": {
         "collection": "v4",
-        "file": "IMG_7309-tote-grey-v4.png",
-        "checksum": "7be542e71ce4ba6d",
-        "artworkChecksum": "ab12a1982550b53e"
+        "file": "IMG_7309-tote-grey-v4-r2.png",
+        "checksum": "0642bfde2c87933f",
+        "artworkChecksum": "97a9b4a0f9c38a35"
       }
     },
     {

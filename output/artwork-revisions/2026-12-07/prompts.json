@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-07",
+  "mode": "built-in image_gen",
+  "artwork": [
+    {
+      "key": "mushroom",
+      "args": {
+        "referenced_image_paths": [
+          "/Users/laurentbernier/Documents/GaminetGamin/Designs/Batch5_V4_output/colored/IMG_7309-v4.png"
+        ],
+        "transparent_background": true,
+        "prompt": "Use case: precise-object-edit. Edit target: the supplied transparent handmade mushroom drawing. Preserve its exact recognizable red cap with four irregular white spots, sleepy eyes, crooked smile, proportions, pose, thick imperfect black marker outlines and colored pencil texture. Make ONLY these corrections: the torso below its face wears an opaque WHITE sleeveless tank top with a small irregular brown stain on the front; keep the slightly exposed belly above the shorts if needed. Color the existing shorts a harmonious muted denim blue, opaque: remove the curved body contour and vertical leg lines currently visible THROUGH the shorts; retain the existing shorts silhouette, center notch, and the little stick legs and feet emerging only BELOW the shorts hems. Put a small clearly recognizable white cigarette with a tan filter and tiny gray smoke curl in the character's LEFT hand (the dangling hand on the RIGHT SIDE of the image), as intended by the original artist. Do not move the arm or change the face. Keep handmade proportions and texture, no vector polish, no new scenery, no text. Whole character fully visible with padding, genuinely transparent background, preserve all intentional opaque white fills."
+      }
+    },
+    {
+      "key": "dog",
+      "args": {
+        "referenced_image_paths": [
+          "/Users/laurentbernier/Documents/GaminetGamin/Designs/Batch5_V4_output/colored/IMG_7306-v4.png"
+        ],
+        "transparent_background": true,
+        "prompt": "Use case: background-extraction. Edit target: supplied handmade dog wearing round sunglasses and a pink shirt. Remove ONLY the cyan/turquoise/blue scribbled background and halo surrounding the dog, including blue pockets between the head, body, tail, limbs and ear. Replace all that blue background with genuine alpha transparency. Preserve the entire character's recognizable silhouette, unusual reclining/flying pose, expression, round yellow-rimmed black sunglasses with red temple, red collar, pink shirt, cream-white opaque fur, black ear, thick imperfect black outlines and colored-pencil texture. Keep all cream/white fills inside the character opaque. Do not redesign, recolor, rotate, mirror, crop or add anything. Preserve fully visible character with padding. No blue outline residue, no white sticker border, no shadow, no text, no background."
+      }
+    }
+  ]
+}
